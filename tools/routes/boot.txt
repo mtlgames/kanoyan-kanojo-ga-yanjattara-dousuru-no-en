@@ -1,0 +1,11 @@
+# Cold boot to the menu after the title. Circle clears the three autosave notices (start is ignored there).
+# The smoke run fails on a flat (black) last frame.
+600 -
+6 circle
+150 -
+6 circle
+150 -
+6 circle
+600 -
+6 start
+300 -
