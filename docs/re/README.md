@@ -12,7 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| (this file, below) | first look at the disc during setup | archive index and EBOOT verified by reading, the rest guesses |
+| (this file, below) | first look at the disc during setup | archive index and EBOOT verified by reading, the rest superseded |
+| `text.md` | containers, script format and encoding, pointers, other text, font, free space | script and containers verified by `tests/test_recon.py` |
+| `graphics.md` | IMY pictures and the graphics-text survey | verified by decoding every picture |
 
 ## First look (setup, 2026-12-27; phase 1 starts here)
 

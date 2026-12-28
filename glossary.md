@@ -14,6 +14,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 佐倉春樹 | Haruki Sakura | | protagonist | |
+| 小山内夏海 | Natumi Osanai | | official spelling, from the name plates (NAME00) | Natsumi |
+| 秋口一葉 | Kazuha Akiguti | | official spelling (NAME00) | Akiguchi |
+| 舞子野知輪 | Tiwa Maikono | | official spelling (NAME00) | Chiwa |
 
 ## Places
 | JP | EN | max | notes | Avoid |
