@@ -6,6 +6,7 @@
 draw(name, picture) returns the English RGBA picture; fit_palette() puts it back into the file's 256 colours.
 Coordinates come from the .SP2 rectangles (and the ELF table at 0xD5290 for HELP00), so a label never outgrows its cell.
 """
+import io
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from functools import cache, partial
@@ -323,7 +324,6 @@ def path(name):
 def original(name, data):
     """RGBA picture of an .MPB or .PNG file's bytes."""
     if name.endswith(".PNG"):
-        import io
         return Image.open(io.BytesIO(data)).convert("RGBA")
     offset, = imy.blocks(data)
     w, h, bpp, _, palette, pixels = imy.decode(data[offset:])
@@ -361,6 +361,24 @@ def shipped(name, before, after):
         return after
     palette, indices = fit_palette(before, after)
     return Image.fromarray(np.array(palette, "uint8")[indices].reshape(after.height, after.width, 4))
+
+
+def replace(name, data):
+    """The .MPB or .PNG file's bytes with the English picture."""
+    before = original(name, data)
+    after = draw(name, before)
+    if name.endswith(".PNG"):
+        out = io.BytesIO()
+        after.convert(Image.open(io.BytesIO(data)).mode).save(out, "PNG", optimize=True)
+        return out.getvalue()
+    offset, = imy.blocks(data)
+    if name == "NAME00.MPB":
+        palette, pixels = b"", after.tobytes()
+    else:
+        colours, indices = fit_palette(before, after)
+        palette, pixels = bytes(v for c in colours for v in c), indices.tobytes()
+    block = data[:offset] + imy.encode(data[offset:], palette, pixels)
+    return block + bytes(-len(block) % 4)
 
 
 def main(argv):

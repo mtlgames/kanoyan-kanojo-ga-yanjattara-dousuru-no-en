@@ -7,3 +7,5 @@
 - `references/pipeline.md` §Marker: A 64-byte render buffer held only 31 printable characters because the parser expanded ASCII into two-byte Japanese. Check the parser, run copies and gradual reveal together.
 - `references/platform-psp.md`: FONT16 has metrics but the normal draw path advanced a full em even for ASCII. The live size for inline scaling comes from the font manager. ASCII 5C was a yen sign.
 - `references/emulator-qa.md`: A string viewer that injects source pool offsets silently shows Japanese after append-only relocation. Map each source ID to the actual operand in the tested ISO before injection.
+- `references/platform-psp.md`: `iso9660.patch` appends any grown file, so a 140 MB archive growing by a few KB added 140 MB to the ISO. The repo's copy now grows it in place and moves the smaller files behind it.
+- `references/pipeline.md` §Insert: An extractor whose verify step only compares source fields leaves the rows' English empty; the build then ships Japanese while every check is green. Verify the built disc contains each translated string.

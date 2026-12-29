@@ -1,4 +1,4 @@
-"""Nippon Ichi IMY pictures inside .MPB files (docs/re/graphics.md). Decode only so far.
+"""Nippon Ichi IMY pictures inside .MPB files (docs/re/graphics.md): decode and encode.
 
 Usage: python -X utf8 tools/imy.py OUTDIR FILE...   (one PNG per IMY block)
 Algorithm after github.com/ProgSys/pg_disatools (PG_IMY.cpp) and devinacker/nisview.
@@ -65,6 +65,65 @@ def unswizzle(pix, stride):
                 out[y * stride + bx:y * stride + bx + 16] = pix[i:i + 16]
                 i += 16
     return bytes(out)
+
+
+def swizzle(pix, stride):
+    """Inverse of unswizzle."""
+    out = bytearray()
+    for by in range(0, len(pix) // stride, 8):
+        for bx in range(0, stride, 16):
+            for y in range(by, by + 8):
+                out += pix[y * stride + bx:y * stride + bx + 16]
+    return bytes(out)
+
+
+def encode(block, palette, linear):
+    """The IMY block at block[0:] with a new palette (RGBA bytes, same colour count) and linear pixel bytes."""
+    stride, flags, _, height, colors = struct.unpack_from("<HBBHH", block, 8)
+    assert not flags & 1 and len(palette) == 4 * colors and len(linear) == stride * height
+    pix = swizzle(linear, stride) if stride % 16 == 0 and height % 8 == 0 else linear
+    e = 4 if flags & 2 else 2
+    deltas = (e, stride, stride + e, stride - e)
+    info, data, i, literal = bytearray(), bytearray(), 0, 0
+
+    def flush():
+        nonlocal literal
+        if literal:
+            info.append(literal - 1)
+            data.extend(pix[i - literal * e:i])
+            literal = 0
+
+    seen = {}  # unit -> where it last went into data, for the 0x10..0xBF "that unit again" ops
+    while i < len(pix):
+        best, op = 0, 0
+        for k, d in enumerate(deltas):
+            run = 0
+            while run < 16 and d <= i + run * e < len(pix) and pix[i + run * e:i + run * e + e] == pix[i + run * e - d:i + run * e - d + e]:
+                run += 1
+            if run > best:
+                best, op = run, 0xC0 | k << 4 | run - 1
+        if best:
+            flush()
+            info.append(op)
+            i += best * e
+        else:
+            unit = pix[i:i + e]
+            at = len(data) + literal * e  # data length once the pending literals are out
+            back = (at - seen[unit]) // e if unit in seen else 0
+            if 1 <= back <= 0xB0:
+                flush()
+                info.append(0x0F + back)
+                i += e
+            else:
+                seen[unit] = at
+                literal += 1
+                i += e
+                if literal == 16:
+                    flush()
+    flush()
+    info += bytes(-(32 + len(palette) + 2 + len(info)) % 4)
+    size = struct.pack("<H", len(info)) if len(info) < 0x10000 else struct.pack("<HI", 0, len(info))
+    return block[:32] + palette + size + bytes(info) + bytes(data)
 
 
 def to_image(w, h, bpp, pal, pix):

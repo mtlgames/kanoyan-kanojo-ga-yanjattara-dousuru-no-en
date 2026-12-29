@@ -1,6 +1,7 @@
 """Build KanoYan from the checked Japanese ISO. --identity verifies a temporary no-edit build."""
 import argparse
 import hashlib
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -44,17 +45,33 @@ def verify(source, output):
             sha1.update(b)
 
 
+def english(source, output):
+    """The translated disc: script/ rows plus the redrawn pictures."""
+    import extract
+    import gfx
+    import insert
+
+    docs = extract.from_disc(source)
+    docs["eboot"] = extract.executable(extract.ELF.read_bytes())
+    extract.process(docs, extract.SCRIPT)  # checks script/ still matches the disc
+    docs = {name: json.loads((extract.SCRIPT / f"{name}.json").read_text(encoding="utf-8-sig")) for name in docs}
+    insert.write(source, output, docs, gfx)
+
+
 def build(*, identity=False):
     source, = check_rom.check()
     BUILD.mkdir(exist_ok=True)
     with TemporaryDirectory(dir=BUILD) as tmp:
         output = Path(tmp) / "kanoyan_en.iso"
-        rebuild(source, output)
-        digest = verify(source, output)
-        print(f"Byte-identical to source ({output.stat().st_size:,} bytes, SHA-1 {digest})")
-        if not identity:
+        if identity:
+            rebuild(source, output)
+            digest = verify(source, output)
+            print(f"Byte-identical to source ({output.stat().st_size:,} bytes, SHA-1 {digest})")
+        else:
+            english(source, output)
+            digest = hashlib.sha1(output.read_bytes()).hexdigest()
             destination = output.replace(BUILD / output.name)
-            print(f"Built {destination}")
+            print(f"Built {destination} ({destination.stat().st_size:,} bytes, SHA-1 {digest})")
 
 
 if __name__ == "__main__":

@@ -13,6 +13,8 @@ PY = [sys.executable, "-X", "utf8"]
 
 def steps():
     yield "dump", PY + ["tools/check_rom.py"]
+    yield "script lint", PY + ["tools/batches.py", "lint"]
+    yield "graphics", PY + ["tools/gfx.py", "--check"]
     for test in sorted((ROOT / "tests").glob("test_*.py")):
         yield test.name, PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(test)]
 

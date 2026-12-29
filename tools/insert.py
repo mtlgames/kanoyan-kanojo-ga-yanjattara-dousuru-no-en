@@ -78,18 +78,25 @@ def signed(elf):
         return result
 
 
-def write(source, output, docs):
+def write(source, output, docs, pictures=None):
+    """pictures: gfx.py, to put the English redraws in as well."""
+    drawn = pictures.REDRAWS if pictures else {}
+
     def story(name, tob, pool):
         return append_strings(tob, pool, docs[name[:-4]], words=True)
 
     def data(path, blob):
         if path in ("GLOBALTEXT.DAT", "INITARC.DAT/GLOBALTEXT.DAT"):
             return globals_blob(blob, docs["global"])
-        return blob
+        name = path.split("/")[-1]
+        return pictures.replace(name, blob) if name in drawn else blob
 
     edits = {
         "/PSP_GAME/USRDIR/STS_DEF.TOB": lambda blob: definitions(blob, docs["definitions"]),
         "/PSP_GAME/PARAM.SFO": lambda blob: fixed(blob, docs["param"], sfo=True),
         "/PSP_GAME/SYSDIR/EBOOT.BIN": lambda _: signed(engine.english(fixed(extract.ELF.read_bytes(), docs["eboot"]))),
     }
+    for name in drawn:
+        if name.startswith("PSP_GAME/"):
+            edits["/" + name] = lambda blob, name=name: pictures.replace(name, blob)
     build.rebuild(source, output, story_edit=story, data_edit=data, file_edits=edits)

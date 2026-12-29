@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Phase 6 passed 2026-12-29.
+- **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-29.
 - **Done:**
   - Setup & recon (phases 0-1): repo wired, emulators fetched, headless boot, `DATA.DAT`/`.DAT`/DSARC containers,
     `STS.DAT` bytecode (`tools/sts.py`), IMY pictures (`tools/imy.py`, `tools/gfx_sheets.py`), font metrics,
@@ -46,10 +46,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6 graphics: `tools/gfx.py` redraws every picture of the survey in `docs/re/graphics.md`, plus the XMB and
     save pictures, into `work/gfx_en/` with Nunito (OFL). `NAME00` is redrawn though likely unused. Checked as
     JP|EN sheets only, not in the game yet.
-- **Next:** phase 7. Put `script/` and `work/gfx_en/` into the normal build (`tools/build.py`, `tools/insert.py`; it still
-  makes the Japanese identity ISO), re-encode pictures as IMY, add `batches.py lint` and `gfx.py --check` to
-  `tools/check.py`, and work through `docs/polish.md` (Minor findings of the last story pass).
-  Look first at `FICTION00` (its lines wrap across the 256 px texture) and the combined save title.
+  - Phase 7: `tools/build.py` now makes the English ISO (254,703,616 bytes); `tools/verify_build.py` proves only the
+    allowed files changed and every line and picture is in it. New: IMY encoder (`tools/imy.py`), `iso9660.patch`
+    grows `DATA.DAT` in place and moves the small files behind it. `check.py` runs lint and `gfx.py --check`.
+    Polish list done, three more Codex story rounds, all 10 chapters ok. Cold boot smoke passed, title redraw
+    seen in game; no other redraw or English line has been looked at in the game yet.
+- **Next:** phase 8. Tour the English build with the debug tool; the viewer and scene checks were proven on the
+  Japanese and marker discs only. Look first at `FICTION00` (its lines wrap across the 256 px texture), the combined
+  save title, and story playback (`STS.MAO` moved on the disc).
   A changed story line makes its chapter's verdict stale: rerun `batches.py chapters`, `qa_gate.py init`, `review.py story`.
 - **Known original quirks:** two lines carry a wrong nameplate in the Japanese game too: 000a01cb (narration under Fuyuki)
   and 000a1fb6 (Chiwa's line as narration). Left as is; optional bytecode fix.

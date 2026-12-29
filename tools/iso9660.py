@@ -2,7 +2,8 @@
 """ISO9660 (PSP UMD) list / extract / replace files in place.
 usage: iso9660.py list ISO | iso9660.py x ISO OUTDIR | iso9660.py put ISO OUT PSP_GAME/USRDIR/x.cpk=localfile [...]
 Library: listing(f) -> [(path, lba, size, rec_pos)];  patch(iso_in, iso_out, {path: bytes})
-A replacement that fits the old sector count stays in place; a larger one is appended at the end of the image."""
+A replacement that fits the old sector count stays in place; a larger one is appended at the end of the image,
+unless the files right after it are smaller than it: then they are appended and it grows where it is."""
 import struct, sys, os, shutil
 
 def read_dir(f, lba, size, path, out):
@@ -34,14 +35,27 @@ def patch(iso_in, iso_out, repl):
     if os.path.abspath(iso_in) != os.path.abspath(iso_out): shutil.copyfile(iso_in, iso_out)
     with open(iso_out, 'r+b') as f:
         f.seek(0, 2); end = f.tell(); assert end % 2048 == 0
+        # A big file that outgrows its place stays put when the files in the way are smaller: those move instead.
+        grows, moved = set(), set()
+        for p, data in sorted(repl.items(), key=lambda item: files[item[0]][0]):
+            if p in moved: continue
+            lba, ln, _ = files[p]
+            need = -(-len(data) // 2048)
+            if need <= -(-ln // 2048) or (lba + need) * 2048 > end: continue
+            after = [q for q, v in files.items() if lba < v[0] < lba + need]
+            if sum(files[q][1] for q in after) < ln:
+                grows.add(p); moved.update(after)
+        for q in moved:
+            if q not in repl:
+                f.seek(files[q][0] * 2048); repl[q] = f.read(files[q][1])
         for p, data in repl.items():
             lba, ln, pos = files[p]
-            if -(-len(data) // 2048) <= -(-ln // 2048): new_lba = lba
+            if p in grows or p not in moved and -(-len(data) // 2048) <= -(-ln // 2048): new_lba = lba
             else:
                 new_lba = end // 2048; f.seek(end); f.write(b'\0' * (-(-len(data) // 2048) * 2048)); end += -(-len(data) // 2048) * 2048
             f.seek(new_lba * 2048); f.write(data)
             old_pad = -(-ln // 2048) * 2048
-            if new_lba == lba and len(data) < old_pad:   # clear the tail so stale bytes do not linger
+            if new_lba == lba and len(data) < old_pad and p not in grows:   # clear the tail so stale bytes do not linger
                 f.write(b'\0' * (old_pad - len(data)))
             f.seek(pos + 2); f.write(both(new_lba)); f.seek(pos + 10); f.write(both(len(data)))
         f.seek(16 * 2048 + 80); f.write(both(end // 2048))     # volume space size

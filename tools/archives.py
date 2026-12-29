@@ -69,7 +69,7 @@ def rebuild(data, edit=None, prefix=""):
             else:
                 if not 0 < len(plain) <= 0x80000:
                     raise ValueError(f"{path}: does not fit one chunk")
-                stored = CHUNK + gzip.compress(plain, compresslevel=1, mtime=0)
+                stored = CHUNK + gzip.compress(plain, compresslevel=9, mtime=0)
 
         offset = entry.offset
         if len(stored) > entry.size + (-entry.size % alignment):

@@ -2086,7 +2086,7 @@
   ],
   "speaker": "昇",
   "jp": "ここは…?",
-  "en": "Where is this...?",
+  "en": "Where...",
   "status": "done",
   "notes": ""
  },
@@ -2101,7 +2101,7 @@
   ],
   "speaker": "香菜",
   "jp": "どこ…?",
-  "en": "Where...?",
+  "en": "...are we?",
   "status": "done",
   "notes": ""
  },
@@ -3921,7 +3921,7 @@
   ],
   "speaker": "地",
   "jp": "我慢できなく･･･",
-  "en": "I can't hold back any...",
+  "en": "I can't hold it in much longer...",
   "status": "done",
   "notes": ""
  },
