@@ -21,3 +21,4 @@ D1-D9 come from the harness prompt's standing answers for one-shot runs (2026-12
 | D11 | 2026-12-29 | Subtitle 彼女がやんじゃったらどうするの？ (agent default) | literal, "What If She Goes Yandere?" | "What If She Goes Yandere?" under the Japanese logo (D5) |
 | D12 | 2026-12-29 | Staff name readings (agent default) | leave Japanese, usual readings | Usual readings; no source confirms them, so a correction from the staff or a player wins |
 | D13 | 2026-12-29 | メール on phones (agent default) | e-mail, text | "text", as in the menu title "Chiwa and Text Messages" |
+| D14 | 2026-12-29 | Sexual jokes about the high-school cast, such as 000c120c (agent default) | literal, mild | Mild wording that keeps the joke; reviewers skip it |

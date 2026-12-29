@@ -8,7 +8,8 @@ reference, synopsis, then the chapter.
 `>> id | speaker | Japanese` with the English under it, in script order. `== scene` starts a scene, `--` a new page (what is
 on screen together). Each row is one fixed line on screen: at most 46 characters, printable ASCII, no extra rows. 地 is
 narration by Haruki. The speaker is the game's own nameplate: 000a01cb and 000a1fb6 carry a wrong one in the original
-(known, skip them). The puzzle stage sits between an A part and its B part; bad-ending scenes follow a lost puzzle and are
+(known, skip them). Sexual jokes about the high-school cast are kept mild on purpose (000c120c): don't ask for cruder
+wording. The puzzle stage sits between an A part and its B part; bad-ending scenes follow a lost puzzle and are
 alternatives, not a sequence. Read all of it, to `## END - N entries`; state N in your report.
 
 ## Judge, across the whole chapter

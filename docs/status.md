@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics redraws, not started. Phase 5 passed 2026-12-29.
+- **Phase:** 7. Insert, fit, check: not started. Phase 6 passed 2026-12-29.
 - **Done:**
   - Setup & recon (phases 0-1): repo wired, emulators fetched, headless boot, `DATA.DAT`/`.DAT`/DSARC containers,
     `STS.DAT` bytecode (`tools/sts.py`), IMY pictures (`tools/imy.py`, `tools/gfx_sheets.py`), font metrics,
@@ -39,10 +39,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     The corrected log and save heading fit in `work/qa/marker/shots/log_small.png` and `save_details.png`.
     PPSSPP only. Firmware XMB, low-storage conditions and unused legacy tables need separate consideration.
     The normal ISO still contains the Japanese identity build.
-- **Next:** phase 6. Use `layout.excluded`, `layout.story_groups`, `layout.groups`, `layout.limits`
-  and `layout.validate` in the batch tools. Preserve tags, spaces, page boundaries and explicit breaks.
-  Check the combined save title too. Follow the translation and graphics references, update the glossary,
-  review with Codex per the harness and complete the story pass before insertion.
+  - Phase 6 text: all 6,024 shipped strings in `script/` are English; `tools/batches.py lint` checks width, glossary
+    (per page), honorifics and control codes. Codex reviewed every batch, then all 10 story chapters
+    (`docs/synopsis.md` maps chapters to scenes; `tools/review.py`, reports in `work/review/`, verdicts in
+    `work/qa/story/verdicts/`). New rulings D10-D13 in `docs/decisions.md`.
+  - Phase 6 graphics: `tools/gfx.py` redraws every picture of the survey in `docs/re/graphics.md`, plus the XMB and
+    save pictures, into `work/gfx_en/` with Nunito (OFL). `NAME00` is redrawn though likely unused. Checked as
+    JP|EN sheets only, not in the game yet.
+- **Next:** phase 7. Put `script/` and `work/gfx_en/` into the normal build (`tools/build.py`, `tools/insert.py`; it still
+  makes the Japanese identity ISO), re-encode pictures as IMY, add `batches.py lint` and `gfx.py --check` to
+  `tools/check.py`, and work through `docs/polish.md` (Minor findings of the last story pass).
+  Look first at `FICTION00` (its lines wrap across the 256 px texture) and the combined save title.
+  A changed story line makes its chapter's verdict stale: rerun `batches.py chapters`, `qa_gate.py init`, `review.py story`.
+- **Known original quirks:** two lines carry a wrong nameplate in the Japanese game too: 000a01cb (narration under Fuyuki)
+  and 000a1fb6 (Chiwa's line as narration). Left as is; optional bytecode fix.
 - **Open bugs:** none.
 - **Machine load:** other projects share the 8 emulator slots. Keep `--jobs 3` and `--timeout 3600`; `kanoyan.start_run`
   retries transient "debugger port never opened" errors automatically.

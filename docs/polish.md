@@ -1,0 +1,29 @@
+# Polish: Minor findings of the last story pass
+
+Take or reject each, then tick it. Extract the rows with `python -X utf8 tools/review.py fixes docs/polish.md > FILE`
+(rows it can't read are reported), apply them with `batches.py fix FILE --since none`, then review the changed chapters again.
+
+- [ ] 0009042e - Has he remembered anything yet? - "Did you remember a little?" sounds translated and dampens Natsumi's playful curiosity. - FIX 0009042e: "Oh yeah! Remember anything yet?"
+- [ ] 000907b2 - Nine days feels both long and short - The literal phrasing loses Haruki's conversational uncertainty. - FIX 000907b2: Can't tell if that's a lot of time or not...
+- [ ] 00090ae1 - Tomoda probably screwed up again - "Pulled something" misses the comic echo of Natsumi's repeated "What did you screw up this time?" - FIX 00090ae1: Bet he screwed something up again."
+- [ ] 000a0471 - The canvas Haruki ruined previously - "The other day" suggests a longer gap than "yesterday" at 000a071b. - FIX 000a0471: "to replace the one I'd wrecked yesterday."
+- [ ] 000a0a5a - His parents discarded him when he couldn't meet their expectations - "Slip up" implies a particular mistake and weakens the connection to his fear of expectations. - FIX 000a0a5a: "good grades, then drop you if you fall short."
+- [ ] 000a0d55 - Chiwa suddenly starts singing on the roof - The missing location makes the transition into the karaoke flashback less clear. - FIX 000a0d55: "There on the roof, the dummy burst into song."
+- [ ] 000a0f06 - Haruki belongs to the club in name only - "Ghost member" is a literal translation that makes Chiwa's accusation of being scammed less immediately clear. - FIX 000a0f06: "The president goes, 'Sakura-kun's only" FIX 000a0f0e: "a member on paper.' And I'm like, huh!?"
+- [ ] 000d0292 - She talks as if it's somebody else's problem - Haruki's "It's not her problem" undercuts his earlier insistence that this is all her fault and weakens Yanderu's comeback. - FIX 000d0292: "She says it like it's someone else's problem."
+- [ ] 000302e8 - Noboru and Kana split "Where are we?" between them - Completing the question in Noboru's line loses the relay gag - FIX 000302e8: "Where..." FIX 000302ea: "...are we?"
+- [ ] 000e0283 - Same split question in the repeated sprite test - The same relay gag is lost - FIX 000e0283: "Where..." FIX 000e0285: "...are we?"
+- [ ] 00090c31 - Resolve the underlying cause - "Fix the cause" sounds mechanical for Yanderu's breezy dismissal - FIX 00090c31: "\"Well, just deal with what's setting her off.\""
+- [ ] 0009113f - Haruki starts recalling his birthday - The stray comma makes his interrupted explanation awkward - FIX 0009113f: "I'm pretty sure it was on my birth--\""
+- [ ] 0009114c - Natsumi questions why he's mentioning his birthday - "Why would your birthday come up here?" sounds oddly detached as she starts to unravel - FIX 0009114c: "\"Haru? Why bring up your birthday now?"
+- [x] 000c09a7 - Haruki refuses to dismiss her experience as mere teasing - Stray closing double quote makes his internal reflection look like dialogue - FIX 000c09a7: "I wouldn't call it 'just teasing.'"
+- [ ] 000c111b - The ruler snaps and part goes flying - The English suggests the whole ruler flew away, yet Akiguchi is still holding it after the puzzle. - FIX 000c111b: "so it snapped in two. Half went flying."
+- [ ] 000c1580 - Haruki forgets Chirikawa's given name - "Chirikawa-something-sensei" puts the forgotten name in Japanese order, weakening the joke after the Western-order introduction. - FIX 000c1580: "by What's-his-name Chirikawa-sensei."
+- [ ] 000c1610 - Haruki admits he was captivated by her voice - "I was too entranced" sounds stiff for his embarrassed admission. Keep the repeated phrasing through the book-report punchline. - FIX 000c15c8: "Honestly, I got lost in Akiguchi's voice." FIX 000c1610: "Sorry. I kinda got lost" FIX 000c1614: "in your voice, Akiguchi." FIX 000c1689: "Simple. I got so lost in Akiguchi's voice" FIX 000c168f: "I couldn't remember a thing about the story." FIX 000c16ac: "too busy getting lost in a girl's voice.\""
+- [ ] 000a1335 - Knowing when to give up is essential in life - "Accept your fate" loses the ironic echo of Chiwa's earlier argument against giving up and her eventual admission that she nearly quit - FIX 000a1335: `"Ahaha! Gotta know when to give up, Senpai!"`
+- [ ] 000a18f0 - Haruki repeats that he's terrified, growing increasingly desperate - "Scaaared" sounds playful at the height of his panic - FIX 000a18f0: `I'm scared! I'm scared! I'm so scared!`
+- [ ] 000a1aa4 - Yanderu identifies the underlying cause of Yan mode - "The keyword that triggers Yan mode" suggests a spoken activation word - FIX 000a1aa4: `"The key to why people go into Yan mode."`
+- [ ] 000a1acd - Unrequited love becomes an irresistible craving - Yanderu abruptly switches from addressing a hypothetical "you" to an unexplained "they" midway through her explanation - FIX 000a1acd: `all you want is the person you love."` FIX 000a1ad4: `"Even if you know` FIX 000a1add: `you can't stop yourself from wanting him."`
+- [ ] 000c00ed - Haruki senses tension despite her denial - The doubled hedging makes his observation sound clinical and blunts the first hint of her secret. - FIX 000c00ed: "She denied it, but I could've sworn" FIX 000c00f5: "I heard a little tension in her voice."
+- [ ] 000c08df - Akiguchi unexpectedly heads away from the club building - The inverted sentence sounds stiff for Haruki and makes the suspenseful pause awkward. - FIX 000c08df: "but Akiguchi wasn't headed for" FIX 000c08e8: "the club building. She was headed--"
+- [ ] 000c0ce9 - Usagitchi has quietly become popular, mostly with women - The literal marketing language weakens Haruki's dry aside after the mock sales pitch. - FIX 000c0ce9: "That pitch has quietly caught on" FIX 000c0cf3: "(mostly with the ladies)."
