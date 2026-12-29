@@ -9,6 +9,11 @@
 - `INITARC.DAT`, `STAYARC.DAT`, `FONTARC.DAT`, `DATABASE.DAT` unpacked are `DSARC FL`: u32 count at 8, 48-byte entries at 16
   (name[40], u32 size, u32 offset). `FONTARC`: FONT16.BIN, FONT16.MPB, FONTSP.MPB exist only there.
   `GLOBALTEXT.DAT` is both a top-level entry and inside `INITARC` (identical bytes).
+- Phase 3 (`tools/archives.py`, `tests/test_identity.py`): outer entries occupy 2,048-byte aligned slots in a
+  different order from the index. DSARC entries occupy 512-byte aligned slots. Unchanged members keep their
+  original gzip streams. Level 1 reproduces 34/37 compressed payloads here after accounting for the gzip header.
+  INITARC, FONTARC and STAYARC differ. Changed files use level 1 with a fixed timestamp.
+  The test grows both GLOBALTEXT copies, reopens the nested archive and compares all other outer members.
 
 ## Story script: `USRDIR/STS.DAT` (verified: `tools/sts.py` parses every file's bytecode to its last byte)
 
@@ -23,6 +28,9 @@
   Japanese that way). Game scripts: `r1_*.tob`, `common.tob`, `sts_cmn.tob`, `d00.tob`. `sts_deb*.tob` are leftover
   developer test menus (useful for the debug tool).
 - Pointer limit: u16 x 4 = 256 KiB per pool, so strings can be re-laid freely; fix header [7], size [1] and the STS index.
+- Verified by `tests/test_identity.py`: word [1] is smaller than the physical length. Slice each file up to
+  the next index offset (last to EOF), preserve all bytes after [7], and adjust [1] by the change in pool length.
+  `sts.rebuild` rewrites all 15 pools and the index. Its edit callback must fix moved references in the bytecode.
 - `STS_DEF.TOB` (XOR 0xDA): variable and flag names, not displayed (guess). `STS.MAO` (64 bytes): unknown.
 
 ## Other text
@@ -41,5 +49,7 @@
 ## Free space
 
 - ISO files: `iso9660.patch` moves a grown file to the end of the image, so STS.DAT, DATA.DAT and EBOOT can grow.
+- `tools/build.py --identity` reads all 14 files directly from the checked ISO and writes them back through
+  `tools/iso9660.py`. Signed executables pass through byte for byte. This check covers the original layout only.
 - DATA.DAT entries are addressed by the index offsets, so a grown entry can be appended (guess: confirm by boot test).
 - EBOOT strings: in place plus zero padding; grow the ELF if needed (platform-psp notes).

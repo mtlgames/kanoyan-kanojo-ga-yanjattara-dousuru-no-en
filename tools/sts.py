@@ -1,4 +1,4 @@
-"""STS.DAT story script: read-only parser (docs/re/script.md). Run to dump: python -X utf8 tools/sts.py [file.tob]"""
+"""STS.DAT story script (docs/re/text.md). Run to dump: python -X utf8 tools/sts.py [file.tob]"""
 import struct
 import sys
 from pathlib import Path
@@ -30,6 +30,39 @@ def parse(tob):
         q += 2 * w
     assert not any(tob[q:start]), "bytecode not fully parsed"
     return ops, pool
+
+
+def with_pool(tob, pool):
+    """Write a decoded, word-aligned pool. The caller updates any moved references in the code."""
+    if not 4 <= len(pool) <= 0x40000 or len(pool) % 4:
+        raise ValueError("invalid TOB pool size")
+    start = struct.unpack_from("<I", tob, 16)[0]
+    end = struct.unpack_from("<I", tob, 28)[0]
+    out = bytearray(tob[:start])
+    # Word 1 is a logical size, smaller than the physical file (preserve the full trailer).
+    logical = struct.unpack_from("<I", tob, 4)[0]
+    struct.pack_into("<I", out, 4, logical + start + len(pool) - end)
+    struct.pack_into("<I", out, 28, start + len(pool))
+    plain = struct.pack("<I", len(pool)) + pool[4:]
+    out.extend(b ^ 0xDA for b in plain)
+    out.extend(tob[end:])
+    return bytes(out)
+
+
+def rebuild(data, edit=None):
+    """Re-encode all pools and the index in entry-ID order. edit(name, tob, pool) returns (tob, pool)."""
+    entries = files(data)
+    out = bytearray(struct.pack("<II", len(entries), 0))
+    index = bytearray(12 + 20 * len(entries))
+    out.extend(index)
+    for i, (name, tob) in enumerate(entries):
+        _, pool = parse(tob)
+        if edit is not None:
+            tob, pool = edit(name, tob, pool)
+        struct.pack_into("<I16s", index, 12 + 20 * i, len(out), name.encode("ascii"))
+        out.extend(with_pool(tob, pool))
+    out[8:8 + len(index)] = bytes((b + 0x7F) & 255 for b in index)
+    return bytes(out)
 
 
 def string(pool, args):

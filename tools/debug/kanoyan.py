@@ -16,10 +16,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
 import sts  # noqa: E402
-from skill import SCRIPTS  # noqa: E402
 
-sys.path.append(SCRIPTS)
-import psp  # noqa: E402
+
+def load_psp():
+    """Only live emulator runs need the skill. Keep offline script tests standalone."""
+    from skill import SCRIPTS
+
+    if SCRIPTS not in sys.path:
+        sys.path.append(SCRIPTS)
+    import psp
+    return psp
+
 
 DEFAULT_ROM = ROOT / "rom/KanoYan Kanojo ga Yanjattara Dousuru no.iso"
 PLAIN_SAVE_INI = ROOT / "tools/debug/plain_save.ini"
@@ -195,6 +202,7 @@ def find_module_base(ws) -> int:
 def start_run(rom: Path, out: Path, *, state: Path | None = None, sav: Path | None = None,
               plain_save: bool = False, timeout: int = 3600, retries: int = 3):
     """Launch PPSSPPHeadless with retry on transient debugger-port startup failures under machine load."""
+    psp = load_psp()
     emu = psp.find_emu(None)
     extra = [f"--appendconfig={PLAIN_SAVE_INI}"] if plain_save else []
     last_err = None
@@ -223,6 +231,7 @@ def play_route(run, route_str: str, shot_every: int = 0, shot_prefix: str = "f")
     """Play a psp.py route string from the current frame."""
     if not route_str.strip():
         return
+    psp = load_psp()
     steps = psp.parse_route(route_str)
     cur = run.frame()
     tot = sum(n for n, _ in steps)
@@ -238,7 +247,7 @@ def capture_gamemain(run, base: int, max_frames: int = 60) -> int:
     """Break once on CGameMain::update to obtain the live CGameMain* pointer."""
     bp = base + OFF_GAMEMAIN_UPDATE
     run.ws.call("cpu.breakpoint.add", address=bp, enabled=True)
-    target = run.base + round((run.frame() + max_frames) * psp.FRAME_US)
+    target = run.base + round((run.frame() + max_frames) * load_psp().FRAME_US)
     gm = 0
     try:
         while True:
@@ -263,6 +272,7 @@ def enter_story_and_warp(run, base: int, entry_id: int, pc_w: int, *, fast_text:
 
     Returns the live CScena* pointer.
     """
+    psp = load_psp()
     glbdt = base + OFF_GLBDT
     write_u32(run.ws, glbdt + 0xA00, 1)  # tutorial_played = 1 so New Game doesn't prompt
     if fast_text:

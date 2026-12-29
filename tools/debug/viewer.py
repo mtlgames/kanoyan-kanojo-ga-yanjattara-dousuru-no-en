@@ -23,7 +23,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kanoyan  # noqa: E402
-from kanoyan import psp  # noqa: E402
 
 STORY_TOBS = [
     "r1_t1_01.tob",
@@ -89,6 +88,7 @@ def main(argv=None):
     ap.add_argument("--timeout", type=int, default=3600)
     a = ap.parse_args(argv)
 
+    psp = kanoyan.load_psp()
     sts_idx = kanoyan.load_sts_index()
     ids = collect_ids(sts_idx, ids_arg=a.ids, tob=a.tob, all_story=a.all, sample=a.sample)
     if a.start:
@@ -180,7 +180,7 @@ def main(argv=None):
         # Build a zoomed text-box contact sheet via $SKILL/scripts/sheet.py
         sheet_out = a.out / "sheet.png"
         subprocess.run(
-            [sys.executable, "-X", "utf8", str(Path(kanoyan.SCRIPTS) / "sheet.py"),
+            [sys.executable, "-X", "utf8", str(ROOT / "tools/skill.py"), "sheet.py",
              *shots, "--out", str(sheet_out), "--crop", "0,175,480,97", "--zoom", "2", "--cols", "2"],
             check=True,
         )

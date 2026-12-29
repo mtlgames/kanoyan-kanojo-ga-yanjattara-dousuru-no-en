@@ -17,7 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kanoyan  # noqa: E402
-from kanoyan import psp  # noqa: E402
+
+psp = kanoyan.load_psp()
 
 
 def run_one_scene(rom: Path, out_root: Path, row: tuple[str, str, str, str, str],

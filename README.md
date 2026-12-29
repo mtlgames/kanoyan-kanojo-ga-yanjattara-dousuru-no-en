@@ -35,9 +35,10 @@ Known issues: <none known / see [Issues](../../issues)>.
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched ISO
+## Build from the original ISO
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+The current build reproduces the Japanese disc byte for byte. English text insertion is still to come.
+You need Python 3.12+ and your own dump of the Japanese game. The test suite also needs pytest.
 
 ```sh
 git clone https://github.com/mtlgames/kanoyan-kanojo-ga-yanjattara-dousuru-no-en
@@ -45,7 +46,8 @@ cd kanoyan-kanojo-ga-yanjattara-dousuru-no-en
 # copy your dump to: rom/KanoYan Kanojo ga Yanjattara Dousuru no.iso
 #   (253,886,464 bytes, SHA-1 68cc9e5fbd6a8f41114422ee44afd711f49d153f; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/kanoyan_en.iso
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/build.py --identity               # compare a temporary rebuild with the original
+python -X utf8 tools/check.py                          # tests, including the identity check
 ```
 
 ## Support

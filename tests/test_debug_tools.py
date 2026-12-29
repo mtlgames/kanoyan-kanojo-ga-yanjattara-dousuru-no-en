@@ -10,13 +10,13 @@ import save as save_mod  # noqa: E402
 import viewer  # noqa: E402
 
 
-def test_scenes_tsv_resolves_all_script_targets():
+def test_scenes_tsv_resolves_all_script_targets(story_file):
     rows = kanoyan.read_scenes(ROOT / "tools/debug/scenes.tsv")
     assert len(rows) >= 25
     names = [r[0] for r in rows]
     assert len(names) == len(set(names)), "duplicate scene names in scenes.tsv"
 
-    sts_idx = kanoyan.load_sts_index()
+    sts_idx = kanoyan.load_sts_index(story_file)
     for name, kind, target, _post, proof in rows:
         assert kind in ("boot", "menu", "script"), f"{name}: bad kind {kind}"
         assert proof, f"{name}: empty proof"
@@ -50,8 +50,8 @@ def test_save_editor_layout_and_crc():
     assert struct.unpack_from("<H", sco_custom, 0x000)[0] == 12
 
 
-def test_viewer_collect_ids_covers_all_story_files():
-    sts_idx = kanoyan.load_sts_index()
+def test_viewer_collect_ids_covers_all_story_files(story_file):
+    sts_idx = kanoyan.load_sts_index(story_file)
     sample = viewer.collect_ids(sts_idx, sample=12)
     assert len(sample) == 12
     entries = {pid >> 16 for pid in sample}
