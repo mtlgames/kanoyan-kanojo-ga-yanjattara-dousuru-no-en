@@ -7,6 +7,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`  -> `build/kanoyan_en.iso` (checks the dump against `rom.sha1` first; written in phase 3)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/kanoyan_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600` (before phase 3: `"rom/KanoYan Kanojo ga Yanjattara Dousuru no.iso"`)
+- States:   `python -X utf8 tools/debug/scene_states.py regen tools/debug/scenes.tsv --rom build/kanoyan_en.iso --out work/states --jobs 3 --sav-cases "work/saves/case_*" --timeout 3600` (warp: `tools/debug/warp.py`; string viewer: `tools/debug/viewer.py`; saves: `tools/debug/save.py`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -1,0 +1,52 @@
+# Scene list for KanoYan: Kanojo ga Yanjattara Dousuru no? (NPJH-00125)
+# Format: scene<TAB>kind<TAB>target<TAB>post_route<TAB>proof
+#
+# kind:
+#   boot   - cold boot directly using target as the route from frame 0
+#   menu   - cold boot to Title Menu, then play target as route
+#   script - cold boot to Title Menu, enter Story Mode and warp CScena::jumpEntry to target (tob:label | tob:0xPC | tob:op=0xXX), then play post_route
+#
+# proof: verified RAM condition checked at the final frame (see tools/debug/kanoyan.py check_proof).
+
+# --- Boot & System Menus ---
+boot_disclaimer	boot	260 -	-	gm_state=6
+boot_autosave	boot	560 -	-	gm_state=8
+title_menu	menu	30 -	-	gm_state=19
+tutorial_prompt	menu	10 -; 6 circle; 90 -; 6 circle; 90 -	-	gm_state=19
+puzzle_select	menu	10 -; 6 down; 30 -; 6 circle; 180 -	-	gm_state=13
+puzzle_mode_stage	menu	10 -; 6 down; 30 -; 6 circle; 180 -; 6 circle; 240 -	-	gm_state=13
+tutorial_menu	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -	-	gm_state=14
+tutorial_menu_p2	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 90 -	-	gm_state=14
+tutorial_stage	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 circle; 240 -	-	gm_state=14
+option_menu	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -	-	gm_state=19
+option_confirm	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 right; 30 -; 6 cross; 90 -	-	gm_state=19
+
+# --- Story: Prologue, Backlog, Choices, Common ---
+prologue	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	180 -	dialogue=7
+prologue_yanderu	script	r1_t1_01.tob:目が覚ﾒﾙﾄ_目ﾉ前ﾆ天使ヤンデルｻﾝ	240 -	dialogue=7
+backlog	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	180 -; 6 circle; 120 -; 6 square; 90 -	backlog
+heroine_select	script	r1_t1_02.tob:op=0x53	240 -	choice=8
+common_pre_puzzle	script	common.tob:1面パズル直前イベント	240 -	dialogue=13
+
+# --- Story: Natsumi Route (r1_t1_03.tob, entry 9) ---
+natsumi_ch1	script	r1_t1_03.tob:夏海_1面Aパート	240 -	dialogue=9
+natsumi_ch5	script	r1_t1_03.tob:夏海_5面Aパート	240 -	dialogue=9
+natsumi_puzzle1	script	r1_t1_03.tob:op=0xd2:1	300 -	puzzle
+natsumi_epilogue	script	r1_t1_03.tob:夏海_エピローグ	240 -	dialogue=9
+natsumi_bad	script	r1_t1_03.tob:夏海_バッド	240 -	dialogue=9
+
+# --- Story: Chiwa Route (r1_t1_04.tob, entry 10) ---
+chiwa_ch1	script	r1_t1_04.tob:知輪1話_A	240 -	dialogue=10
+chiwa_epilogue	script	r1_t1_04.tob:知輪_エピローグ	240 -	dialogue=10
+chiwa_bad	script	r1_t1_04.tob:知輪バッドEND	240 -	dialogue=10
+
+# --- Story: Akiguchi Route (r1_t2_01.tob, entry 12) ---
+akiguchi_ch1	script	r1_t2_01.tob:岩井1話_A	240 -	dialogue=12
+akiguchi_epilogue	script	r1_t2_01.tob:岩井10話_エピローグ	240 -	dialogue=12
+akiguchi_bad	script	r1_t2_01.tob:岩井バッドEND	240 -	dialogue=12
+
+# --- Story: Grand Epilogue, Credits, Game Over, Debug Menu ---
+grand_epilogue	script	r1_t1_05.tob:全クリア	240 -	dialogue=11
+credits	script	r1_t1_03.tob:op=0xdd	400 -	credits
+gameover	script	r1_t1_03.tob:op=0xf6	240 -	gameover
+debug_menu	script	sts_deb.tob:0x2	240 -	choice=2
