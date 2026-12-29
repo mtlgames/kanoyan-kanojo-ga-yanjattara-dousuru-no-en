@@ -24,10 +24,11 @@
 | `PUZZLEMODE0` | ステージを5つクリアすると..., ストーリー中にクリアした..., 知りたいことを選択してください, CLEAR率 | puzzle mode menu |
 | `TUTORIAL00` | 知りたいことを選択してください, CLEAR率 | tutorial menu |
 | `NAME00` (arc) | "100MAP (仮)" (two copies; heroine names already English) | puzzle mode, likely unused |
+| `EXFONT01` | NATUMI, AKIGUTI, TIWA (kunrei spelling, redrawn to match the script; cells in the ELF table at 0xCF20C) | puzzle mode pages 9-11 |
 | `FONTSP` (arc) | kanji glyphs 柳﨑梶翔嶋穂倫桂 and symbols | name glyphs outside FONT16: not UI, leave |
 
 Already English (leave): title menu, `CLEAR00`, `FAILED00`, `GAMEOVER00`-`02`, `START00`/`02`, `MENU00`/`10`, `SKIP00`,
-`AUTOSKIP00`, `BUTTON00`, `NOWLOAD00`, `COMPANY`, `WIN00`, `EXFONT*`, `MAPTIP_E_*`, `NODATA/SYS/SAVEDATA/SCORE.PNG`.
+`AUTOSKIP00`, `BUTTON00`, `NOWLOAD00`, `COMPANY`, `WIN00`, `EXFONT00`, `MAPTIP_E_*`, `NODATA/SYS/SAVEDATA/SCORE.PNG`.
 
 Also carrying the title as a picture (redraw the subtitle): `DATA.DAT` `PIC1.PNG`, `SYS.PNG`, `SAVEDATA.PNG`, `SCORE.PNG`
 (save icons), disc `PSP_GAME/PIC1.PNG` and `ICON0.PNG` (XMB). `PARAM.SFO` title is text.

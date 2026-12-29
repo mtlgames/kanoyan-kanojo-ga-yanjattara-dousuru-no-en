@@ -2,7 +2,8 @@
 
 tools/debug/flow.tsv has one scene per line: scene<TAB>kind<TAB>target<TAB>route<TAB>proof, with kind, target and proof
 as in scenes.tsv. In the route a step "N shot" waits N frames and takes a screenshot, and "N shot*K" does that K times.
-"unlock" as the first step writes all-clear scores into RAM, so every puzzle is open.
+"unlock" as the first step writes all-clear scores of 10 turns into RAM, so every puzzle is open; "unlock 999" sets
+the turns.
 
     python -X utf8 tools/debug/flow.py --rom build/kanoyan_en.iso --out work/qa/cover/flow [--only NAMES] [--jobs 3]
 
@@ -37,10 +38,10 @@ def play(rom, out, row, index, timeout):
         gm, cscena = kanoyan.capture_gamemain(run, base), 0
         if kind != "boot":
             kanoyan.play_route(run, kanoyan.BOOT_TO_TITLE_NO_SAVE)
-        if steps[0] == "unlock":
-            steps.pop(0)
+        if steps[0].startswith("unlock"):
+            turns = int(steps.pop(0)[6:] or 10)
             run.ws.call("memory.write", address=base + kanoyan.OFF_SCORE,
-                        base64=base64.b64encode(struct.pack("<125H", *[10] * 125)).decode())
+                        base64=base64.b64encode(struct.pack("<125H", *[turns] * 125)).decode())
         if kind == "script":
             cscena = kanoyan.enter_story_and_warp(run, base, *kanoyan.resolve_target(target, index))
         elif target != "-":

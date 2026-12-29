@@ -4,7 +4,8 @@
     python -X utf8 tools/debug/sheets.py work/qa/cover_jp work/qa/tour_jp
 
 story/<job>: text boxes with nameplates (tour.py), 10 pages a sheet at double size. letter/<job>: nine-line pages, whole
-frames. prompts and flow: whole frames of prompts.py and flow.py.
+frames. prompts, captions and flow: whole frames of prompts.py, captions.py and flow.py. debug: viewer.py pages of the
+developer scripts.
 """
 import sys
 from pathlib import Path
@@ -51,6 +52,9 @@ def main(cover, out):
                      if letters.isdisjoint(r[3].split(",")) == (kind == "story")]
             written += write(shots, crop, out / kind / pages.parent.name)
     written += write(sorted((cover / "prompts").glob("global_*.png")), FULL, out / "prompts" / "global")
+    written += write(sorted((cover / "prompts").glob("elf_*.png")), FULL, out / "prompts" / "elf")
+    written += write(sorted((cover / "captions").glob("s*.png")), FULL, out / "captions" / "scene")
+    written += write(sorted((cover / "debug").glob("p*.png")), BOX, out / "debug" / "viewer")
     for scene in sorted(p for p in (cover / "flow").glob("*") if p.is_dir()):
         written += write(sorted(scene.glob("s*.png")), FULL, out / "flow" / scene.name)
     for stale in set(out.rglob("*.png")) - set(written):

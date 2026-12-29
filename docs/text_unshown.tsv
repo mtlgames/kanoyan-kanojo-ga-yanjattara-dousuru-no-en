@@ -1,0 +1,39 @@
+# Strings no tour can show, for textcover.py --waive. id<TAB>why it is unreachable
+def_09d0	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_09df	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_09e4	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_09e9	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_09ee	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_09f7	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_09fc	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a03	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a0a	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a0f	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a18	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a21	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a2a	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a3e	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a45	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a48	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a53	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a5e	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a65	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a68	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0a9f	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0ab3	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0abc	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0ae4	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0ae9	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+def_0af0	speaker record no script uses: no op 0x3C in any of the 15 STS.DAT files has its number
+elf_0d0a6c	dead code: only the getter at 0x2ca2c reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0ae4	dead code: only the getter at 0x2ca5c reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0aec	dead code: only the getter at 0x2ca68 reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0af8	dead code: only the getter at 0x2ca68 reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0b04	dead code: only the getter at 0x2ca68 reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0b10	dead code: only the getter at 0x2ca68 reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0b1c	dead code: only the getter at 0x2ca68 reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0b28	dead code: only the getter at 0x2ca68 reads it from the table at 0x1563a0, and nothing calls it
+elf_0d0b34	dead code: only the getter at 0x2ca68 reads it from the table at 0x1563a0, and nothing calls it
+elf_0d3c20	dead path: 0x641c0 needs text ID 1, but menus (0x691a8) and dialogue only store entry << 16 | word, entry 1-15
+elf_0d3c28	dead path: 0x64260 needs a text ID with 0x7E in the top 7 bits, but every stored ID has entry 1-15 there
+sfo_01ac	disc title in PARAM.SFO: only the PSP's own menu draws it; verify_build.py reads it back from the ISO

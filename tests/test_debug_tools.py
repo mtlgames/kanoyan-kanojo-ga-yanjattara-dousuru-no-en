@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools/debug"))
 import kanoyan  # noqa: E402
 import save as save_mod  # noqa: E402
+import strings  # noqa: E402
 import viewer  # noqa: E402
 
 
@@ -27,6 +28,14 @@ def test_scenes_tsv_resolves_all_script_targets(story_file, table):
             eid, pc_w = kanoyan.resolve_target(target, sts_idx)
             assert 1 <= eid <= 15
             assert pc_w >= 2
+
+
+def test_coverage_reads_menus_and_nameplates(story_file):
+    index = kanoyan.load_sts_index(story_file)
+    table = {r["id"]: r for r in strings.rows()}
+    assert strings.drawn_at("r1_t1_02.tob:op=0x53", index, table) == [
+        "00080014_choice", "0008001a_choice", "00080021_choice"]
+    assert strings.drawn_at("sts_debASA.tob:0x12d7", index, table) == ["def_0a33"]  # Kana, shown as Kanaemon
 
 
 def test_save_editor_layout_and_crc():

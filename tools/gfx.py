@@ -186,6 +186,13 @@ def names(picture):
         label(picture, (7, 30 * k + 135), text, 13, 700, glow=(22, 159, 255), stroke=1, edge=(22, 159, 255, 170))
 
 
+def stage_names(picture):
+    """NATUMI, AKIGUTI and TIWA, condensed into the cells of the ELF table at 0xCF20C."""
+    for x, width, text in ((142, 44, "NATSUMI"), (186, 44, "AKIGUCHI"), (230, 30, "CHIWA")):
+        picture.paste(CLEAR, (x, 267, x + width, 280))
+        label(picture, (x + width / 2, 273), text, 11, 800, anchor="mm", squeeze=(width - 2) / length(text, 11, 800))
+
+
 def fiction(picture):
     """The map draws the picture's four 256 x 64 strips as two rows of a 512-wide screen, from y 64 to 192."""
     screen = Image.new("RGBA", (512, 272), BLACK)
@@ -311,7 +318,7 @@ REDRAWS = {
     "CHANGE00.MPB": bloody, "CHANGE11.MPB": bloody, "CHANGE21.MPB": bloody,
     "STAFF00.MPB": staff, "FICTION00.MPB": fiction, "OPTION02.MPB": options, "HELP00.MPB": help_bar,
     "PUZZLE00.MPB": puzzle_hud, "PUZZLEMODE0.MPB": partial(mode_menu, PUZZLE_ROWS),
-    "TUTORIAL00.MPB": partial(mode_menu, TUTORIAL_ROWS), "NAME00.MPB": names,
+    "TUTORIAL00.MPB": partial(mode_menu, TUTORIAL_ROWS), "NAME00.MPB": names, "EXFONT01.MPB": stage_names,
     **{f"{n}.MPB": partial(tutorial, n) for n in TUTORIAL},
     "PIC1.PNG": BIG, "SAVEDATA.PNG": ICON, "SYS.PNG": ICON, "SCORE.PNG": ICON,
     "PSP_GAME/PIC1.PNG": BIG, "PSP_GAME/ICON0.PNG": ICON,

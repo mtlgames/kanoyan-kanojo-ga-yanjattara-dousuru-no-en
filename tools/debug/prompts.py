@@ -1,4 +1,4 @@
-"""System message viewer: every GLOBALTEXT message in the game's own dialog, from one cold boot.
+"""System message viewer: every GLOBALTEXT message and ELF prompt in the game's own dialog, from one cold boot.
 
 Opens the "Settings have been changed" dialog on the option screen again and again. Before each time, the pointer that
 dialog reads is swapped for the next message. A %d prints whatever the register holds, here eight digits.
@@ -15,6 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kanoyan  # noqa: E402
+import strings  # noqa: E402
 
 TABLE = 0x3F8964  # module-relative, char *[62], first entry global_0001
 DIALOG = "global_05f9"
@@ -38,6 +39,10 @@ def main(argv=None):
         if sorted(set(pointers)) != list(pointers):
             sys.exit("FAIL: message table not found")
         slot = table + 4 * ids.index(DIALOG)
+        elf = [r["id"] for r in json.loads((kanoyan.ROOT / "script/eboot.json").read_text(encoding="utf8"))
+               if r["box"] in ("stage_prompt", "save_prompt")]
+        ids += elf
+        pointers += tuple(table - TABLE + int(key[4:], 16) - 0xC0 for key in elf)  # their IDs are file offsets
         closed = None
         with (a.out / "log.txt").open("w", encoding="utf8", newline="\n") as log:
             for key, pointer in zip(ids, pointers):
@@ -49,7 +54,7 @@ def main(argv=None):
                 kanoyan.play_route(run, "6 cross; 60 -")
                 if Path(run.shot(f"{key}.png")).read_bytes() == before:
                     sys.exit(f"FAIL: {key} did not open")
-                print(f"TEXT 0100{key[-4:]}", file=log)
+                print(f"TEXT {strings.number(key):08x}", file=log)
                 kanoyan.play_route(run, "6 cross; 60 -")
         print(f"OK {len(ids)} messages -> {a.out}")
     finally:

@@ -16,13 +16,15 @@ tutorial_09	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 
 tutorial_10	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
 puzzle_win	script	r1_t1_03.tob:op=0xd2:1	420 shot; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 30 shot; 60 shot*8; 6 circle; 60 shot*6	any
 puzzle_sight	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 triangle; 60 shot*3; 30 ltrigger; 1 shot; 60 -; 30 rtrigger; 1 shot; 60 -; 6 start; 60 shot; 6 cross; 60 shot	any
+puzzle_menu_999	menu	10 -; 6 down; 30 -; 6 circle; 180 -	unlock 999; 30 shot; 6 rtrigger; 60 shot; 6 ltrigger; 60 shot; 6 ltrigger; 60 shot; 6 ltrigger; 60 shot; 6 ltrigger; 60 shot	gm_state=13
+puzzle_skip	script	r1_t1_03.tob:op=0xd2:1	unlock; 420 shot; 60 shot*3	any
 puzzle_fail	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 circle; 60 shot; 120 shot; 6 right; 30 shot; 6 circle; 60 shot*8	any
 puzzle_mode_prompts	menu	10 -; 6 down; 30 -; 6 circle; 180 -	unlock; 6 circle; 420 shot; 6 start; 60 shot; 6 cross; 60 shot; 6 select; 60 shot; 6 cross; 60 shot; 6 triangle; 60 shot; 6 square; 60 shot	any
 change_natsumi	script	r1_t1_03.tob:0x1708	8 shot*40	any
 change_chiwa	script	r1_t1_04.tob:0x1276	8 shot*40	any
 change_akiguchi	script	r1_t2_01.tob:0xc6b	8 shot*40	any
 tutorial_win	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 circle; 360 -; 6 circle; 100 -	6 right; 40 shot; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 60 shot*10; 6 circle; 60 shot*5	any
-side_menu	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 90 shot; 6 down; 40 shot; 6 down; 40 shot; 6 down; 40 shot; 6 down; 40 shot; 6 circle; 90 shot	any
+side_menu	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 90 shot; 6 right; 40 shot; 6 right; 40 shot; 6 right; 40 shot; 6 right; 40 shot; 6 circle; 90 shot	any
 save	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 105 -; 6 circle; 180 shot; 6 circle; 220 shot; 6 circle; 300 shot; 6 cross; 150 shot; 6 circle; 180 -; 6 triangle; 90 shot	any
 quicksave	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 ltrigger; 90 shot; 6 left; 30 -; 6 circle; 60 shot*4; 6 rtrigger; 90 shot; 6 left; 30 -; 6 circle; 60 shot*4; 6 select; 60 shot	any
 log	script	r1_t1_04.tob:0x5b4	240 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 square; 90 shot; 6 up; 60 shot; 6 up; 60 shot	backlog
@@ -31,3 +33,66 @@ staff	script	r1_t1_03.tob:op=0xdd	120 shot*40	any
 gameover	script	r1_t1_03.tob:op=0xf6	240 shot; 6 circle; 90 shot*3	any
 debug_menu	script	sts_deb.tob:0x2	240 -; 6 down; 60 shot	choice=2
 bad_end_natsumi	script	r1_t1_03.tob:夏海_バッド	240 shot	dialogue=9
+# developer menus: one scene per menu op (0x53) in the debug scripts
+menu_02_032	script	sts_deb.tob:0x32	300 shot	choice=2
+menu_02_0d5	script	sts_deb.tob:0xd5	300 shot	choice=2
+menu_03_021	script	sts_debASA.tob:0x21	300 shot	choice=3
+menu_03_0f2	script	sts_debASA.tob:0xf2	300 shot	choice=3
+menu_03_1c3	script	sts_debASA.tob:0x1c3	300 shot	choice=3
+menu_03_294	script	sts_debASA.tob:0x294	300 shot	choice=3
+menu_03_365	script	sts_debASA.tob:0x365	300 shot	choice=3
+menu_03_445	script	sts_debASA.tob:0x445	300 shot	choice=3
+menu_03_4d6	script	sts_debASA.tob:0x4d6	300 shot	choice=3
+menu_03_545	script	sts_debASA.tob:0x545	300 shot	choice=3
+menu_03_62a	script	sts_debASA.tob:0x62a	300 shot	choice=3
+menu_03_681	script	sts_debASA.tob:0x681	300 shot	choice=3
+menu_03_6ed	script	sts_debASA.tob:0x6ed	300 shot	choice=3
+menu_03_776	script	sts_debASA.tob:0x776	300 shot	choice=3
+menu_03_81c	script	sts_debASA.tob:0x81c	300 shot	choice=3
+menu_03_8e2	script	sts_debASA.tob:0x8e2	300 shot	choice=3
+menu_03_e36	script	sts_debASA.tob:0xe36	300 shot	choice=3
+menu_03_10c2	script	sts_debASA.tob:0x10c2	300 shot	choice=3
+menu_05_021	script	sts_debSCR.tob:0x21	300 shot	choice=5
+menu_05_0aa	script	sts_debSCR.tob:0xaa	300 shot	choice=5
+menu_05_150	script	sts_debSCR.tob:0x150	300 shot	choice=5
+menu_05_1f6	script	sts_debSCR.tob:0x1f6	300 shot	choice=5
+menu_14_067	script	sts_debZONO.tob:0x67	300 shot	choice=14
+menu_14_147	script	sts_debZONO.tob:0x147	300 shot	choice=14
+menu_14_21f	script	sts_debZONO.tob:0x21f	300 shot	choice=14
+menu_14_2f7	script	sts_debZONO.tob:0x2f7	300 shot	choice=14
+menu_14_3cf	script	sts_debZONO.tob:0x3cf	300 shot	choice=14
+menu_14_4af	script	sts_debZONO.tob:0x4af	300 shot	choice=14
+menu_14_540	script	sts_debZONO.tob:0x540	300 shot	choice=14
+menu_14_5af	script	sts_debZONO.tob:0x5af	300 shot	choice=14
+menu_14_694	script	sts_debZONO.tob:0x694	300 shot	choice=14
+menu_14_6eb	script	sts_debZONO.tob:0x6eb	300 shot	choice=14
+menu_14_757	script	sts_debZONO.tob:0x757	300 shot	choice=14
+menu_14_7e0	script	sts_debZONO.tob:0x7e0	300 shot	choice=14
+menu_14_886	script	sts_debZONO.tob:0x886	300 shot	choice=14
+menu_15_021	script	sts_debIWAI.tob:0x21	300 shot	choice=15
+menu_15_0e4	script	sts_debIWAI.tob:0xe4	300 shot	choice=15
+menu_15_18f	script	sts_debIWAI.tob:0x18f	300 shot	choice=15
+menu_15_235	script	sts_debIWAI.tob:0x235	300 shot	choice=15
+menu_15_2db	script	sts_debIWAI.tob:0x2db	300 shot	choice=15
+menu_15_381	script	sts_debIWAI.tob:0x381	300 shot	choice=15
+menu_15_427	script	sts_debIWAI.tob:0x427	300 shot	choice=15
+menu_15_4b0	script	sts_debIWAI.tob:0x4b0	300 shot	choice=15
+menu_15_590	script	sts_debIWAI.tob:0x590	300 shot	choice=15
+menu_15_670	script	sts_debIWAI.tob:0x670	300 shot	choice=15
+menu_15_86e	script	sts_debIWAI.tob:0x86e	300 shot	choice=15
+# nameplates only the developer scripts use, by speaker number (op 0x3C)
+name_01	script	sts_debASA.tob:op=0x3c:1	300 shot	dialogue=3
+name_02	script	sts_debASA.tob:0x186d	300 shot	dialogue=3
+name_03	script	sts_debASA.tob:op=0x3c:3	300 shot	dialogue=3
+name_04	script	sts_debASA.tob:op=0x3c:4	300 shot	dialogue=3
+name_05	script	sts_debASA.tob:op=0x3c:5	300 shot	dialogue=3
+name_06	script	sts_debASA.tob:op=0x3c:6	300 shot	dialogue=3
+name_07	script	sts_debASA.tob:op=0x3c:7	300 shot	dialogue=3
+name_08	script	sts_debASA.tob:op=0x3c:8	300 shot	dialogue=3
+name_09	script	sts_debASA.tob:op=0x3c:9	300 shot	dialogue=3
+name_10	script	sts_debASA.tob:op=0x3c:a	300 shot	dialogue=3
+name_11	script	sts_debASA.tob:op=0x3c:b	300 shot	dialogue=3
+name_12	script	sts_debASA.tob:op=0x3c:c	300 shot	dialogue=3
+name_13	script	sts_debASA.tob:op=0x3c:d	300 shot	dialogue=3
+name_30	script	sts_debASA.tob:0x12d7	300 shot	dialogue=3
+name_54	script	sts_debASA.tob:op=0x3c:36	300 shot	dialogue=3
