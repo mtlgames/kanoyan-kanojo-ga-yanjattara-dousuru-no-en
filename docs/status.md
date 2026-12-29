@@ -2,8 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-29.
-  Its review findings are fixed (same day): `verify_build.py` follows every pointer and checks a logged ISO write
+- **Phase:** 9. Release: not started. Phase 8 passed 2026-12-29 on the ISO with SHA-1 b7e9d5e2 (rebuilds are
+  byte-identical): 569 sheets reviewed by Codex, 5,986 of 6,024 strings shown, 38 waived.
+  Phase 7 passed the same day and its review findings are fixed: `verify_build.py` follows every pointer and checks a logged ISO write
   list with `romdiff.py`, `check.py` builds a temporary ISO, the ELF and graphics come straight from the dump
   (a copy with only tracked files and the ISO passes), and the combined save-title limit runs on the final rows.
   Second review (same day) fixed: `check.py` passes without the skill, `verify_build.py` runs the box gate
@@ -60,10 +61,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     menus, puzzles, saves, endings and developer menus (`flow.tsv`), `prompts.py` all system messages and ELF prompts,
     `captions.py` a full 44-slot Load list with every scene title, `viewer.py --developer` the developer scripts.
     `sheets.py` makes the sheets, `strings.py` the coverage lists; `docs/text_unshown.tsv` holds the 38 waivers.
-    Fixed on the way: pictures garbled at texture tile edges (`imy.py`), NATUMI/AKIGUTI/TIWA in Puzzle Mode (`EXFONT01`).
-- **Next:** phase 8. Tour the English build with the debug tool; the viewer and scene checks were proven on the
-  Japanese and marker discs only. Look first at `FICTION00` (its lines wrap across the 256 px texture), the combined
-  save title, and story playback (`STS.MAO` moved on the disc).
+    Fixed on the way: pictures garbled at texture tile edges (`imy.py`), NATUMI/AKIGUTI/TIWA in Puzzle Mode (`EXFONT01`),
+    three indented lines off centre, one tutorial grammar slip, a line that lost its object, one page break.
+    Flags ruled ok, with reasons, are in `work/qa/verdicts/recheck_*.tsv`.
+- **Next:** phase 9. Write `tools/release.py` from the skill's `assets/release.py`, copy and fill
+  `playtester-brief.md`, playtest every chapter on the release candidate, 4 page screenshots, README. Any change to
+  code, text or pictures needs the QA tours again (AGENTS.md); sheets whose pixels did not change keep their verdict.
+  The Japanese twin of `common` stops 22 lines early (the original waits there), so its last sheets have no twin.
   A changed story line makes its chapter's verdict stale: rerun `batches.py chapters`, `qa_gate.py init`, `review.py story`.
 - **Known original quirks:** two lines carry a wrong nameplate in the Japanese game too: 000a01cb (narration under Fuyuki)
   and 000a1fb6 (Chiwa's line as narration). Left as is; optional bytecode fix.

@@ -17,7 +17,6 @@ tutorial_10	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 
 puzzle_win	script	r1_t1_03.tob:op=0xd2:1	420 shot; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 30 shot; 60 shot*8; 6 circle; 60 shot*6	any
 puzzle_sight	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 triangle; 60 shot*3; 30 ltrigger; 1 shot; 60 -; 30 rtrigger; 1 shot; 60 -; 6 start; 60 shot; 6 cross; 60 shot	any
 puzzle_menu_999	menu	10 -; 6 down; 30 -; 6 circle; 180 -	unlock 999; 30 shot; 6 rtrigger; 60 shot; 6 ltrigger; 60 shot; 6 ltrigger; 60 shot; 6 ltrigger; 60 shot; 6 ltrigger; 60 shot	gm_state=13
-puzzle_skip	script	r1_t1_03.tob:op=0xd2:1	unlock; 420 shot; 60 shot*3	any
 puzzle_fail	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 circle; 60 shot; 120 shot; 6 right; 30 shot; 6 circle; 60 shot*8	any
 puzzle_mode_prompts	menu	10 -; 6 down; 30 -; 6 circle; 180 -	unlock; 6 circle; 420 shot; 6 start; 60 shot; 6 cross; 60 shot; 6 select; 60 shot; 6 cross; 60 shot; 6 triangle; 60 shot; 6 square; 60 shot	any
 change_natsumi	script	r1_t1_03.tob:0x1708	8 shot*40	any
