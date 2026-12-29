@@ -8,8 +8,8 @@
    18
   ],
   "jp": "テスト用文字列１\\n",
-  "en": "",
-  "status": "new",
+  "en": "Test string 1\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
    35
   ],
   "jp": "テスト用文字列２\\nテスト用文字列２\\n",
-  "en": "",
-  "status": "new",
+  "en": "Test string 2\\nTest string 2\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
    52
   ],
   "jp": "テスト用文字列３\\nテスト用文字列３\\nテスト用文字列３\\n",
-  "en": "",
-  "status": "new",
+  "en": "Test string 3\\nTest string 3\\nTest string 3\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
    28
   ],
   "jp": "設定の変更を反映しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Apply these setting changes?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
    61
   ],
   "jp": "セーブされていない情報が失われますが\\nタイトルへ戻りますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Any unsaved progress will be lost.\\nReturn to the title screen?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
    26
   ],
   "jp": "クイックセーブしますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Quicksave now?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
    26
   ],
   "jp": "クイックロードしますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Quickload now?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
    32
   ],
   "jp": "システムデータのセーブ中です。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Saving system data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
    40
   ],
   "jp": "システムデータのセーブが終了しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "System data saved.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
    40
   ],
   "jp": "システムデータのセーブに失敗しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Failed to save system data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
    83
   ],
   "jp": "記録メディアの空き容量が不足しています。\\nセーブするには空き容量が%dＫＢ必要です。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Not enough free space on the recording media.\\nSaving requires %dKB of free space.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
    32
   ],
   "jp": "システムデータのロード中です。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Loading system data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
    40
   ],
   "jp": "システムデータのロードが終了しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "System data loaded.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
    40
   ],
   "jp": "システムデータのロードに失敗しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Failed to load system data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
    32
   ],
   "jp": "システムデータが壊れています。\\n",
-  "en": "",
-  "status": "new",
+  "en": "The system data is corrupted.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
    193
   ],
   "jp": "本ゲームではシステムデータのオートセーブを行います。\\nオートセーブ中はメモリースティック＃アクセスランプが\\n点滅しますので、その間は記録メディアを抜いたり、\\n本体の電源を切ったりしないで下さい。\\n",
-  "en": "",
-  "status": "new",
+  "en": "This game autosaves its system data.\\nThe Memory Stick access lamp blinks while it\\ndoes. Do not remove the recording media or\\nturn off the system during that time.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
    38
   ],
   "jp": "記録メディアが差し込まれていません。\\n",
-  "en": "",
-  "status": "new",
+  "en": "No recording media is inserted.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
    40
   ],
   "jp": "システムデータのロードに失敗しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Failed to load system data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
    134
   ],
   "jp": "システムデータのセーブ中にスリープモードに移行した為、\\nシステムデータのセーブに失敗しました。\\nシステムデータのセーブを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "The system entered sleep mode while saving,\\nso the system data could not be saved.\\nCancel saving system data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
    32
   ],
   "jp": "システムデータが存在しません。\\n",
-  "en": "",
-  "status": "new",
+  "en": "There is no system data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
    34
   ],
   "jp": "セーブデータの削除を行いますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Delete save data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
    122
   ],
   "jp": "記録メディアの空き容量が不足しています。\\nセーブするには空き容量があと%dKB以上必要です。\\nセーブデータの削除を行いますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Not enough free space on the recording media.\\nSaving requires at least %dKB more.\\nDelete save data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
    40
   ],
   "jp": "システムデータのセーブを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Cancel saving system data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
    40
   ],
   "jp": "システムデータのロードを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Cancel loading system data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
    38
   ],
   "jp": "新規にシステムデータを作成しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Create new system data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
    34
   ],
   "jp": "記録メディアが引き抜かれました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "The recording media was removed.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
    40
   ],
   "jp": "記録メディアのアクセスに失敗しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Could not access the recording media.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
    63
   ],
   "jp": "記録メディアを抜いたり、\\n本体の電源を切ったりしないで下さい。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Do not remove the recording media\\nor turn off the system.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
    24
   ],
   "jp": "この行を削除しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Delete this line?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
    71
   ],
   "jp": "記録メディアをチェックしています。\\n記録メディアを抜かないでください。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Checking the recording media.\\nPlease do not remove it.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
    47
   ],
   "jp": "設定に変更がありました。\\n変更を反映しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Settings have been changed.\\nApply the changes?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
    69
   ],
   "jp": "編集内容に変更があります。\\n編集内容を保存してタイトルに戻りますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "There are unsaved edits.\\nSave them and return to the title screen?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
    24
   ],
   "jp": "タイトルに戻りますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Return to the title screen?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
    63
   ],
   "jp": "以前のクイックセーブに上書きしますが\\nクイックセーブしますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "This will overwrite your previous quicksave.\\nQuicksave now?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
    38
   ],
   "jp": "システムデータの作成を中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Cancel creating system data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
    48
   ],
   "jp": "システムデータはセーブ時に自動で作成されます。\\n",
-  "en": "",
-  "status": "new",
+  "en": "System data is created when you save.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
    38
   ],
   "jp": "セーブデータがロックされていました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "The save data was locked.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
    73
   ],
   "jp": "システムデータの変更がありました。\\nシステムデータのセーブを行いますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "The system data has changed.\\nSave system data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
    106
   ],
   "jp": "「君とこの果てることない暗闇を」の\\nクリアデータをチェックしています。\\n記録メディアを抜かないでください。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Checking clear data for\\n'With You, in This Endless Darkness.'\\nPlease do not remove the recording media.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
    98
   ],
   "jp": "「死と絶望を乗り越えて」の\\nクリアデータをチェックしています。\\n記録メディアを抜かないでください。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Checking clear data for\\n'Overcoming Death and Despair.'\\nPlease do not remove the recording media.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
    65
   ],
   "jp": "クリアデータを読み込みました。\\n新たなキーワードが追加されます。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Clear data loaded.\\nNew keywords have been added.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
    38
   ],
   "jp": "クリアデータが見つかりませんでした。\\n",
-  "en": "",
-  "status": "new",
+  "en": "No clear data was found.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
    67
   ],
   "jp": "「君とこの果てることない暗闇を」の\\nクリアデータが破損しています。\\n",
-  "en": "",
-  "status": "new",
+  "en": "The clear data is corrupted for\\n'With You, in This Endless Darkness.'\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
    59
   ],
   "jp": "「死と絶望を乗り越えて」の\\nクリアデータが破損しています。\\n",
-  "en": "",
-  "status": "new",
+  "en": "The clear data is corrupted for\\n'Overcoming Death and Despair.'\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
    38
   ],
   "jp": "クリアデータのロードを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Cancel loading clear data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
    75
   ],
   "jp": "クリアデータのロードに失敗しました。\\nクリアデータのロードを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Failed to load clear data.\\nCancel loading clear data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
    30
   ],
   "jp": "選択肢ジャンプを行いますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Jump to the next choice?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
    38
   ],
   "jp": "メニューにＲＵＬＥが追加されました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "RULE has been added to the menu.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
    79
   ],
   "jp": "システムデータはオートセーブされますが\\nシステムデータのロードを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "System data will still be autosaved.\\nCancel loading system data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
    30
   ],
   "jp": "スコアデータのセーブ中です。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Saving score data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
    38
   ],
   "jp": "スコアデータのセーブが終了しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Score data saved.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
    38
   ],
   "jp": "スコアデータのセーブに失敗しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Failed to save score data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
    38
   ],
   "jp": "スコアデータのセーブを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Cancel saving score data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
    128
   ],
   "jp": "スコアデータのセーブ中にスリープモードに移行した為、\\nスコアデータのセーブに失敗しました。\\nスコアデータのセーブを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "The system entered sleep mode while saving,\\nso the score data could not be saved.\\nCancel saving score data?\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
    30
   ],
   "jp": "スコアデータのロード中です。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Loading score data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
    38
   ],
   "jp": "スコアデータのロードが終了しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Score data loaded.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
    38
   ],
   "jp": "スコアデータのロードに失敗しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Failed to load score data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
    30
   ],
   "jp": "スコアデータが壊れています。\\n",
-  "en": "",
-  "status": "new",
+  "en": "The score data is corrupted.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
    54
   ],
   "jp": "スコアデータはパズルをクリア時に自動で作成されます。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Score data is created when you clear a puzzle.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
    38
   ],
   "jp": "スコアデータのロードに失敗しました。\\n",
-  "en": "",
-  "status": "new",
+  "en": "Failed to load score data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
    30
   ],
   "jp": "スコアデータが存在しません。\\n",
-  "en": "",
-  "status": "new",
+  "en": "There is no score data.\\n",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
    75
   ],
   "jp": "スコアデータはオートセーブされますが\\nスコアデータのロードを中止しますか？\\n",
-  "en": "",
-  "status": "new",
+  "en": "Score data will still be autosaved.\\nCancel loading score data?\\n",
+  "status": "done",
   "notes": ""
  }
 ]

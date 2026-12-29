@@ -6,8 +6,8 @@
    69280
   ],
   "jp": "地",
-  "en": "",
-  "status": "new",
+  "en": "Narration",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
    69292
   ],
   "jp": "昇",
-  "en": "",
-  "status": "new",
+  "en": "Noboru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
    69304
   ],
   "jp": "香菜",
-  "en": "",
-  "status": "new",
+  "en": "Kana",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
    69316
   ],
   "jp": "楓",
-  "en": "",
-  "status": "new",
+  "en": "Kaede",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
    69328
   ],
   "jp": "美紀",
-  "en": "",
-  "status": "new",
+  "en": "Miki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
    69340
   ],
   "jp": "圭介",
-  "en": "",
-  "status": "new",
+  "en": "Keisuke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
    69352
   ],
   "jp": "霞",
-  "en": "",
-  "status": "new",
+  "en": "Kasumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
    69364
   ],
   "jp": "紅春",
-  "en": "",
-  "status": "new",
+  "en": "Kureha",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
    69376
   ],
   "jp": "唯柚",
-  "en": "",
-  "status": "new",
+  "en": "Yuyu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
    69388
   ],
   "jp": "つむじ",
-  "en": "",
-  "status": "new",
+  "en": "Tsumuji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
    69400
   ],
   "jp": "はるか",
-  "en": "",
-  "status": "new",
+  "en": "Haruka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
    69412
   ],
   "jp": "樫沢",
-  "en": "",
-  "status": "new",
+  "en": "Kashizawa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
    69424
   ],
   "jp": "薫",
-  "en": "",
-  "status": "new",
+  "en": "Kaoru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
    69436
   ],
   "jp": "ジャック",
-  "en": "",
-  "status": "new",
+  "en": "Jack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
    69448
   ],
   "jp": "三人",
-  "en": "",
-  "status": "new",
+  "en": "All Three",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
    69460
   ],
   "jp": "合成",
-  "en": "",
-  "status": "new",
+  "en": "Composite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
    69472
   ],
   "jp": "？？？",
-  "en": "",
-  "status": "new",
+  "en": "???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
    69484
   ],
   "jp": "声",
-  "en": "",
-  "status": "new",
+  "en": "Voice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
    69496
   ],
   "jp": "少女",
-  "en": "",
-  "status": "new",
+  "en": "Girl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
    69508
   ],
   "jp": "少年",
-  "en": "",
-  "status": "new",
+  "en": "Boy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
    69520
   ],
   "jp": "女性",
-  "en": "",
-  "status": "new",
+  "en": "Woman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
    69532
   ],
   "jp": "中年男性",
-  "en": "",
-  "status": "new",
+  "en": "Older Man",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
    69544
   ],
   "jp": "青年",
-  "en": "",
-  "status": "new",
+  "en": "Young Man",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
    69556
   ],
   "jp": "男の子",
-  "en": "",
-  "status": "new",
+  "en": "Little Boy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
    69568
   ],
   "jp": "女の子",
-  "en": "",
-  "status": "new",
+  "en": "Little Girl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
    69580
   ],
   "jp": "警官",
-  "en": "",
-  "status": "new",
+  "en": "Policeman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
    69592
   ],
   "jp": "奇妙な男",
-  "en": "",
-  "status": "new",
+  "en": "Strange Man",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
    69604
   ],
   "jp": "お姉さん",
-  "en": "",
-  "status": "new",
+  "en": "Young Lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
    69616
   ],
   "jp": "少女の声",
-  "en": "",
-  "status": "new",
+  "en": "Girl's Voice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
    69628
   ],
   "jp": "少年の声",
-  "en": "",
-  "status": "new",
+  "en": "Boy's Voice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
    69640
   ],
   "jp": "カナえもん",
-  "en": "",
-  "status": "new",
+  "en": "Kanaemon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
    69652
   ],
   "jp": "ゆゆ？",
-  "en": "",
-  "status": "new",
+  "en": "Yuyu?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
    69664
   ],
   "jp": "男",
-  "en": "",
-  "status": "new",
+  "en": "Man",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
    69676
   ],
   "jp": "細身の男性",
-  "en": "",
-  "status": "new",
+  "en": "Slim Man",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
    69688
   ],
   "jp": "巨乳の女性",
-  "en": "",
-  "status": "new",
+  "en": "Busty Woman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
    69700
   ],
   "jp": "高円寺",
-  "en": "",
-  "status": "new",
+  "en": "Koenji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
    69712
   ],
   "jp": "Ｘ",
-  "en": "",
-  "status": "new",
+  "en": "X",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
    69724
   ],
   "jp": "女の子の声",
-  "en": "",
-  "status": "new",
+  "en": "Girl's Voice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
    69736
   ],
   "jp": "春樹",
-  "en": "",
-  "status": "new",
+  "en": "Haruki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
    69748
   ],
   "jp": "夏海",
-  "en": "",
-  "status": "new",
+  "en": "Natsumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
    69760
   ],
   "jp": "知輪",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
    69772
   ],
   "jp": "秋口",
-  "en": "",
-  "status": "new",
+  "en": "Akiguchi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
    69784
   ],
   "jp": "友田",
-  "en": "",
-  "status": "new",
+  "en": "Tomoda",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
    69796
   ],
   "jp": "ヤンデル",
-  "en": "",
-  "status": "new",
+  "en": "Yanderu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
    69808
   ],
   "jp": "冬木",
-  "en": "",
-  "status": "new",
+  "en": "Fuyuki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
    69820
   ],
   "jp": "颯希",
-  "en": "",
-  "status": "new",
+  "en": "Satsuki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
    69832
   ],
   "jp": "女生徒２の声",
-  "en": "",
-  "status": "new",
+  "en": "Girl 2 Voice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
    69844
   ],
   "jp": "女生徒",
-  "en": "",
-  "status": "new",
+  "en": "Schoolgirl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,8 +534,8 @@
    69856
   ],
   "jp": "女生徒２",
-  "en": "",
-  "status": "new",
+  "en": "Schoolgirl 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
    69868
   ],
   "jp": "妹",
-  "en": "",
-  "status": "new",
+  "en": "Little Sister",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
    69880
   ],
   "jp": "男子生徒",
-  "en": "",
-  "status": "new",
+  "en": "Schoolboy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
    69892
   ],
   "jp": "女子生徒",
-  "en": "",
-  "status": "new",
+  "en": "Schoolgirl",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
    69904
   ],
   "jp": "先生",
-  "en": "",
-  "status": "new",
+  "en": "Teacher",
+  "status": "done",
   "notes": ""
  },
  {
@@ -589,8 +589,8 @@
    69916
   ],
   "jp": "チャイム",
-  "en": "",
-  "status": "new",
+  "en": "School Bell",
+  "status": "done",
   "notes": ""
  },
  {
@@ -600,8 +600,8 @@
    69928
   ],
   "jp": "西野",
-  "en": "",
-  "status": "new",
+  "en": "Nishino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
    70120
   ],
   "jp": "ぴよ",
-  "en": "",
-  "status": "new",
+  "en": "Piyo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,8 +622,8 @@
    70132
   ],
   "jp": "にょん",
-  "en": "",
-  "status": "new",
+  "en": "Nyon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -633,8 +633,8 @@
    70144
   ],
   "jp": "猫",
-  "en": "",
-  "status": "new",
+  "en": "Cat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1124,8 +1124,8 @@
    222676
   ],
   "jp": "ダミーだよう",
-  "en": "",
-  "status": "new",
+  "en": "It's a Dummyyy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1135,8 +1135,8 @@
    222684
   ],
   "jp": "プロローグ",
-  "en": "",
-  "status": "new",
+  "en": "Prologue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1146,8 +1146,8 @@
    222692
   ],
   "jp": "不機嫌な幼馴染",
-  "en": "",
-  "status": "new",
+  "en": "A Grumpy Childhood Friend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1157,8 +1157,8 @@
    222700
   ],
   "jp": "早すぎる配送",
-  "en": "",
-  "status": "new",
+  "en": "The Premature Delivery",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1168,8 +1168,8 @@
    222708
   ],
   "jp": "ぶつかったのは美術部の後輩でした",
-  "en": "",
-  "status": "new",
+  "en": "I Bumped into My Art Club Junior",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1179,8 +1179,8 @@
    222716
   ],
   "jp": "だれにしようかな？",
-  "en": "",
-  "status": "new",
+  "en": "Who Shall I Choose?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1190,8 +1190,8 @@
    222724
   ],
   "jp": "物忘れに注意",
-  "en": "",
-  "status": "new",
+  "en": "Beware of Forgetfulness",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1201,8 +1201,8 @@
    222732
   ],
   "jp": "ウソは災いの元",
-  "en": "",
-  "status": "new",
+  "en": "Lies Are the Root of All Evil",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1212,8 +1212,8 @@
    222740
   ],
   "jp": "言葉のアヤ",
-  "en": "",
-  "status": "new",
+  "en": "A Figure of Speech",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1223,8 +1223,8 @@
    222748
   ],
   "jp": "妹の手も借りたい",
-  "en": "",
-  "status": "new",
+  "en": "Even a Sister's Help Will Do",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1234,8 +1234,8 @@
    222756
   ],
   "jp": "友との誓い",
-  "en": "",
-  "status": "new",
+  "en": "A Vow Between Friends",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1245,8 +1245,8 @@
    222764
   ],
   "jp": "思い出した約束は……",
-  "en": "",
-  "status": "new",
+  "en": "The Promise I Remembered...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,8 +1256,8 @@
    222772
   ],
   "jp": "デジャヴな昼食",
-  "en": "",
-  "status": "new",
+  "en": "Deja Vu Lunch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
    222780
   ],
   "jp": "臨界点",
-  "en": "",
-  "status": "new",
+  "en": "Critical Point",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1278,8 +1278,8 @@
    222788
   ],
   "jp": "半狂乱",
-  "en": "",
-  "status": "new",
+  "en": "Half-Crazed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1289,8 +1289,8 @@
    222796
   ],
   "jp": "大正解",
-  "en": "",
-  "status": "new",
+  "en": "Exactly Right",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1300,8 +1300,8 @@
    222804
   ],
   "jp": "ハッピーバースデー",
-  "en": "",
-  "status": "new",
+  "en": "Happy Birthday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1311,8 +1311,8 @@
    222812
   ],
   "jp": "ゆび切りげんまん",
-  "en": "",
-  "status": "new",
+  "en": "Pinky Swear",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1322,8 +1322,8 @@
    222820
   ],
   "jp": "注文の多い図書委員",
-  "en": "",
-  "status": "new",
+  "en": "The Librarian of Many Orders",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1333,8 +1333,8 @@
    222828
   ],
   "jp": "クラスメイトとして気になること",
-  "en": "",
-  "status": "new",
+  "en": "Curious, as a Classmate",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1344,8 +1344,8 @@
    222836
   ],
   "jp": "みだれ紙",
-  "en": "",
-  "status": "new",
+  "en": "Tangled Pages",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1355,8 +1355,8 @@
    222844
   ],
   "jp": "○様の耳はロバの耳",
-  "en": "",
-  "status": "new",
+  "en": "King So-and-So Has Donkey's Ears",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1366,8 +1366,8 @@
    222852
   ],
   "jp": "兄者の贈り物",
-  "en": "",
-  "status": "new",
+  "en": "The Gift of the Big Bro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1377,8 +1377,8 @@
    222860
   ],
   "jp": "Ａｓ　Ｙｏｕ　Ｌｏｖｅ　Ｉｔ",
-  "en": "",
-  "status": "new",
+  "en": "As You Love It",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1388,8 +1388,8 @@
    222868
   ],
   "jp": "水着の踊子",
-  "en": "",
-  "status": "new",
+  "en": "The Swimsuit Dancer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
    222876
   ],
   "jp": "愛読書の感想",
-  "en": "",
-  "status": "new",
+  "en": "Thoughts on a Favorite Book",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1410,8 +1410,8 @@
    222884
   ],
   "jp": "颯希雨",
-  "en": "",
-  "status": "new",
+  "en": "Satsuki Showers",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1421,8 +1421,8 @@
    222892
   ],
   "jp": "ぐっど・ばい",
-  "en": "",
-  "status": "new",
+  "en": "Good-Bye",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1432,8 +1432,8 @@
    222900
   ],
   "jp": "それから……",
-  "en": "",
-  "status": "new",
+  "en": "And Then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1443,8 +1443,8 @@
    222908
   ],
   "jp": "箱の中から見た同級生の裏面",
-  "en": "",
-  "status": "new",
+  "en": "Her Dark Side, Seen from a Box",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1454,8 +1454,8 @@
    222916
   ],
   "jp": "チワと最初の鬼ごっこ",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and the First Game of Tag",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1465,8 +1465,8 @@
    222924
   ],
   "jp": "チワとお買い物",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and Shopping",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1476,8 +1476,8 @@
    222932
   ],
   "jp": "チワと語らい",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and a Heart-to-Heart",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1487,8 +1487,8 @@
    222940
   ],
   "jp": "チワとイタズラ",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and Mischief",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1498,8 +1498,8 @@
    222948
   ],
   "jp": "チワと夕方の帰り道",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and the Sunset Walk Home",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1509,8 +1509,8 @@
    222956
   ],
   "jp": "チワとお弁当",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and a Boxed Lunch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1520,8 +1520,8 @@
    222964
   ],
   "jp": "チワとメール",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and Text Messages",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,8 +1531,8 @@
    222972
   ],
   "jp": "チワと嫉妬の炎",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and the Flames of Jealousy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,8 +1542,8 @@
    222980
   ],
   "jp": "チワと暴走",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and the Rampage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1553,8 +1553,8 @@
    222988
   ],
   "jp": "チワと最後の鬼ごっこ",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa and the Last Game of Tag",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1564,8 +1564,8 @@
    222996
   ],
   "jp": "チワと春樹とヘッドロック",
-  "en": "",
-  "status": "new",
+  "en": "Chiwa, Haruki, and a Headlock",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1575,8 +1575,8 @@
    223004
   ],
   "jp": "ペットと飼い主",
-  "en": "",
-  "status": "new",
+  "en": "Pet and Owner",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1586,8 +1586,8 @@
    223012
   ],
   "jp": "クリアおめでと！！",
-  "en": "",
-  "status": "new",
+  "en": "Congrats on Clearing It!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1598,8 +1598,8 @@
    223028
   ],
   "jp": "シーン名を設定してくださいよ～",
-  "en": "",
-  "status": "new",
+  "en": "Please Set a Scene Name~",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -10,8 +10,8 @@
   ],
   "speaker": "",
   "jp": "今日はこのまま帰っちゃう（夏海）",
-  "en": "",
-  "status": "new",
+  "en": "Just head home for today (Natsumi)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25,8 +25,8 @@
   ],
   "speaker": "",
   "jp": "本を借りに図書室へ行く （秋口）",
-  "en": "",
-  "status": "new",
+  "en": "Go borrow a book from the library (Akiguchi)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   ],
   "speaker": "",
   "jp": "拾った定期を渡しに行く （冬木）",
-  "en": "",
-  "status": "new",
+  "en": "Go return the pass I picked up (Fuyuki)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   ],
   "speaker": "地",
   "jp": "テステス",
-  "en": "",
-  "status": "new",
+  "en": "Testing, testing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   ],
   "speaker": "地",
   "jp": "テステス2",
-  "en": "",
-  "status": "new",
+  "en": "Testing, testing 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   ],
   "speaker": "地",
   "jp": "テステス3",
-  "en": "",
-  "status": "new",
+  "en": "Testing, testing 3",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -17,3 +17,7 @@ D1-D9 come from the harness prompt's standing answers for one-shot runs (2026-12
 | D7 | 2026-12-27 | Existing saves, memory cards, savestates | user supplies, none | None provided: build the debug tool |
 | D8 | 2026-12-27 | Review agent | claude, codex, opencode, antigravity | codex (`review_agent.py`, `vqa.py`) |
 | D9 | 2026-12-27 | Publishing | - | Commit and push to main. Never `gh release create`, never change repo visibility: the run ends at a built, verified release zip |
+| D10 | 2026-12-29 | Heroine name spellings (agent default, D6) | `NAME00` plates, Hepburn | Hepburn without macrons: the plates are unused placeholder art, not an official spelling |
+| D11 | 2026-12-29 | Subtitle 彼女がやんじゃったらどうするの？ (agent default) | literal, "What If She Goes Yandere?" | "What If She Goes Yandere?" under the Japanese logo (D5) |
+| D12 | 2026-12-29 | Staff name readings (agent default) | leave Japanese, usual readings | Usual readings; no source confirms them, so a correction from the staff or a player wins |
+| D13 | 2026-12-29 | メール on phones (agent default) | e-mail, text | "text", as in the menu title "Chiwa and Text Messages" |

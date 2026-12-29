@@ -10,8 +10,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー1",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25,8 +25,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー2",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー3",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   ],
   "speaker": "",
   "jp": "相沢デバッグ",
-  "en": "",
-  "status": "new",
+  "en": "Aizawa Debug",
+  "status": "done",
   "notes": ""
  },
  {
@@ -90,8 +90,8 @@
   ],
   "speaker": "",
   "jp": "空き",
-  "en": "",
-  "status": "new",
+  "en": "Empty",
+  "status": "done",
   "notes": ""
  }
 ]

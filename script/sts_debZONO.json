@@ -10,8 +10,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー1",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25,8 +25,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー2",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー3",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー4",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー5",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー6",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 6",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   ],
   "speaker": "",
   "jp": "BUテスト",
-  "en": "",
-  "status": "new",
+  "en": "BU Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   ],
   "speaker": "",
   "jp": "選択肢テスト",
-  "en": "",
-  "status": "new",
+  "en": "Choice Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   ],
   "speaker": "",
   "jp": "KWテスト",
-  "en": "",
-  "status": "new",
+  "en": "KW Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   ],
   "speaker": "",
   "jp": "BUベタテスト",
-  "en": "",
-  "status": "new",
+  "en": "BU Fill Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   ],
   "speaker": "",
   "jp": "バックログテスト",
-  "en": "",
-  "status": "new",
+  "en": "Backlog Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   ],
   "speaker": "",
   "jp": "トゥルー設定",
-  "en": "",
-  "status": "new",
+  "en": "True Route Setup",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   ],
   "speaker": "",
   "jp": "移動テスト",
-  "en": "",
-  "status": "new",
+  "en": "Movement Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   ],
   "speaker": "",
   "jp": "アイテムテスト",
-  "en": "",
-  "status": "new",
+  "en": "Item Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   ],
   "speaker": "",
   "jp": "移動人物設定テスト",
-  "en": "",
-  "status": "new",
+  "en": "Movement Character Setup Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   ],
   "speaker": "",
   "jp": "投票アニメテスト",
-  "en": "",
-  "status": "new",
+  "en": "Voting Animation Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   ],
   "speaker": "",
   "jp": "プロフィールテスト",
-  "en": "",
-  "status": "new",
+  "en": "Profile Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   ],
   "speaker": "",
   "jp": "おっきいBUテスト",
-  "en": "",
-  "status": "new",
+  "en": "Big BU Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   ],
   "speaker": "",
   "jp": "シーン名設定テスト",
-  "en": "",
-  "status": "new",
+  "en": "Scene Name Setup Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   ],
   "speaker": "",
   "jp": "BGMテスト",
-  "en": "",
-  "status": "new",
+  "en": "BGM Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   ],
   "speaker": "",
   "jp": "イベントCGテスト",
-  "en": "",
-  "status": "new",
+  "en": "Event CG Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   ],
   "speaker": "",
   "jp": "ゲームオーバーテスト",
-  "en": "",
-  "status": "new",
+  "en": "Game Over Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   ],
   "speaker": "",
   "jp": "キーワード残りテスト",
-  "en": "",
-  "status": "new",
+  "en": "Remaining Keywords Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   ],
   "speaker": "",
   "jp": "キーワードキャンセル不可",
-  "en": "",
-  "status": "new",
+  "en": "Keyword Cancel Disabled",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   ],
   "speaker": "",
   "jp": "BUむｰぶてすと",
-  "en": "",
-  "status": "new",
+  "en": "BU Move Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   ],
   "speaker": "",
   "jp": "移動場所設定テスト",
-  "en": "",
-  "status": "new",
+  "en": "Movement Location Setup Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   ],
   "speaker": "",
   "jp": "閉じテスト",
-  "en": "",
-  "status": "new",
+  "en": "Close Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   ],
   "speaker": "",
   "jp": "ルールオープンテスト",
-  "en": "",
-  "status": "new",
+  "en": "Rule Open Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   ],
   "speaker": "",
   "jp": "ボイステスト",
-  "en": "",
-  "status": "new",
+  "en": "Voice Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   ],
   "speaker": "",
   "jp": "EVベタテスト",
-  "en": "",
-  "status": "new",
+  "en": "EV Fill Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   ],
   "speaker": "",
   "jp": "KWあれこれテスト",
-  "en": "",
-  "status": "new",
+  "en": "KW Misc Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   ],
   "speaker": "",
   "jp": "9行テスト",
-  "en": "",
-  "status": "new",
+  "en": "9-Line Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   ],
   "speaker": "",
   "jp": "拡大テスト",
-  "en": "",
-  "status": "new",
+  "en": "Zoom Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,8 +505,8 @@
   ],
   "speaker": "",
   "jp": "段階フェードテスト",
-  "en": "",
-  "status": "new",
+  "en": "Step Fade Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,8 +534,8 @@
   ],
   "speaker": "",
   "jp": "未実装",
-  "en": "",
-  "status": "new",
+  "en": "Not Implemented",
+  "status": "done",
   "notes": ""
  },
  {
@@ -549,8 +549,8 @@
   ],
   "speaker": "",
   "jp": "あｰｰｰ",
-  "en": "",
-  "status": "new",
+  "en": "Ahhh",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,8 +564,8 @@
   ],
   "speaker": "",
   "jp": "いｰｰｰ",
-  "en": "",
-  "status": "new",
+  "en": "Eeee",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,8 +579,8 @@
   ],
   "speaker": "",
   "jp": "樫沢に従う",
-  "en": "",
-  "status": "new",
+  "en": "Obey Kashizawa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -594,8 +594,8 @@
   ],
   "speaker": "",
   "jp": "信用できない",
-  "en": "",
-  "status": "new",
+  "en": "Can't trust him",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   ],
   "speaker": "",
   "jp": "うざい",
-  "en": "",
-  "status": "new",
+  "en": "Annoying",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,8 +639,8 @@
   ],
   "speaker": "",
   "jp": "なにいってんの?",
-  "en": "",
-  "status": "new",
+  "en": "What are you talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,8 +654,8 @@
   ],
   "speaker": "",
   "jp": "空気読んで",
-  "en": "",
-  "status": "new",
+  "en": "Read the room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -669,8 +669,8 @@
   ],
   "speaker": "",
   "jp": "うひゃｰ!",
-  "en": "",
-  "status": "new",
+  "en": "Yikes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   ],
   "speaker": "",
   "jp": "うひゃｰ?",
-  "en": "",
-  "status": "new",
+  "en": "Yikes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   ],
   "speaker": "",
   "jp": "うひゃｰ!?",
-  "en": "",
-  "status": "new",
+  "en": "Yikes!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -714,8 +714,8 @@
   ],
   "speaker": "",
   "jp": "うひゃひゃひゃｰ!?",
-  "en": "",
-  "status": "new",
+  "en": "Yi-yi-yikes!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -729,8 +729,8 @@
   ],
   "speaker": "",
   "jp": "ん!",
-  "en": "",
-  "status": "new",
+  "en": "Mm!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -744,8 +744,8 @@
   ],
   "speaker": "",
   "jp": "んん?",
-  "en": "",
-  "status": "new",
+  "en": "Mmm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -759,8 +759,8 @@
   ],
   "speaker": "",
   "jp": "んんんw",
-  "en": "",
-  "status": "new",
+  "en": "Mmmm lol",
+  "status": "done",
   "notes": ""
  },
  {
@@ -774,8 +774,8 @@
   ],
   "speaker": "",
   "jp": "んんんん＞＜",
-  "en": "",
-  "status": "new",
+  "en": "Mmmmm ><",
+  "status": "done",
   "notes": ""
  },
  {
@@ -789,8 +789,8 @@
   ],
   "speaker": "",
   "jp": "んんんんん^^",
-  "en": "",
-  "status": "new",
+  "en": "Mmmmmm ^^",
+  "status": "done",
   "notes": ""
  },
  {
@@ -804,8 +804,8 @@
   ],
   "speaker": "",
   "jp": "35歳",
-  "en": "",
-  "status": "new",
+  "en": "35 years old",
+  "status": "done",
   "notes": ""
  },
  {
@@ -819,8 +819,8 @@
   ],
   "speaker": "",
   "jp": "18歳",
-  "en": "",
-  "status": "new",
+  "en": "18 years old",
+  "status": "done",
   "notes": ""
  },
  {
@@ -834,8 +834,8 @@
   ],
   "speaker": "",
   "jp": "43歳",
-  "en": "",
-  "status": "new",
+  "en": "43 years old",
+  "status": "done",
   "notes": ""
  },
  {
@@ -849,8 +849,8 @@
   ],
   "speaker": "",
   "jp": "彼氏いないでしょ?",
-  "en": "",
-  "status": "new",
+  "en": "You don't have a boyfriend, do you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,8 +864,8 @@
   ],
   "speaker": "",
   "jp": "もてないでしょ?",
-  "en": "",
-  "status": "new",
+  "en": "You're not popular with guys, are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   ],
   "speaker": "",
   "jp": "ジャックさんとはどういう関係?",
-  "en": "",
-  "status": "new",
+  "en": "What's your relationship with Jack-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -898,8 +898,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "123456789012345678901234",
-  "en": "",
-  "status": "new",
+  "en": "123456789012345678901234",
+  "status": "done",
   "notes": ""
  },
  {
@@ -915,8 +915,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "これくらいの文字数が最大になるっぽいんですけども",
-  "en": "",
-  "status": "new",
+  "en": "This seems to be about the maximum length, but",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,8 +930,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "どんな感じになっていますでしょうかねぇぇぇぇぇ。",
-  "en": "",
-  "status": "new",
+  "en": "how is it all looking, I wonderrrrr?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,8 +945,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "ひとよひとよにひとみごろ",
-  "en": "",
-  "status": "new",
+  "en": "I wish I knew if I was doing better.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -960,8 +960,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "0.141421356",
-  "en": "",
-  "status": "new",
+  "en": "0.141421356",
+  "status": "done",
   "notes": ""
  },
  {
@@ -975,8 +975,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "ひとなみにおごれや",
-  "en": "",
-  "status": "new",
+  "en": "I finally got it! 0 wrong, 0 mistakes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -990,8 +990,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "0.17320508",
-  "en": "",
-  "status": "new",
+  "en": "0.17320508",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1005,8 +1005,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "サイババ",
-  "en": "",
-  "status": "new",
+  "en": "Sai Baba",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1020,8 +1020,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "ユリ・ゲラー",
-  "en": "",
-  "status": "new",
+  "en": "Uri Geller",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   ],
   "speaker": "カナえもん",
   "jp": "ミスター・マリック",
-  "en": "",
-  "status": "new",
+  "en": "Mr. Maric",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1050,8 +1050,8 @@
   ],
   "speaker": "地",
   "jp": "おなかすいた",
-  "en": "",
-  "status": "new",
+  "en": "I'm hungry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1065,8 +1065,8 @@
   ],
   "speaker": "地",
   "jp": "いいかげん、すき家もあきてきた。",
-  "en": "",
-  "status": "new",
+  "en": "I'm getting pretty sick of Sukiya, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1080,8 +1080,8 @@
   ],
   "speaker": "地",
   "jp": "今日は給料日",
-  "en": "",
-  "status": "new",
+  "en": "Today's payday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1095,8 +1095,8 @@
   ],
   "speaker": "地",
   "jp": "銀行いかないと",
-  "en": "",
-  "status": "new",
+  "en": "Gotta go to the bank",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1110,8 +1110,8 @@
   ],
   "speaker": "地",
   "jp": "貯金しないと",
-  "en": "",
-  "status": "new",
+  "en": "Gotta save some money",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1125,8 +1125,8 @@
   ],
   "speaker": "地",
   "jp": "昼飯はたぶんカレー",
-  "en": "",
-  "status": "new",
+  "en": "Lunch will probably be curry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1140,8 +1140,8 @@
   ],
   "speaker": "地",
   "jp": "また太る",
-  "en": "",
-  "status": "new",
+  "en": "I'll get fat again",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1155,8 +1155,8 @@
   ],
   "speaker": "地",
   "jp": "太るとき",
-  "en": "",
-  "status": "new",
+  "en": "When I get fat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1170,8 +1170,8 @@
   ],
   "speaker": "地",
   "jp": "太れば",
-  "en": "",
-  "status": "new",
+  "en": "If I get fat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1185,8 +1185,8 @@
   ],
   "speaker": "地",
   "jp": "太らない",
-  "en": "",
-  "status": "new",
+  "en": "I don't get fat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1200,8 +1200,8 @@
   ],
   "speaker": "地",
   "jp": "しかしながら、クラシックダンジョンは面白い。",
-  "en": "",
-  "status": "new",
+  "en": "That said, Cladun is fun.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1215,8 +1215,8 @@
   ],
   "speaker": "地",
   "jp": "絵心があれば…",
-  "en": "",
-  "status": "new",
+  "en": "If only I could draw...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,8 +1230,8 @@
   ],
   "speaker": "地",
   "jp": "もっと面白いのにね…",
-  "en": "",
-  "status": "new",
+  "en": "it'd be even more fun...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1245,8 +1245,8 @@
   ],
   "speaker": "地",
   "jp": "絵心があったら、デザイナー目指してたよ。",
-  "en": "",
-  "status": "new",
+  "en": "If I could draw, I'd have gone into design.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1260,8 +1260,8 @@
   ],
   "speaker": "地",
   "jp": "まじでまじで。",
-  "en": "",
-  "status": "new",
+  "en": "For real, for real.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1275,8 +1275,8 @@
   ],
   "speaker": "地",
   "jp": "あｰミリオン売りたい",
-  "en": "",
-  "status": "new",
+  "en": "Ahh, I wanna sell a million copies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1290,8 +1290,8 @@
   ],
   "speaker": "地",
   "jp": "ディレクターやってみたいけども",
-  "en": "",
-  "status": "new",
+  "en": "I'd like to try being a director, but",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1305,8 +1305,8 @@
   ],
   "speaker": "地",
   "jp": "向いてないだろうなｰちきしょう",
-  "en": "",
-  "status": "new",
+  "en": "I'm probably not cut out for it, dammit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1320,8 +1320,8 @@
   ],
   "speaker": "地",
   "jp": "ゆうじゅうふだｰん!",
-  "en": "",
-  "status": "new",
+  "en": "Sooo indecisive!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1335,8 +1335,8 @@
   ],
   "speaker": "地",
   "jp": "カラオケいきたい",
-  "en": "",
-  "status": "new",
+  "en": "I wanna go to karaoke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1350,8 +1350,8 @@
   ],
   "speaker": "地",
   "jp": "腹からオモイっきり声を出す。",
-  "en": "",
-  "status": "new",
+  "en": "Belt it out from the gut, full blast.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1365,8 +1365,8 @@
   ],
   "speaker": "地",
   "jp": "最高に気持ちが良い。",
-  "en": "",
-  "status": "new",
+  "en": "It feels amazing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1380,8 +1380,8 @@
   ],
   "speaker": "地",
   "jp": "甘いもの食べたい",
-  "en": "",
-  "status": "new",
+  "en": "I want something sweet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1395,8 +1395,8 @@
   ],
   "speaker": "地",
   "jp": "プリンぷりん。",
-  "en": "",
-  "status": "new",
+  "en": "Pudding, jiggly pudding.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1410,8 +1410,8 @@
   ],
   "speaker": "地",
   "jp": "カレープリン",
-  "en": "",
-  "status": "new",
+  "en": "Curry pudding",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1425,8 +1425,8 @@
   ],
   "speaker": "地",
   "jp": "カレーカステラ",
-  "en": "",
-  "status": "new",
+  "en": "Curry castella",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1440,8 +1440,8 @@
   ],
   "speaker": "地",
   "jp": "カレーシュークリーム",
-  "en": "",
-  "status": "new",
+  "en": "Curry cream puffs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1455,8 +1455,8 @@
   ],
   "speaker": "地",
   "jp": "探したらありそう",
-  "en": "",
-  "status": "new",
+  "en": "They probably exist if you look",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1476,8 +1476,8 @@
   ],
   "speaker": "地 / 美紀",
   "jp": "うひゃｰ!!",
-  "en": "",
-  "status": "new",
+  "en": "Yikes!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1491,8 +1491,8 @@
   ],
   "speaker": "樫沢",
   "jp": "みなさん、全員、僕に投票してください",
-  "en": "",
-  "status": "new",
+  "en": "Everyone, please cast all your votes for me",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1506,8 +1506,8 @@
   ],
   "speaker": "樫沢",
   "jp": "ご協力ありがとうございます。",
-  "en": "",
-  "status": "new",
+  "en": "Thank you for your cooperation.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1521,8 +1521,8 @@
   ],
   "speaker": "樫沢",
   "jp": "…まぁいいでしょう。",
-  "en": "",
-  "status": "new",
+  "en": "...Oh, very well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1536,8 +1536,8 @@
   ],
   "speaker": "唯柚",
   "jp": "あぅぅ……ぐすっ……お花ぁ……",
-  "en": "",
-  "status": "new",
+  "en": "Awww... *sniff*... my flowersss...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1551,8 +1551,8 @@
   ],
   "speaker": "唯柚",
   "jp": "ですよね…",
-  "en": "",
-  "status": "new",
+  "en": "I figured...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1566,8 +1566,8 @@
   ],
   "speaker": "唯柚",
   "jp": "ですよね……",
-  "en": "",
-  "status": "new",
+  "en": "I figured......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1581,8 +1581,8 @@
   ],
   "speaker": "唯柚",
   "jp": "ですよね………",
-  "en": "",
-  "status": "new",
+  "en": "I figured.........",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1602,8 +1602,8 @@
   ],
   "speaker": "美紀 / 地",
   "jp": "うひゃｰ!",
-  "en": "",
-  "status": "new",
+  "en": "Yikes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1617,8 +1617,8 @@
   ],
   "speaker": "美紀",
   "jp": "マネしないでください",
-  "en": "",
-  "status": "new",
+  "en": "Please don't copy me",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1632,8 +1632,8 @@
   ],
   "speaker": "美紀",
   "jp": "うひゃｰですよ",
-  "en": "",
-  "status": "new",
+  "en": "Yes, yikes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1647,8 +1647,8 @@
   ],
   "speaker": "美紀",
   "jp": "何驚いてるんですか",
-  "en": "",
-  "status": "new",
+  "en": "What are you so surprised about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1662,8 +1662,8 @@
   ],
   "speaker": "美紀",
   "jp": "ふざけないでください",
-  "en": "",
-  "status": "new",
+  "en": "Please don't mess around",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1677,8 +1677,8 @@
   ],
   "speaker": "西野",
   "jp": "ん、何だね?",
-  "en": "",
-  "status": "new",
+  "en": "Mm, what is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1692,8 +1692,8 @@
   ],
   "speaker": "西野",
   "jp": "何か用かね?",
-  "en": "",
-  "status": "new",
+  "en": "Do you need something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1707,8 +1707,8 @@
   ],
   "speaker": "西野",
   "jp": "ん",
-  "en": "",
-  "status": "new",
+  "en": "Mm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1722,8 +1722,8 @@
   ],
   "speaker": "西野",
   "jp": "んん",
-  "en": "",
-  "status": "new",
+  "en": "Mmm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1737,8 +1737,8 @@
   ],
   "speaker": "西野",
   "jp": "んんん",
-  "en": "",
-  "status": "new",
+  "en": "Mmmm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1752,8 +1752,8 @@
   ],
   "speaker": "西野",
   "jp": "んんんん",
-  "en": "",
-  "status": "new",
+  "en": "Mmmmm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1767,8 +1767,8 @@
   ],
   "speaker": "西野",
   "jp": "んんんんん",
-  "en": "",
-  "status": "new",
+  "en": "Mmmmmm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1782,8 +1782,8 @@
   ],
   "speaker": "薫",
   "jp": "いくつに見える?",
-  "en": "",
-  "status": "new",
+  "en": "How old do I look?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1797,8 +1797,8 @@
   ],
   "speaker": "薫",
   "jp": "ひどい…",
-  "en": "",
-  "status": "new",
+  "en": "How mean...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1812,8 +1812,8 @@
   ],
   "speaker": "薫",
   "jp": "そんなに若く見えますか?",
-  "en": "",
-  "status": "new",
+  "en": "Do I really look that young?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1827,8 +1827,8 @@
   ],
   "speaker": "薫",
   "jp": "……逮捕します。",
-  "en": "",
-  "status": "new",
+  "en": "...You're under arrest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1842,8 +1842,8 @@
   ],
   "speaker": "薫",
   "jp": "ほっといてください",
-  "en": "",
-  "status": "new",
+  "en": "Leave me alone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1857,8 +1857,8 @@
   ],
   "speaker": "薫",
   "jp": "し、失礼ですね…",
-  "en": "",
-  "status": "new",
+  "en": "H-How rude...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1872,8 +1872,8 @@
   ],
   "speaker": "薫",
   "jp": "追うものと追われるもの…",
-  "en": "",
-  "status": "new",
+  "en": "The chaser and the chased...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1887,8 +1887,8 @@
   ],
   "speaker": "薫",
   "jp": "ですかね…",
-  "en": "",
-  "status": "new",
+  "en": "or something like that, maybe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1902,8 +1902,8 @@
   ],
   "speaker": "西野",
   "jp": "ん、出とるのかね???",
-  "en": "",
-  "status": "new",
+  "en": "Mm, am I showing up???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1919,8 +1919,8 @@
   ],
   "speaker": "美紀",
   "jp": "うひゃｰ!!!",
-  "en": "",
-  "status": "new",
+  "en": "Yikes!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1934,8 +1934,8 @@
   ],
   "speaker": "美紀",
   "jp": "うひゃｰ!!!!",
-  "en": "",
-  "status": "new",
+  "en": "Yikes!!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   ],
   "speaker": "ジャック / 唯柚",
   "jp": "ふひゃひゃひゃひゃ!!!",
-  "en": "",
-  "status": "new",
+  "en": "Fwahahahaha!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1966,8 +1966,8 @@
   ],
   "speaker": "ジャック",
   "jp": "ふひゃひゃひゃひゃ!!!!",
-  "en": "",
-  "status": "new",
+  "en": "Fwahahahaha!!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1981,8 +1981,8 @@
   ],
   "speaker": "ジャック",
   "jp": "ふひゃひゃひゃひゃ!!!!!",
-  "en": "",
-  "status": "new",
+  "en": "Fwahahahaha!!!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1996,8 +1996,8 @@
   ],
   "speaker": "薫",
   "jp": "出てる???",
-  "en": "",
-  "status": "new",
+  "en": "Am I showing up???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,8 +2011,8 @@
   ],
   "speaker": "薫",
   "jp": "出てる!?",
-  "en": "",
-  "status": "new",
+  "en": "Am I showing up!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,8 +2026,8 @@
   ],
   "speaker": "薫",
   "jp": "出てるの!?",
-  "en": "",
-  "status": "new",
+  "en": "I'm really showing up!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2041,8 +2041,8 @@
   ],
   "speaker": "薫",
   "jp": "出てるのね…",
-  "en": "",
-  "status": "new",
+  "en": "So I am showing up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2056,8 +2056,8 @@
   ],
   "speaker": "薫",
   "jp": "もういいわよ…",
-  "en": "",
-  "status": "new",
+  "en": "That's enough...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   ],
   "speaker": "薫",
   "jp": "どうせ私なんか…",
-  "en": "",
-  "status": "new",
+  "en": "Who cares about me, anyway...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2086,8 +2086,8 @@
   ],
   "speaker": "昇",
   "jp": "ここは…?",
-  "en": "",
-  "status": "new",
+  "en": "Where is this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2101,8 +2101,8 @@
   ],
   "speaker": "香菜",
   "jp": "どこ…?",
-  "en": "",
-  "status": "new",
+  "en": "Where...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2116,8 +2116,8 @@
   ],
   "speaker": "楓",
   "jp": "私は…",
-  "en": "",
-  "status": "new",
+  "en": "I'm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2135,8 +2135,8 @@
   ],
   "speaker": "紅春 / 圭介 / 霞",
   "jp": "…",
-  "en": "",
-  "status": "new",
+  "en": "...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2150,8 +2150,8 @@
   ],
   "speaker": "樫沢",
   "jp": "本日はお集まりいただき、ありがとうございます。",
-  "en": "",
-  "status": "new",
+  "en": "Thank you all for gathering here today.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2165,8 +2165,8 @@
   ],
   "speaker": "樫沢",
   "jp": "今日はみなさんに殺し合いをしていただきます。",
-  "en": "",
-  "status": "new",
+  "en": "Today, I will be having you kill each other.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2180,8 +2180,8 @@
   ],
   "speaker": "ジャック",
   "jp": "ええ、そんな…",
-  "en": "",
-  "status": "new",
+  "en": "Whoa, no way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2195,8 +2195,8 @@
   ],
   "speaker": "唯柚",
   "jp": "お花お花お花!!!",
-  "en": "",
-  "status": "new",
+  "en": "Flowers, flowers, flowers!!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2210,8 +2210,8 @@
   ],
   "speaker": "樫沢",
   "jp": "ひどい有様だ…",
-  "en": "",
-  "status": "new",
+  "en": "What a dreadful sight...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2225,8 +2225,8 @@
   ],
   "speaker": "つむじ",
   "jp": "つむじと～",
-  "en": "",
-  "status": "new",
+  "en": "Tsumuji and~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2240,8 +2240,8 @@
   ],
   "speaker": "はるか",
   "jp": "はるかの～",
-  "en": "",
-  "status": "new",
+  "en": "Haruka's~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2255,8 +2255,8 @@
   ],
   "speaker": "地",
   "jp": "鉄人兵団!",
-  "en": "",
-  "status": "new",
+  "en": "Steel Troops!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2270,8 +2270,8 @@
   ],
   "speaker": "昇",
   "jp": "変わる～",
-  "en": "",
-  "status": "new",
+  "en": "Changing~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2285,8 +2285,8 @@
   ],
   "speaker": "昇",
   "jp": "変～わ～る～よ～",
-  "en": "",
-  "status": "new",
+  "en": "Chaaa~nging~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2300,8 +2300,8 @@
   ],
   "speaker": "昇",
   "jp": "立ち絵～が変わる～",
-  "en": "",
-  "status": "new",
+  "en": "The sprite~ is changing~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2315,8 +2315,8 @@
   ],
   "speaker": "昇",
   "jp": "よろ～こび～",
-  "en": "",
-  "status": "new",
+  "en": "Jooo~y~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2330,8 +2330,8 @@
   ],
   "speaker": "昇",
   "jp": "かなしみ～",
-  "en": "",
-  "status": "new",
+  "en": "Sorrow~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2345,8 +2345,8 @@
   ],
   "speaker": "昇",
   "jp": "ふふふふふ～～ふ～",
-  "en": "",
-  "status": "new",
+  "en": "Hmhmhmhmhm~~hm~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2362,8 +2362,8 @@
   ],
   "speaker": "地",
   "jp": "終わり",
-  "en": "",
-  "status": "new",
+  "en": "The end",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2403,8 +2403,8 @@
   ],
   "speaker": "昇 / 香菜 / 楓 / 美紀 / 圭介 / 霞 / 紅春 / 唯柚 / つむじ / はるか / 樫沢 / 薫 / ジャック / 西野",
   "jp": "なに?",
-  "en": "",
-  "status": "new",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2444,8 +2444,8 @@
   ],
   "speaker": "昇 / 香菜 / 楓 / 美紀 / 圭介 / 霞 / 紅春 / 唯柚 / つむじ / はるか / 樫沢 / 薫 / ジャック / 西野",
   "jp": "終わり?",
-  "en": "",
-  "status": "new",
+  "en": "The end?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2459,8 +2459,8 @@
   ],
   "speaker": "地",
   "jp": "殺人ゲーム",
-  "en": "",
-  "status": "new",
+  "en": "Murder Game",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2474,8 +2474,8 @@
   ],
   "speaker": "地",
   "jp": "ジャミング",
-  "en": "",
-  "status": "new",
+  "en": "Jamming",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2489,8 +2489,8 @@
   ],
   "speaker": "地",
   "jp": "本がいっぱい",
-  "en": "",
-  "status": "new",
+  "en": "So many books",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2504,8 +2504,8 @@
   ],
   "speaker": "地",
   "jp": "王将でバイトしてました",
-  "en": "",
-  "status": "new",
+  "en": "I used to work part-time at Ohsho",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,8 +2527,8 @@
   ],
   "speaker": "地",
   "jp": "カテゴリ",
-  "en": "",
-  "status": "new",
+  "en": "Category",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,8 +2542,8 @@
   ],
   "speaker": "地",
   "jp": "ゲーム",
-  "en": "",
-  "status": "new",
+  "en": "Game",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2557,8 +2557,8 @@
   ],
   "speaker": "地",
   "jp": "話題",
-  "en": "",
-  "status": "new",
+  "en": "Topic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2572,8 +2572,8 @@
   ],
   "speaker": "地",
   "jp": "場所",
-  "en": "",
-  "status": "new",
+  "en": "Place",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2587,8 +2587,8 @@
   ],
   "speaker": "地",
   "jp": "人物",
-  "en": "",
-  "status": "new",
+  "en": "Person",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2604,8 +2604,8 @@
   ],
   "speaker": "地",
   "jp": "その他",
-  "en": "",
-  "status": "new",
+  "en": "Other",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2619,8 +2619,8 @@
   ],
   "speaker": "地",
   "jp": "キャンセルされましたね。",
-  "en": "",
-  "status": "new",
+  "en": "It got canceled, didn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2634,8 +2634,8 @@
   ],
   "speaker": "はるか",
   "jp": "おなかすいた…",
-  "en": "",
-  "status": "new",
+  "en": "I'm hungry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2649,8 +2649,8 @@
   ],
   "speaker": "はるか",
   "jp": "あ、クッキー",
-  "en": "",
-  "status": "new",
+  "en": "Ah, a cookie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2664,8 +2664,8 @@
   ],
   "speaker": "はるか",
   "jp": "眠い…",
-  "en": "",
-  "status": "new",
+  "en": "So sleepy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2679,8 +2679,8 @@
   ],
   "speaker": "はるか",
   "jp": "気分リフレッシュ!",
-  "en": "",
-  "status": "new",
+  "en": "Feeling refreshed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2694,8 +2694,8 @@
   ],
   "speaker": "はるか",
   "jp": "お花なくしちゃった…",
-  "en": "",
-  "status": "new",
+  "en": "I lost my flower...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2709,8 +2709,8 @@
   ],
   "speaker": "はるか",
   "jp": "ありがとう…",
-  "en": "",
-  "status": "new",
+  "en": "Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2724,8 +2724,8 @@
   ],
   "speaker": "はるか",
   "jp": "火遊びがしたい年頃なの",
-  "en": "",
-  "status": "new",
+  "en": "I'm at that age where I wanna play with fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2739,8 +2739,8 @@
   ],
   "speaker": "はるか",
   "jp": "ヒャッハー!",
-  "en": "",
-  "status": "new",
+  "en": "Hyahaaa!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2754,8 +2754,8 @@
   ],
   "speaker": "はるか",
   "jp": "汚物は消毒だｰ!!",
-  "en": "",
-  "status": "new",
+  "en": "Time to sterilize the fiiilth!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2769,8 +2769,8 @@
   ],
   "speaker": "はるか",
   "jp": "電話貸してください。",
-  "en": "",
-  "status": "new",
+  "en": "Please let me use your phone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2784,8 +2784,8 @@
   ],
   "speaker": "はるか",
   "jp": "もしもし",
-  "en": "",
-  "status": "new",
+  "en": "Hello?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2799,8 +2799,8 @@
   ],
   "speaker": "はるか",
   "jp": "お金ほしいよう…",
-  "en": "",
-  "status": "new",
+  "en": "I want moneyyy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2814,8 +2814,8 @@
   ],
   "speaker": "はるか",
   "jp": "ま、二束三文にはなるか…",
-  "en": "",
-  "status": "new",
+  "en": "Well, it'd fetch a few pennies...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2829,8 +2829,8 @@
   ],
   "speaker": "はるか",
   "jp": "今何時?",
-  "en": "",
-  "status": "new",
+  "en": "What time is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2844,8 +2844,8 @@
   ],
   "speaker": "はるか",
   "jp": "ふｰん",
-  "en": "",
-  "status": "new",
+  "en": "Hmmm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2859,8 +2859,8 @@
   ],
   "speaker": "はるか",
   "jp": "あｰ、腹減ったなぁ…",
-  "en": "",
-  "status": "new",
+  "en": "Ahh, I'm starving...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2874,8 +2874,8 @@
   ],
   "speaker": "はるか",
   "jp": "たりねえよ",
-  "en": "",
-  "status": "new",
+  "en": "That ain't enough",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2889,8 +2889,8 @@
   ],
   "speaker": "はるか",
   "jp": "もうめんどくさい･･･",
-  "en": "",
-  "status": "new",
+  "en": "I can't be bothered anymore...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2904,8 +2904,8 @@
   ],
   "speaker": "はるか",
   "jp": "以上。",
-  "en": "",
-  "status": "new",
+  "en": "That's all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2921,8 +2921,8 @@
   ],
   "speaker": "西野",
   "jp": "やぁ、僕西野!",
-  "en": "",
-  "status": "new",
+  "en": "Hey, I'm Nishino!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2938,8 +2938,8 @@
   ],
   "speaker": "西野",
   "jp": "汚職議員だよ!!",
-  "en": "",
-  "status": "new",
+  "en": "The corrupt politician!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2953,8 +2953,8 @@
   ],
   "speaker": "西野",
   "jp": "今日は投票画面のテストに、",
-  "en": "",
-  "status": "new",
+  "en": "Thanks for coming to today's test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2968,8 +2968,8 @@
   ],
   "speaker": "西野",
   "jp": "来てくれてありがとう（^-^）",
-  "en": "",
-  "status": "new",
+  "en": "of the voting screen (^-^)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2983,8 +2983,8 @@
   ],
   "speaker": "西野",
   "jp": "じゃあ早速はじめるね!",
-  "en": "",
-  "status": "new",
+  "en": "Okay, let's get right to it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2998,8 +2998,8 @@
   ],
   "speaker": "西野",
   "jp": "投票画面が起動したよ!",
-  "en": "",
-  "status": "new",
+  "en": "The voting screen's up and running!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3013,8 +3013,8 @@
   ],
   "speaker": "西野",
   "jp": "やったね!!",
-  "en": "",
-  "status": "new",
+  "en": "Hooray!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3028,8 +3028,8 @@
   ],
   "speaker": "西野",
   "jp": "腕輪を接続するんだって!",
-  "en": "",
-  "status": "new",
+  "en": "It says to connect your bracelet!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3043,8 +3043,8 @@
   ],
   "speaker": "西野",
   "jp": "へｰ",
-  "en": "",
-  "status": "new",
+  "en": "Huhhh",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3058,8 +3058,8 @@
   ],
   "speaker": "西野",
   "jp": "役職が出てるよ!",
-  "en": "",
-  "status": "new",
+  "en": "Your role is showing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3073,8 +3073,8 @@
   ],
   "speaker": "西野",
   "jp": "ちゃんと覚えておいてね!",
-  "en": "",
-  "status": "new",
+  "en": "Make sure you remember it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3088,8 +3088,8 @@
   ],
   "speaker": "西野",
   "jp": "この中から誰かを選んで投票してね!",
-  "en": "",
-  "status": "new",
+  "en": "Pick someone from this group and vote!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3103,8 +3103,8 @@
   ],
   "speaker": "西野",
   "jp": "選ばれた人は死んじゃう可能性もあるから",
-  "en": "",
-  "status": "new",
+  "en": "Whoever gets picked could end up dead,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3118,8 +3118,8 @@
   ],
   "speaker": "西野",
   "jp": "慎重に考えてね!!",
-  "en": "",
-  "status": "new",
+  "en": "so think it over carefully!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3135,8 +3135,8 @@
   ],
   "speaker": "西野",
   "jp": "ええぇぇぇ!!??",
-  "en": "",
-  "status": "new",
+  "en": "Whaaaaat!!??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3150,8 +3150,8 @@
   ],
   "speaker": "西野",
   "jp": "ぼ、ぼくに死んでほしいってこと!?",
-  "en": "",
-  "status": "new",
+  "en": "Y-You mean you want me to die!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3165,8 +3165,8 @@
   ],
   "speaker": "西野",
   "jp": "集計中だから、ちょっと待ってね!",
-  "en": "",
-  "status": "new",
+  "en": "Votes are being counted, so hang on a bit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3180,8 +3180,8 @@
   ],
   "speaker": "西野",
   "jp": "それまで僕とお話しようよ!!",
-  "en": "",
-  "status": "new",
+  "en": "Come chat with me until then!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3195,8 +3195,8 @@
   ],
   "speaker": "西野",
   "jp": "探偵さんが、指名中だよ!",
-  "en": "",
-  "status": "new",
+  "en": "The detective is nominating someone!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3210,8 +3210,8 @@
   ],
   "speaker": "西野",
   "jp": "指名されたら、役職がバレチャウんだよ!",
-  "en": "",
-  "status": "new",
+  "en": "Once you're nominated, your role is exposed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3225,8 +3225,8 @@
   ],
   "speaker": "西野",
   "jp": "ドキドキしちゃうよね!!",
-  "en": "",
-  "status": "new",
+  "en": "Doesn't it make your heart pound!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3240,8 +3240,8 @@
   ],
   "speaker": "西野",
   "jp": "終わったよ!",
-  "en": "",
-  "status": "new",
+  "en": "It's over!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3255,8 +3255,8 @@
   ],
   "speaker": "西野",
   "jp": "お疲れ様!!",
-  "en": "",
-  "status": "new",
+  "en": "Good work!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3270,8 +3270,8 @@
   ],
   "speaker": "西野",
   "jp": "また来てね!!",
-  "en": "",
-  "status": "new",
+  "en": "Come again!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3285,8 +3285,8 @@
   ],
   "speaker": "西野",
   "jp": "あ!",
-  "en": "",
-  "status": "new",
+  "en": "Ah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3300,8 +3300,8 @@
   ],
   "speaker": "西野",
   "jp": "探偵さんの結果も見てみようよ!",
-  "en": "",
-  "status": "new",
+  "en": "Let's see the detective's results, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3315,8 +3315,8 @@
   ],
   "speaker": "西野",
   "jp": "つむじくんが、シリアルキラーだったの!?",
-  "en": "",
-  "status": "new",
+  "en": "Tsumuji-kun was the serial killer!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3330,8 +3330,8 @@
   ],
   "speaker": "西野",
   "jp": "こわいねｰ",
-  "en": "",
-  "status": "new",
+  "en": "Scaryyy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3345,8 +3345,8 @@
   ],
   "speaker": "西野",
   "jp": "これでホントに終わりだよ!",
-  "en": "",
-  "status": "new",
+  "en": "Now it's really over!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3360,8 +3360,8 @@
   ],
   "speaker": "西野",
   "jp": "また遊んでね!",
-  "en": "",
-  "status": "new",
+  "en": "Come play again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3375,8 +3375,8 @@
   ],
   "speaker": "地",
   "jp": "おっきいBUのテストだよｰ",
-  "en": "",
-  "status": "new",
+  "en": "Time for the biiig BU test!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3390,8 +3390,8 @@
   ],
   "speaker": "昇",
   "jp": "こんにちわ。",
-  "en": "",
-  "status": "new",
+  "en": "Hello.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3409,8 +3409,8 @@
   ],
   "speaker": "昇",
   "jp": "お、おっきくなっちゃった･･･",
-  "en": "",
-  "status": "new",
+  "en": "I-I got all big...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3424,8 +3424,8 @@
   ],
   "speaker": "昇",
   "jp": "左です",
-  "en": "",
-  "status": "new",
+  "en": "This is left",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3439,8 +3439,8 @@
   ],
   "speaker": "昇",
   "jp": "ライトです",
-  "en": "",
-  "status": "new",
+  "en": "This is right",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3454,8 +3454,8 @@
   ],
   "speaker": "地",
   "jp": "シーン名をプロローグにしてみたよ",
-  "en": "",
-  "status": "new",
+  "en": "I set the scene name to Prologue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3469,8 +3469,8 @@
   ],
   "speaker": "地",
   "jp": "シーン名をエピローグにしてみたよ",
-  "en": "",
-  "status": "new",
+  "en": "I set the scene name to Epilogue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3484,8 +3484,8 @@
   ],
   "speaker": "地",
   "jp": "BGMテストだよ",
-  "en": "",
-  "status": "new",
+  "en": "This is the BGM test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3499,8 +3499,8 @@
   ],
   "speaker": "地",
   "jp": "テスト1",
-  "en": "",
-  "status": "new",
+  "en": "Test 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3514,8 +3514,8 @@
   ],
   "speaker": "地",
   "jp": "テスト2",
-  "en": "",
-  "status": "new",
+  "en": "Test 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3529,8 +3529,8 @@
   ],
   "speaker": "地",
   "jp": "テスト3",
-  "en": "",
-  "status": "new",
+  "en": "Test 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3544,8 +3544,8 @@
   ],
   "speaker": "地",
   "jp": "テスト4",
-  "en": "",
-  "status": "new",
+  "en": "Test 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3559,8 +3559,8 @@
   ],
   "speaker": "昇",
   "jp": "CG出てますか?",
-  "en": "",
-  "status": "new",
+  "en": "Is the CG showing up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3574,8 +3574,8 @@
   ],
   "speaker": "昇",
   "jp": "CGどう?",
-  "en": "",
-  "status": "new",
+  "en": "How's the CG?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3591,8 +3591,8 @@
   ],
   "speaker": "昇",
   "jp": "どうどう?",
-  "en": "",
-  "status": "new",
+  "en": "Well? Well?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3606,8 +3606,8 @@
   ],
   "speaker": "昇",
   "jp": "差分だけど、どう?",
-  "en": "",
-  "status": "new",
+  "en": "It's a variant, but how is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3621,8 +3621,8 @@
   ],
   "speaker": "地",
   "jp": "キーワード聞けまへんで",
-  "en": "",
-  "status": "new",
+  "en": "Ya can't ask 'bout no keywords",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3636,8 +3636,8 @@
   ],
   "speaker": "地",
   "jp": "キーワード聞け末世",
-  "en": "",
-  "status": "new",
+  "en": "Ya can ask 'bout keywords till doomsday!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3651,8 +3651,8 @@
   ],
   "speaker": "地",
   "jp": "ゲームオーバーになったらｰ",
-  "en": "",
-  "status": "new",
+  "en": "When you get a game overrr",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3666,8 +3666,8 @@
   ],
   "speaker": "地",
   "jp": "どうなるの～～～",
-  "en": "",
-  "status": "new",
+  "en": "what happens~~~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3681,8 +3681,8 @@
   ],
   "speaker": "地",
   "jp": "こうなるの～～",
-  "en": "",
-  "status": "new",
+  "en": "This happens~~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3696,8 +3696,8 @@
   ],
   "speaker": "地",
   "jp": "わかった??",
-  "en": "",
-  "status": "new",
+  "en": "Got it??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3711,8 +3711,8 @@
   ],
   "speaker": "美紀",
   "jp": "うひゃｰ",
-  "en": "",
-  "status": "new",
+  "en": "Yikes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3726,8 +3726,8 @@
   ],
   "speaker": "美紀",
   "jp": "右にうひゃｰ!",
-  "en": "",
-  "status": "new",
+  "en": "Yikes to the right!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3741,8 +3741,8 @@
   ],
   "speaker": "美紀",
   "jp": "左にうひゃｰ!",
-  "en": "",
-  "status": "new",
+  "en": "Yikes to the left!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3756,8 +3756,8 @@
   ],
   "speaker": "美紀",
   "jp": "う･･･",
-  "en": "",
-  "status": "new",
+  "en": "Yi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3771,8 +3771,8 @@
   ],
   "speaker": "美紀",
   "jp": "う･･･ひゃ･･･",
-  "en": "",
-  "status": "new",
+  "en": "Yi...kes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3786,8 +3786,8 @@
   ],
   "speaker": "地",
   "jp": "オフィス跡",
-  "en": "",
-  "status": "new",
+  "en": "Abandoned Office",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3801,8 +3801,8 @@
   ],
   "speaker": "地",
   "jp": "書庫",
-  "en": "",
-  "status": "new",
+  "en": "Archives",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3816,8 +3816,8 @@
   ],
   "speaker": "地",
   "jp": "投票ホール",
-  "en": "",
-  "status": "new",
+  "en": "Voting Hall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3831,8 +3831,8 @@
   ],
   "speaker": "地",
   "jp": "第1会議室",
-  "en": "",
-  "status": "new",
+  "en": "Meeting Room 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3846,8 +3846,8 @@
   ],
   "speaker": "地",
   "jp": "休憩所",
-  "en": "",
-  "status": "new",
+  "en": "Break Room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3861,8 +3861,8 @@
   ],
   "speaker": "地",
   "jp": "閉じないよ",
-  "en": "",
-  "status": "new",
+  "en": "It won't close",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3876,8 +3876,8 @@
   ],
   "speaker": "地",
   "jp": "まだまだ",
-  "en": "",
-  "status": "new",
+  "en": "Not yet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3891,8 +3891,8 @@
   ],
   "speaker": "地",
   "jp": "閉じません",
-  "en": "",
-  "status": "new",
+  "en": "It's not closing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3906,8 +3906,8 @@
   ],
   "speaker": "地",
   "jp": "そろそろ",
-  "en": "",
-  "status": "new",
+  "en": "Any moment now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3921,8 +3921,8 @@
   ],
   "speaker": "地",
   "jp": "我慢できなく･･･",
-  "en": "",
-  "status": "new",
+  "en": "I can't hold back any...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3936,8 +3936,8 @@
   ],
   "speaker": "地",
   "jp": "閉じます",
-  "en": "",
-  "status": "new",
+  "en": "It's closing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3951,8 +3951,8 @@
   ],
   "speaker": "地",
   "jp": "ちゃんと閉じた?",
-  "en": "",
-  "status": "new",
+  "en": "Did it close right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3966,8 +3966,8 @@
   ],
   "speaker": "地",
   "jp": "閉じたならいいよ",
-  "en": "",
-  "status": "new",
+  "en": "If it closed, that's fine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3981,8 +3981,8 @@
   ],
   "speaker": "香菜",
   "jp": "メールが届いた",
-  "en": "",
-  "status": "new",
+  "en": "I got a text",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3996,8 +3996,8 @@
   ],
   "speaker": "香菜",
   "jp": "見れた?",
-  "en": "",
-  "status": "new",
+  "en": "Could you see it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4052,8 +4052,8 @@
   ],
   "speaker": "昇",
   "jp": "俺の名前は森崎昇",
-  "en": "",
-  "status": "new",
+  "en": "My name is Noboru Morisaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4067,8 +4067,8 @@
   ],
   "speaker": "香菜",
   "jp": "私は福沢諭吉よ。",
-  "en": "",
-  "status": "new",
+  "en": "I'm Yukichi Fukuzawa.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4082,8 +4082,8 @@
   ],
   "speaker": "香菜",
   "jp": "ユッキーってよんでね。",
-  "en": "",
-  "status": "new",
+  "en": "Call me Yukkie, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4097,8 +4097,8 @@
   ],
   "speaker": "楓",
   "jp": "私は浅川楓。",
-  "en": "",
-  "status": "new",
+  "en": "I'm Kaede Asakawa.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4112,8 +4112,8 @@
   ],
   "speaker": "楓",
   "jp": "で、こっちが…",
-  "en": "",
-  "status": "new",
+  "en": "And this is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4127,8 +4127,8 @@
   ],
   "speaker": "美紀",
   "jp": "笹木っす! 美紀っす!",
-  "en": "",
-  "status": "new",
+  "en": "I'm Miki! Miki Sasaki!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4142,8 +4142,8 @@
   ],
   "speaker": "圭介",
   "jp": "坂橋圭介です。",
-  "en": "",
-  "status": "new",
+  "en": "I'm Keisuke Sakahashi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4157,8 +4157,8 @@
   ],
   "speaker": "圭介",
   "jp": "で、こいつが･･･",
-  "en": "",
-  "status": "new",
+  "en": "And this one's...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4172,8 +4172,8 @@
   ],
   "speaker": "霞",
   "jp": "･･･み、三上霞です･･･。",
-  "en": "",
-  "status": "new",
+  "en": "...I-I'm Kasumi Mikami...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4187,8 +4187,8 @@
   ],
   "speaker": "紅春",
   "jp": "紅春です。",
-  "en": "",
-  "status": "new",
+  "en": "I'm Kureha.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4202,8 +4202,8 @@
   ],
   "speaker": "紅春",
   "jp": "紅春ですってば。",
-  "en": "",
-  "status": "new",
+  "en": "I said, I'm Kureha.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4217,8 +4217,8 @@
   ],
   "speaker": "唯柚",
   "jp": "脳みそお花畑。",
-  "en": "",
-  "status": "new",
+  "en": "My brain's a field of flowers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4232,8 +4232,8 @@
   ],
   "speaker": "唯柚",
   "jp": "高円寺唯柚です。",
-  "en": "",
-  "status": "new",
+  "en": "I'm Yuyu Koenji.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4247,8 +4247,8 @@
   ],
   "speaker": "唯柚",
   "jp": "ウザくてごめｰんね。",
-  "en": "",
-  "status": "new",
+  "en": "Sooorry for being annoying.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4262,8 +4262,8 @@
   ],
   "speaker": "つむじ",
   "jp": "体は子供、頭脳も子供!",
-  "en": "",
-  "status": "new",
+  "en": "Body of a child, brain of a child, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4277,8 +4277,8 @@
   ],
   "speaker": "つむじ",
   "jp": "こんにちわ、柏木つむじです。",
-  "en": "",
-  "status": "new",
+  "en": "Hello, I'm Tsumuji Kashiwagi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4292,8 +4292,8 @@
   ],
   "speaker": "はるか",
   "jp": "おにいちゃんなんて、別に好きじゃないんだから!",
-  "en": "",
-  "status": "new",
+  "en": "It's not like I like my brother or anything!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4307,8 +4307,8 @@
   ],
   "speaker": "はるか",
   "jp": "こんにちわ、柏木はるかです。",
-  "en": "",
-  "status": "new",
+  "en": "Hello, I'm Haruka Kashiwagi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4322,8 +4322,8 @@
   ],
   "speaker": "樫沢",
   "jp": "ムッツリスケベとよく言われます。",
-  "en": "",
-  "status": "new",
+  "en": "I'm often called a closet pervert.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4337,8 +4337,8 @@
   ],
   "speaker": "樫沢",
   "jp": "まあ事実なんですけどね。",
-  "en": "",
-  "status": "new",
+  "en": "Well, it is true, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4352,8 +4352,8 @@
   ],
   "speaker": "樫沢",
   "jp": "樫沢秀明でｰｰｰすすすすふふふｰんぬ。",
-  "en": "",
-  "status": "new",
+  "en": "I'm Hideaki Kashizawaaa-a-a-a fufufuuunnuh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4367,8 +4367,8 @@
   ],
   "speaker": "薫",
   "jp": "あっという間に30歳。",
-  "en": "",
-  "status": "new",
+  "en": "I turned 30 before I knew it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4382,8 +4382,8 @@
   ],
   "speaker": "薫",
   "jp": "いきおくれたけど、毎日頑張ってます。",
-  "en": "",
-  "status": "new",
+  "en": "Missed the marriage boat, but I try every day.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4397,8 +4397,8 @@
   ],
   "speaker": "薫",
   "jp": "わきが薫ですよ。",
-  "en": "",
-  "status": "new",
+  "en": "I'm Kaoru Wakiga. Smell my pits?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4412,8 +4412,8 @@
   ],
   "speaker": "ジャック",
   "jp": "ふひゃひゃひゃひゃひゃ。",
-  "en": "",
-  "status": "new",
+  "en": "Fwahahahahaha.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4427,8 +4427,8 @@
   ],
   "speaker": "ジャック",
   "jp": "今宮一郎と申します。",
-  "en": "",
-  "status": "new",
+  "en": "My name is Ichiro Imamiya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4442,8 +4442,8 @@
   ],
   "speaker": "西野",
   "jp": "こんにちわ!!",
-  "en": "",
-  "status": "new",
+  "en": "Hello!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4457,8 +4457,8 @@
   ],
   "speaker": "西野",
   "jp": "みんな大好き、西野だよ!!",
-  "en": "",
-  "status": "new",
+  "en": "It's Nishino, everybody's favorite!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4472,8 +4472,8 @@
   ],
   "speaker": "美紀",
   "jp": "EVベタのテストうひゃｰ",
-  "en": "",
-  "status": "new",
+  "en": "EV fill test, yikes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4487,8 +4487,8 @@
   ],
   "speaker": "美紀",
   "jp": "EV出てる??",
-  "en": "",
-  "status": "new",
+  "en": "Is the EV showing up??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4502,8 +4502,8 @@
   ],
   "speaker": "美紀",
   "jp": "ベタ出てる??",
-  "en": "",
-  "status": "new",
+  "en": "Is the fill showing up??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4517,8 +4517,8 @@
   ],
   "speaker": "美紀",
   "jp": "ベタの色変わってｰ",
-  "en": "",
-  "status": "new",
+  "en": "Change the fill colorrr",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4532,8 +4532,8 @@
   ],
   "speaker": "美紀",
   "jp": "EVクリアしてｰ",
-  "en": "",
-  "status": "new",
+  "en": "Clear the EV, pleeease",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4547,8 +4547,8 @@
   ],
   "speaker": "美紀",
   "jp": "EVベタも消したよ",
-  "en": "",
-  "status": "new",
+  "en": "The EV fill's gone now, too",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4562,8 +4562,8 @@
   ],
   "speaker": "地",
   "jp": "ここでセーブしてみてよ",
-  "en": "",
-  "status": "new",
+  "en": "Try saving here",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4577,8 +4577,8 @@
   ],
   "speaker": "地",
   "jp": "頼むから",
-  "en": "",
-  "status": "new",
+  "en": "I'm begging you",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4592,8 +4592,8 @@
   ],
   "speaker": "地",
   "jp": "お願いだよ",
-  "en": "",
-  "status": "new",
+  "en": "Pretty please",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4607,8 +4607,8 @@
   ],
   "speaker": "地",
   "jp": "9行って割りと長いね",
-  "en": "",
-  "status": "new",
+  "en": "9 lines is kinda long, huh",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4622,8 +4622,8 @@
   ],
   "speaker": "地",
   "jp": "もう書くことないんだけど",
-  "en": "",
-  "status": "new",
+  "en": "I've got nothing left to write, though",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4637,8 +4637,8 @@
   ],
   "speaker": "地",
   "jp": "疲れた…",
-  "en": "",
-  "status": "new",
+  "en": "I'm tired...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4652,8 +4652,8 @@
   ],
   "speaker": "地",
   "jp": "6月からはしんどそうだ",
-  "en": "",
-  "status": "new",
+  "en": "June onward looks rough",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4667,8 +4667,8 @@
   ],
   "speaker": "地",
   "jp": "おううう",
-  "en": "",
-  "status": "new",
+  "en": "Ughhh",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4682,8 +4682,8 @@
   ],
   "speaker": "地",
   "jp": "どうよ",
-  "en": "",
-  "status": "new",
+  "en": "How is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4697,8 +4697,8 @@
   ],
   "speaker": "地",
   "jp": "ロードしてみてどうよ",
-  "en": "",
-  "status": "new",
+  "en": "How is it after loading?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4712,8 +4712,8 @@
   ],
   "speaker": "地",
   "jp": "ちゃんと出たかよ",
-  "en": "",
-  "status": "new",
+  "en": "Did it show up right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4727,8 +4727,8 @@
   ],
   "speaker": "地",
   "jp": "どうなんよ",
-  "en": "",
-  "status": "new",
+  "en": "Well, how is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4742,8 +4742,8 @@
   ],
   "speaker": "地",
   "jp": "おいおいおい",
-  "en": "",
-  "status": "new",
+  "en": "Hey, hey, hey",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4757,8 +4757,8 @@
   ],
   "speaker": "美紀",
   "jp": "でかいうひゃｰ",
-  "en": "",
-  "status": "new",
+  "en": "Huge yikes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4772,8 +4772,8 @@
   ],
   "speaker": "美紀",
   "jp": "どうなったうひゃｰ?",
-  "en": "",
-  "status": "new",
+  "en": "What happened, yikes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4787,8 +4787,8 @@
   ],
   "speaker": "美紀",
   "jp": "小さいお姉さまうひゃｰ",
-  "en": "",
-  "status": "new",
+  "en": "Teeny-tiny big sis, yikes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4802,8 +4802,8 @@
   ],
   "speaker": "地",
   "jp": "段階フェードのテスト",
-  "en": "",
-  "status": "new",
+  "en": "This is the step fade test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4817,8 +4817,8 @@
   ],
   "speaker": "地",
   "jp": "128",
-  "en": "",
-  "status": "new",
+  "en": "128",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4832,8 +4832,8 @@
   ],
   "speaker": "地",
   "jp": "200",
-  "en": "",
-  "status": "new",
+  "en": "200",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4847,8 +4847,8 @@
   ],
   "speaker": "地",
   "jp": "255",
-  "en": "",
-  "status": "new",
+  "en": "255",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4862,8 +4862,8 @@
   ],
   "speaker": "地",
   "jp": "64",
-  "en": "",
-  "status": "new",
+  "en": "64",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4877,8 +4877,8 @@
   ],
   "speaker": "地",
   "jp": "16",
-  "en": "",
-  "status": "new",
+  "en": "16",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4892,8 +4892,8 @@
   ],
   "speaker": "西野",
   "jp": "ん、チミ、まだ未実装じゃないか。",
-  "en": "",
-  "status": "new",
+  "en": "Mm, see here, this isn't implemented yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4907,8 +4907,8 @@
   ],
   "speaker": "西野",
   "jp": "早くしたまえ",
-  "en": "",
-  "status": "new",
+  "en": "Do hurry it up",
+  "status": "done",
   "notes": ""
  }
 ]

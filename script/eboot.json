@@ -8,8 +8,8 @@
   ],
   "encoding": "utf8",
   "jp": "かの☆やん",
-  "en": "",
-  "status": "new",
+  "en": "KanoYan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   ],
   "encoding": "utf8",
   "jp": "-彼女がやんじゃったらどうするの？-",
-  "en": "",
-  "status": "new",
+  "en": " -What If She Goes Yandere?-",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   ],
   "encoding": "utf8",
   "jp": "-君とこの果てることない暗闇を- 体験版",
-  "en": "",
-  "status": "new",
+  "en": " -With You, in This Endless Darkness- Demo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   ],
   "encoding": "utf8",
   "jp": "システムデータ",
-  "en": "",
-  "status": "new",
+  "en": "System Data",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   ],
   "encoding": "utf8",
   "jp": "スコアデータ",
-  "en": "",
-  "status": "new",
+  "en": "Score Data",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   ],
   "encoding": "utf8",
   "jp": "プレイデータ",
-  "en": "",
-  "status": "new",
+  "en": "Play Data",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   ],
   "encoding": "utf8",
   "jp": "日目",
-  "en": "",
-  "status": "new",
+  "en": " Days",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   ],
   "encoding": "utf8",
   "jp": "日曜日",
-  "en": "",
-  "status": "new",
+  "en": "Sunday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   ],
   "encoding": "utf8",
   "jp": "月曜日",
-  "en": "",
-  "status": "new",
+  "en": "Monday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   ],
   "encoding": "utf8",
   "jp": "火曜日",
-  "en": "",
-  "status": "new",
+  "en": "Tuesday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   ],
   "encoding": "utf8",
   "jp": "水曜日",
-  "en": "",
-  "status": "new",
+  "en": "Wednesday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   ],
   "encoding": "utf8",
   "jp": "木曜日",
-  "en": "",
-  "status": "new",
+  "en": "Thursday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   ],
   "encoding": "utf8",
   "jp": "金曜日",
-  "en": "",
-  "status": "new",
+  "en": "Friday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   ],
   "encoding": "utf8",
   "jp": "土曜日",
-  "en": "",
-  "status": "new",
+  "en": "Saturday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   ],
   "encoding": "utf8",
   "jp": "オプション設定、イベント既読情報などのデータが保存されております。",
-  "en": "",
-  "status": "new",
+  "en": "Stores settings, viewed events, and more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   ],
   "encoding": "utf8",
   "jp": "パズルモードの各マップの最短手が保存されております。",
-  "en": "",
-  "status": "new",
+  "en": "Best turn count for each Puzzle Mode map.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   ],
   "encoding": "utf8",
   "jp": "プレイ時間",
-  "en": "",
-  "status": "new",
+  "en": "Play Time",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   ],
   "encoding": "cp932",
   "jp": "失敗！もう一度やり直しますか？",
-  "en": "",
-  "status": "new",
+  "en": "You failed! Try again?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   ],
   "encoding": "cp932",
   "jp": "このステージを最初からやり直しますか？",
-  "en": "",
-  "status": "new",
+  "en": "Restart this stage from the beginning?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   ],
   "encoding": "cp932",
   "jp": "このステージは一度クリアしています。\\nこのステージをスキップしますか？",
-  "en": "",
-  "status": "new",
+  "en": "You have already cleared this stage.\\nSkip it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   ],
   "encoding": "cp932",
   "jp": "このステージをあきらめますか？",
-  "en": "",
-  "status": "new",
+  "en": "Give up on this stage?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   ],
   "encoding": "sts",
   "jp": "〈戻る〉",
-  "en": "",
-  "status": "new",
+  "en": "[Back]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   ],
   "encoding": "cp932",
   "jp": "【%s】",
-  "en": "",
-  "status": "new",
+  "en": "[%s]",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   ],
   "encoding": "cp932",
   "jp": "次のステージをプレイできるようになりました！",
-  "en": "",
-  "status": "new",
+  "en": "The next stage is now available to play!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   ],
   "encoding": "cp932",
   "jp": "新規セーブデータ作成をするには記録メディアの空き容量が不足しています。\\nこのゲームのセーブデータを作成するには空き容量があと%dKB以上必要です。\\nセーブデータの削除を行いますか？",
-  "en": "",
-  "status": "new",
+  "en": "Not enough free space to create new save data.\\nAt least %dKB more space is needed.\\nDelete existing save data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   ],
   "encoding": "cp932",
   "jp": "新しいデータ",
-  "en": "",
-  "status": "new",
+  "en": "New Data",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   ],
   "encoding": "cp932",
   "jp": "まだパズルゲームのチュートリアルをプレイしていません。\\nチュートリアルをプレイしますか？",
-  "en": "",
-  "status": "new",
+  "en": "You haven't played the puzzle tutorial yet.\\nPlay the tutorial now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   ],
   "encoding": "cp932",
   "jp": "パズルのクリア条件について",
-  "en": "",
-  "status": "new",
+  "en": "How to Clear a Puzzle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   ],
   "encoding": "cp932",
   "jp": "ワープドアについて",
-  "en": "",
-  "status": "new",
+  "en": "Warp Doors",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   ],
   "encoding": "cp932",
   "jp": "３ターン変化壁について",
-  "en": "",
-  "status": "new",
+  "en": "3-Turn Shifting Walls",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   ],
   "encoding": "cp932",
   "jp": "壊せる壁について",
-  "en": "",
-  "status": "new",
+  "en": "Breakable Walls",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   ],
   "encoding": "cp932",
   "jp": "次のページへ",
-  "en": "",
-  "status": "new",
+  "en": "Next Page",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   ],
   "encoding": "cp932",
   "jp": "双子の壁について",
-  "en": "",
-  "status": "new",
+  "en": "Twin Walls",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   ],
   "encoding": "cp932",
   "jp": "方向転換マークについて",
-  "en": "",
-  "status": "new",
+  "en": "Direction-Change Marks",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   ],
   "encoding": "cp932",
   "jp": "ジグザグに進んで敵をまこう",
-  "en": "",
-  "status": "new",
+  "en": "Zigzag to Lose Enemies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   ],
   "encoding": "cp932",
   "jp": "四角く動いて敵をまこう",
-  "en": "",
-  "status": "new",
+  "en": "Circle to Lose Enemies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   ],
   "encoding": "cp932",
   "jp": "最短手ナビゲーションについて",
-  "en": "",
-  "status": "new",
+  "en": "Shortest Route Navigation",
+  "status": "done",
   "notes": ""
  }
 ]

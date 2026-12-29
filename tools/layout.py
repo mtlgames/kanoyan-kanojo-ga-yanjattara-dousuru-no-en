@@ -16,14 +16,38 @@ def excluded(row):
     return row["box"] in DATA or not row["jp"].strip()
 
 
-def story_groups(source):
-    """Use the mode and speaker at each *use*, including shared pool words."""
+def story_files(source):
+    """[(entry ID, name, tob)] of STS.DAT on the disc image."""
     with source.open("rb") as f:
         (_, lba, size, _), = [r for r in iso9660.listing(f) if r[0] == "/PSP_GAME/USRDIR/STS.DAT"]
         f.seek(lba * 2048)
-        entries = sts.files(f.read(size))
+        return [(eid, *entry) for eid, entry in enumerate(sts.files(f.read(size)), 1)]
+
+
+def pages(source):
+    """[(file stem, scene label, [dialogue IDs])] in script order: the lines on screen between two key waits."""
+    result = []
+    for eid, name, tob in story_files(source):
+        ops, pool = sts.parse(tob)
+        scene, page = "", []
+        for _, op, args in ops:
+            if op == 0x3e:
+                page.append(f"{eid:04x}{int.from_bytes(args, 'little'):04x}")
+            elif op in (0x3f, 0x41, 0x48, 0x54, 0x09):
+                if page:
+                    result.append((name.split(".")[0], scene, page))
+                page = []
+                if op == 0x09:
+                    scene = sts.string(pool, args[2:4])
+        if page:
+            result.append((name.split(".")[0], scene, page))
+    return result
+
+
+def story_groups(source):
+    """Use the mode and speaker at each *use*, including shared pool words."""
     groups = defaultdict(set)
-    for eid, (name, tob) in enumerate(entries, 1):
+    for eid, name, tob in story_files(source):
         lines, named = 3, False
         for _, op, args in sts.parse(tob)[0]:
             if op == 0x48:

@@ -10,8 +10,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー1",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25,8 +25,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー2",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー3",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー4",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   ],
   "speaker": "",
   "jp": "テストメニュー5",
-  "en": "",
-  "status": "new",
+  "en": "Test Menu 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   ],
   "speaker": "",
   "jp": "BUテスト",
-  "en": "",
-  "status": "new",
+  "en": "BU Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   ],
   "speaker": "",
   "jp": "エラーテスト",
-  "en": "",
-  "status": "new",
+  "en": "Error Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   ],
   "speaker": "",
   "jp": "フリーテスト",
-  "en": "",
-  "status": "new",
+  "en": "Free Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   ],
   "speaker": "",
   "jp": "KWテスト",
-  "en": "",
-  "status": "new",
+  "en": "KW Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   ],
   "speaker": "",
   "jp": "血まみれスケッチ",
-  "en": "",
-  "status": "new",
+  "en": "Bloody Sketch",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   ],
   "speaker": "",
   "jp": "カタストロフィーさん",
-  "en": "",
-  "status": "new",
+  "en": "Catastrophe-san",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   ],
   "speaker": "",
   "jp": "黒い人",
-  "en": "",
-  "status": "new",
+  "en": "Person in Black",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   ],
   "speaker": "",
   "jp": "ガラス表現テスト",
-  "en": "",
-  "status": "new",
+  "en": "Glass Effect Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -220,8 +220,8 @@
   ],
   "speaker": "",
   "jp": "青色テスト",
-  "en": "",
-  "status": "new",
+  "en": "Blue Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   ],
   "speaker": "",
   "jp": "赤色テスト",
-  "en": "",
-  "status": "new",
+  "en": "Red Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -250,8 +250,8 @@
   ],
   "speaker": "",
   "jp": "SEテスト",
-  "en": "",
-  "status": "new",
+  "en": "SE Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -265,8 +265,8 @@
   ],
   "speaker": "",
   "jp": "スライスミキサーテスト",
-  "en": "",
-  "status": "new",
+  "en": "Slicing Mixer Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,8 +280,8 @@
   ],
   "speaker": "",
   "jp": "何だトイレか",
-  "en": "",
-  "status": "new",
+  "en": "Oh, It's Just the Toilet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   ],
   "speaker": "",
   "jp": "表情テスト",
-  "en": "",
-  "status": "new",
+  "en": "Expression Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   ],
   "speaker": "",
   "jp": "段階フェードテスト",
-  "en": "",
-  "status": "new",
+  "en": "Step Fade Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   ],
   "speaker": "",
   "jp": "フェードテスト",
-  "en": "",
-  "status": "new",
+  "en": "Fade Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   ],
   "speaker": "",
   "jp": "七英雄",
-  "en": "",
-  "status": "new",
+  "en": "Seven Heroes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   ],
   "speaker": "",
   "jp": "手紙",
-  "en": "",
-  "status": "new",
+  "en": "Letter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -370,8 +370,8 @@
   ],
   "speaker": "",
   "jp": "死亡アニメ",
-  "en": "",
-  "status": "new",
+  "en": "Death Animation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   ],
   "speaker": "",
   "jp": "はるかテスト",
-  "en": "",
-  "status": "new",
+  "en": "Haruka Test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -400,8 +400,8 @@
   ],
   "speaker": "",
   "jp": "主人公",
-  "en": "",
-  "status": "new",
+  "en": "Protagonist",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   ],
   "speaker": "",
   "jp": "男キャラ",
-  "en": "",
-  "status": "new",
+  "en": "Male Characters",
+  "status": "done",
   "notes": ""
  },
  {
@@ -430,8 +430,8 @@
   ],
   "speaker": "",
   "jp": "女キャラ",
-  "en": "",
-  "status": "new",
+  "en": "Female Characters",
+  "status": "done",
   "notes": ""
  },
  {
@@ -445,8 +445,8 @@
   ],
   "speaker": "",
   "jp": "昇",
-  "en": "",
-  "status": "new",
+  "en": "Noboru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -460,8 +460,8 @@
   ],
   "speaker": "",
   "jp": "香菜",
-  "en": "",
-  "status": "new",
+  "en": "Kana",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   ],
   "speaker": "",
   "jp": "楓",
-  "en": "",
-  "status": "new",
+  "en": "Kaede",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   ],
   "speaker": "",
   "jp": "美紀",
-  "en": "",
-  "status": "new",
+  "en": "Miki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -505,8 +505,8 @@
   ],
   "speaker": "",
   "jp": "圭介",
-  "en": "",
-  "status": "new",
+  "en": "Keisuke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -520,8 +520,8 @@
   ],
   "speaker": "",
   "jp": "霞",
-  "en": "",
-  "status": "new",
+  "en": "Kasumi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   ],
   "speaker": "",
   "jp": "つむじ",
-  "en": "",
-  "status": "new",
+  "en": "Tsumuji",
+  "status": "done",
   "notes": ""
  },
  {
@@ -550,8 +550,8 @@
   ],
   "speaker": "",
   "jp": "ジャック",
-  "en": "",
-  "status": "new",
+  "en": "Jack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -565,8 +565,8 @@
   ],
   "speaker": "",
   "jp": "西野",
-  "en": "",
-  "status": "new",
+  "en": "Nishino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -594,8 +594,8 @@
   ],
   "speaker": "",
   "jp": "未実装",
-  "en": "",
-  "status": "new",
+  "en": "Not Implemented",
+  "status": "done",
   "notes": ""
  },
  {
@@ -609,8 +609,8 @@
   ],
   "speaker": "",
   "jp": "はるか",
-  "en": "",
-  "status": "new",
+  "en": "Haruka",
+  "status": "done",
   "notes": ""
  },
  {
@@ -624,8 +624,8 @@
   ],
   "speaker": "",
   "jp": "CT_ゲーム",
-  "en": "",
-  "status": "new",
+  "en": "CT_Game",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,8 +639,8 @@
   ],
   "speaker": "",
   "jp": "CT_場所",
-  "en": "",
-  "status": "new",
+  "en": "CT_Place",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,8 +654,8 @@
   ],
   "speaker": "",
   "jp": "CT_人物",
-  "en": "",
-  "status": "new",
+  "en": "CT_Person",
+  "status": "done",
   "notes": ""
  },
  {
@@ -669,8 +669,8 @@
   ],
   "speaker": "",
   "jp": "CT_話題",
-  "en": "",
-  "status": "new",
+  "en": "CT_Topic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   ],
   "speaker": "",
   "jp": "CT_その他",
-  "en": "",
-  "status": "new",
+  "en": "CT_Other",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   ],
   "speaker": "西野",
   "jp": "ん、出とるのかね???",
-  "en": "",
-  "status": "new",
+  "en": "Mm, am I showing up???",
+  "status": "done",
   "notes": ""
  },
  {
@@ -722,8 +722,8 @@
   ],
   "speaker": "西野",
   "jp": "KW取得テスト",
-  "en": "",
-  "status": "new",
+  "en": "The KW collection test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -745,8 +745,8 @@
   ],
   "speaker": "西野",
   "jp": "はじまるよ～",
-  "en": "",
-  "status": "new",
+  "en": "is starting~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,8 +760,8 @@
   ],
   "speaker": "唯柚",
   "jp": "市民",
-  "en": "",
-  "status": "new",
+  "en": "Citizen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   ],
   "speaker": "唯柚",
   "jp": "警官",
-  "en": "",
-  "status": "new",
+  "en": "Policeman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -790,8 +790,8 @@
   ],
   "speaker": "唯柚",
   "jp": "探偵",
-  "en": "",
-  "status": "new",
+  "en": "Detective",
+  "status": "done",
   "notes": ""
  },
  {
@@ -805,8 +805,8 @@
   ],
   "speaker": "唯柚",
   "jp": "シリアル吉良",
-  "en": "",
-  "status": "new",
+  "en": "Serial Kira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -820,8 +820,8 @@
   ],
   "speaker": "唯柚",
   "jp": "腕輪",
-  "en": "",
-  "status": "new",
+  "en": "Bracelet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   ],
   "speaker": "唯柚",
   "jp": "X",
-  "en": "",
-  "status": "new",
+  "en": "X",
+  "status": "done",
   "notes": ""
  },
  {
@@ -850,8 +850,8 @@
   ],
   "speaker": "唯柚",
   "jp": "投票",
-  "en": "",
-  "status": "new",
+  "en": "Vote",
+  "status": "done",
   "notes": ""
  },
  {
@@ -865,8 +865,8 @@
   ],
   "speaker": "唯柚",
   "jp": "指名",
-  "en": "",
-  "status": "new",
+  "en": "Nomination",
+  "status": "done",
   "notes": ""
  },
  {
@@ -880,8 +880,8 @@
   ],
   "speaker": "唯柚",
   "jp": "処刑",
-  "en": "",
-  "status": "new",
+  "en": "Execution",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   ],
   "speaker": "唯柚",
   "jp": "日記",
-  "en": "",
-  "status": "new",
+  "en": "Diary",
+  "status": "done",
   "notes": ""
  },
  {
@@ -910,8 +910,8 @@
   ],
   "speaker": "唯柚",
   "jp": "解析結果",
-  "en": "",
-  "status": "new",
+  "en": "Analysis Results",
+  "status": "done",
   "notes": ""
  },
  {
@@ -937,8 +937,8 @@
   ],
   "speaker": "唯柚 / 地",
   "jp": "おわり",
-  "en": "",
-  "status": "new",
+  "en": "The end",
+  "status": "done",
   "notes": ""
  },
  {
@@ -952,8 +952,8 @@
   ],
   "speaker": "唯柚",
   "jp": "指名部屋",
-  "en": "",
-  "status": "new",
+  "en": "Nomination Room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   ],
   "speaker": "唯柚",
   "jp": "廊下",
-  "en": "",
-  "status": "new",
+  "en": "Hallway",
+  "status": "done",
   "notes": ""
  },
  {
@@ -982,8 +982,8 @@
   ],
   "speaker": "唯柚",
   "jp": "オフィス",
-  "en": "",
-  "status": "new",
+  "en": "Office",
+  "status": "done",
   "notes": ""
  },
  {
@@ -997,8 +997,8 @@
   ],
   "speaker": "唯柚",
   "jp": "書庫",
-  "en": "",
-  "status": "new",
+  "en": "Archives",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1012,8 +1012,8 @@
   ],
   "speaker": "唯柚",
   "jp": "会議室",
-  "en": "",
-  "status": "new",
+  "en": "Meeting Room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,8 +1027,8 @@
   ],
   "speaker": "唯柚",
   "jp": "給湯室",
-  "en": "",
-  "status": "new",
+  "en": "Kitchenette",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1042,8 +1042,8 @@
   ],
   "speaker": "唯柚",
   "jp": "マシンルーム",
-  "en": "",
-  "status": "new",
+  "en": "Machine Room",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1057,8 +1057,8 @@
   ],
   "speaker": "唯柚",
   "jp": "バイト",
-  "en": "",
-  "status": "new",
+  "en": "Part-Time Job",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1072,8 +1072,8 @@
   ],
   "speaker": "唯柚",
   "jp": "西野の死",
-  "en": "",
-  "status": "new",
+  "en": "Nishino's Death",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   ],
   "speaker": "唯柚",
   "jp": "学校",
-  "en": "",
-  "status": "new",
+  "en": "School",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1102,8 +1102,8 @@
   ],
   "speaker": "唯柚",
   "jp": "国会議員",
-  "en": "",
-  "status": "new",
+  "en": "Diet Member",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1117,8 +1117,8 @@
   ],
   "speaker": "唯柚",
   "jp": "警察官",
-  "en": "",
-  "status": "new",
+  "en": "Police Officer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1132,8 +1132,8 @@
   ],
   "speaker": "唯柚",
   "jp": "部活",
-  "en": "",
-  "status": "new",
+  "en": "Club Activities",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,8 +1147,8 @@
   ],
   "speaker": "唯柚",
   "jp": "殺人鬼",
-  "en": "",
-  "status": "new",
+  "en": "Murderer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1162,8 +1162,8 @@
   ],
   "speaker": "唯柚",
   "jp": "歌",
-  "en": "",
-  "status": "new",
+  "en": "Singing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1177,8 +1177,8 @@
   ],
   "speaker": "唯柚",
   "jp": "料理",
-  "en": "",
-  "status": "new",
+  "en": "Cooking",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1192,8 +1192,8 @@
   ],
   "speaker": "唯柚",
   "jp": "兄妹",
-  "en": "",
-  "status": "new",
+  "en": "Brother and Sister",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   ],
   "speaker": "唯柚",
   "jp": "誕生日",
-  "en": "",
-  "status": "new",
+  "en": "Birthday",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1222,8 +1222,8 @@
   ],
   "speaker": "唯柚",
   "jp": "薬物",
-  "en": "",
-  "status": "new",
+  "en": "Drugs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1237,8 +1237,8 @@
   ],
   "speaker": "唯柚",
   "jp": "正義",
-  "en": "",
-  "status": "new",
+  "en": "Justice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1252,8 +1252,8 @@
   ],
   "speaker": "唯柚",
   "jp": "悪",
-  "en": "",
-  "status": "new",
+  "en": "Evil",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
   ],
   "speaker": "唯柚",
   "jp": "ヒーロー",
-  "en": "",
-  "status": "new",
+  "en": "Hero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,8 +1282,8 @@
   ],
   "speaker": "唯柚",
   "jp": "はしご",
-  "en": "",
-  "status": "new",
+  "en": "Ladder",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1297,8 +1297,8 @@
   ],
   "speaker": "唯柚",
   "jp": "天然",
-  "en": "",
-  "status": "new",
+  "en": "Airhead",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1312,8 +1312,8 @@
   ],
   "speaker": "唯柚",
   "jp": "恋人",
-  "en": "",
-  "status": "new",
+  "en": "Lover",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   ],
   "speaker": "唯柚",
   "jp": "家族",
-  "en": "",
-  "status": "new",
+  "en": "Family",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1342,8 +1342,8 @@
   ],
   "speaker": "唯柚",
   "jp": "悩み",
-  "en": "",
-  "status": "new",
+  "en": "Worries",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1357,8 +1357,8 @@
   ],
   "speaker": "唯柚",
   "jp": "趣味",
-  "en": "",
-  "status": "new",
+  "en": "Hobbies",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1372,8 +1372,8 @@
   ],
   "speaker": "唯柚",
   "jp": "年齢",
-  "en": "",
-  "status": "new",
+  "en": "Age",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   ],
   "speaker": "唯柚",
   "jp": "アニメート",
-  "en": "",
-  "status": "new",
+  "en": "Animate",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1402,8 +1402,8 @@
   ],
   "speaker": "唯柚",
   "jp": "×子供",
-  "en": "",
-  "status": "new",
+  "en": "X: Kids",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1417,8 +1417,8 @@
   ],
   "speaker": "唯柚",
   "jp": "○子ども",
-  "en": "",
-  "status": "new",
+  "en": "O: Children",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1432,8 +1432,8 @@
   ],
   "speaker": "唯柚",
   "jp": "それは秘密です。",
-  "en": "",
-  "status": "new",
+  "en": "That's a secret.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   ],
   "speaker": "唯柚",
   "jp": "嘘だ!!",
-  "en": "",
-  "status": "new",
+  "en": "That's a lie!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1462,8 +1462,8 @@
   ],
   "speaker": "唯柚",
   "jp": "コンピュータ",
-  "en": "",
-  "status": "new",
+  "en": "Computer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1477,8 +1477,8 @@
   ],
   "speaker": "唯柚",
   "jp": "ジャイアニズム",
-  "en": "",
-  "status": "new",
+  "en": "Gianism",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1492,8 +1492,8 @@
   ],
   "speaker": "唯柚",
   "jp": "本音",
-  "en": "",
-  "status": "new",
+  "en": "True Feelings",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1507,8 +1507,8 @@
   ],
   "speaker": "唯柚",
   "jp": "悪魔の証明",
-  "en": "",
-  "status": "new",
+  "en": "Devil's Proof",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1522,8 +1522,8 @@
   ],
   "speaker": "唯柚",
   "jp": "都市伝説",
-  "en": "",
-  "status": "new",
+  "en": "Urban Legend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1537,8 +1537,8 @@
   ],
   "speaker": "西野",
   "jp": "「今日も張り切って切腹するぞｰ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Another day, another gung-ho seppukuuu\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1552,8 +1552,8 @@
   ],
   "speaker": "西野",
   "jp": "「ぐぁぁぁぁぁぁっ……!!!?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Gwaaaaaaagh...!!!?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,8 +1567,8 @@
   ],
   "speaker": "西野",
   "jp": "「だ、誰かっ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"S-Somebody!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1582,8 +1582,8 @@
   ],
   "speaker": "西野",
   "jp": "「止めろ! こ、この腕を、止めっ……!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Stop it! M-My arm! Make it st--!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1597,8 +1597,8 @@
   ],
   "speaker": "西野",
   "jp": "「ふぐっ――!!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Hnngh--!!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1612,8 +1612,8 @@
   ],
   "speaker": "西野",
   "jp": "「だ、れか……」",
-  "en": "",
-  "status": "new",
+  "en": "\"S-Some...body...\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,8 +1627,8 @@
   ],
   "speaker": "西野",
   "jp": "「た、たす……けっ……」",
-  "en": "",
-  "status": "new",
+  "en": "\"H-Help... me...\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1642,8 +1642,8 @@
   ],
   "speaker": "地",
   "jp": "西野さんの眼が、ぐるんっ、と回った。",
-  "en": "",
-  "status": "new",
+  "en": "Nishino-san's eyes rolled back in his head.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1657,8 +1657,8 @@
   ],
   "speaker": "地",
   "jp": "血が噴出した。",
-  "en": "",
-  "status": "new",
+  "en": "Blood gushed out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1672,8 +1672,8 @@
   ],
   "speaker": "地",
   "jp": "噴水なんてもんじゃない、まるでスプレーのように。",
-  "en": "",
-  "status": "new",
+  "en": "Forget a fountain, it was like a spray can.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,8 +1687,8 @@
   ],
   "speaker": "地",
   "jp": "それはガラスを真っ赤に染め、",
-  "en": "",
-  "status": "new",
+  "en": "It dyed the glass bright red",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1702,8 +1702,8 @@
   ],
   "speaker": "地",
   "jp": "たちまち俺達の視界を奪う。",
-  "en": "",
-  "status": "new",
+  "en": "and robbed us of our view in an instant.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1717,8 +1717,8 @@
   ],
   "speaker": "地",
   "jp": "そして――",
-  "en": "",
-  "status": "new",
+  "en": "And then--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1732,8 +1732,8 @@
   ],
   "speaker": "地",
   "jp": "音も――",
-  "en": "",
-  "status": "new",
+  "en": "Neither sound--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,8 +1747,8 @@
   ],
   "speaker": "地",
   "jp": "視界も――",
-  "en": "",
-  "status": "new",
+  "en": "nor sight--",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1762,8 +1762,8 @@
   ],
   "speaker": "地",
   "jp": "……それ以上の変化はなかった。",
-  "en": "",
-  "status": "new",
+  "en": "...changed any further after that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1777,8 +1777,8 @@
   ],
   "speaker": "西野",
   "jp": "「画面を揺らすよ」",
-  "en": "",
-  "status": "new",
+  "en": "\"I'm gonna shake the screen\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1810,8 +1810,8 @@
   ],
   "speaker": "声",
   "jp": "「だ、出したまえ……っ!!!」",
-  "en": "",
-  "status": "new",
+  "en": "\"L-Let me out, I say...!!!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1827,8 +1827,8 @@
   ],
   "speaker": "声 / 昇",
   "jp": "「おわり」",
-  "en": "",
-  "status": "new",
+  "en": "\"The end\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1842,8 +1842,8 @@
   ],
   "speaker": "昇",
   "jp": "「ガラス表現のテストだよ」",
-  "en": "",
-  "status": "new",
+  "en": "\"This is the glass effect test\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1859,8 +1859,8 @@
   ],
   "speaker": "昇",
   "jp": "「俺。",
-  "en": "",
-  "status": "new",
+  "en": "\"It's me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1876,8 +1876,8 @@
   ],
   "speaker": "昇",
   "jp": "イエイ、映ってる?」",
-  "en": "",
-  "status": "new",
+  "en": "Yay, am I on screen?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1891,8 +1891,8 @@
   ],
   "speaker": "昇",
   "jp": "「取っ手と重なっちゃダメよ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Don't overlap with the handle, now\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1906,8 +1906,8 @@
   ],
   "speaker": "昇",
   "jp": "「香菜」",
-  "en": "",
-  "status": "new",
+  "en": "\"Kana\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1921,8 +1921,8 @@
   ],
   "speaker": "昇",
   "jp": "「浅川さん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Asakawa-san\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1936,8 +1936,8 @@
   ],
   "speaker": "昇",
   "jp": "「笹木」",
-  "en": "",
-  "status": "new",
+  "en": "\"Sasaki\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   ],
   "speaker": "昇",
   "jp": "「坂橋」",
-  "en": "",
-  "status": "new",
+  "en": "\"Sakahashi\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1966,8 +1966,8 @@
   ],
   "speaker": "昇",
   "jp": "「三上」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mikami\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1981,8 +1981,8 @@
   ],
   "speaker": "昇",
   "jp": "「つむじくん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Tsumuji-kun\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1996,8 +1996,8 @@
   ],
   "speaker": "昇",
   "jp": "「はるかちゃん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Haruka-chan\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,8 +2011,8 @@
   ],
   "speaker": "昇",
   "jp": "「樫沢」",
-  "en": "",
-  "status": "new",
+  "en": "\"Kashizawa\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2026,8 +2026,8 @@
   ],
   "speaker": "昇",
   "jp": "「薫さん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Kaoru-san\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2041,8 +2041,8 @@
   ],
   "speaker": "昇",
   "jp": "「唯柚ちゃん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Yuyu-chan\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2056,8 +2056,8 @@
   ],
   "speaker": "昇",
   "jp": "「紅春ちゃん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Kureha-chan\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   ],
   "speaker": "昇",
   "jp": "「ジャック」",
-  "en": "",
-  "status": "new",
+  "en": "\"Jack\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2086,8 +2086,8 @@
   ],
   "speaker": "昇",
   "jp": "「西野さん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Nishino-san\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2103,8 +2103,8 @@
   ],
   "speaker": "香菜 / つむじ",
   "jp": "「うりゃ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Hyah\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2120,8 +2120,8 @@
   ],
   "speaker": "香菜 / つむじ",
   "jp": "「ほいさ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Heave-ho\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2137,8 +2137,8 @@
   ],
   "speaker": "香菜 / つむじ",
   "jp": "「えｰ。いいじゃん」",
-  "en": "",
-  "status": "new",
+  "en": "\"Awww. Why not?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2154,8 +2154,8 @@
   ],
   "speaker": "香菜 / つむじ",
   "jp": "「WRRYY」",
-  "en": "",
-  "status": "new",
+  "en": "\"WRRYY\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2171,8 +2171,8 @@
   ],
   "speaker": "香菜 / つむじ",
   "jp": "「無駄無駄無駄無駄!!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Useless, useless, useless, useless!!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2188,8 +2188,8 @@
   ],
   "speaker": "香菜 / つむじ",
   "jp": "「おしまい」",
-  "en": "",
-  "status": "new",
+  "en": "\"All done\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2203,8 +2203,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「はるかｰはるかｰ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Harukaaa, Harukaaa\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,8 +2218,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「スーパー放火タイムはじまるよｰ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Super Arson Time is starting nowww\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2264,8 +2264,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「アンコール」",
-  "en": "",
-  "status": "new",
+  "en": "\"Encore\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2281,8 +2281,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「うまくいった?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Did it work?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2296,8 +2296,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「アラームON」",
-  "en": "",
-  "status": "new",
+  "en": "\"Alarm ON\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2311,8 +2311,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「関係ないよ。どうせ死ぬんだ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Doesn't matter. You'll die anyway\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2326,8 +2326,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「その前に、その体力バカのお姉さんには",
-  "en": "",
-  "status": "new",
+  "en": "\"Before that, I need that meathead lady",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2341,8 +2341,8 @@
   ],
   "speaker": "つむじ",
   "jp": "死んでもらわないと、困るんだよね」",
-  "en": "",
-  "status": "new",
+  "en": "to die, or I'll be in trouble, you know\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2356,8 +2356,8 @@
   ],
   "speaker": "圭介",
   "jp": "「CNVのテストだお」",
-  "en": "",
-  "status": "new",
+  "en": "\"It's the CNV test, yo\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,8 +2371,8 @@
   ],
   "speaker": "霞",
   "jp": "「～～～～～～～っ!!!」",
-  "en": "",
-  "status": "new",
+  "en": "\"~~~~~~~!!!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2386,8 +2386,8 @@
   ],
   "speaker": "ジャック",
   "jp": "「ふひゃひゃ、終わりだぜ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Fwahaha, it's over, yeah\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2415,8 +2415,8 @@
   ],
   "speaker": "昇 / 楓 / 圭介 / 霞 / つむじ / ジャック",
   "jp": "「どうだ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"How's this!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2432,8 +2432,8 @@
   ],
   "speaker": "楓 / つむじ",
   "jp": "「普通」",
-  "en": "",
-  "status": "new",
+  "en": "\"Normal\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2447,8 +2447,8 @@
   ],
   "speaker": "楓",
   "jp": "「呆れる」",
-  "en": "",
-  "status": "new",
+  "en": "\"Exasperated\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2468,8 +2468,8 @@
   ],
   "speaker": "楓 / 霞 / つむじ",
   "jp": "「落ち込む」",
-  "en": "",
-  "status": "new",
+  "en": "\"Depressed\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2485,8 +2485,8 @@
   ],
   "speaker": "楓",
   "jp": "「ニヤリ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Smirking\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2504,8 +2504,8 @@
   ],
   "speaker": "楓 / つむじ",
   "jp": "「睨む」",
-  "en": "",
-  "status": "new",
+  "en": "\"Glaring\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2519,8 +2519,8 @@
   ],
   "speaker": "楓",
   "jp": "「ネコミミモード……ではなく、腕組」",
-  "en": "",
-  "status": "new",
+  "en": "\"Cat-ear mode... or not. Arms crossed\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2534,8 +2534,8 @@
   ],
   "speaker": "楓",
   "jp": "「驚く」",
-  "en": "",
-  "status": "new",
+  "en": "\"Surprised\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2549,8 +2549,8 @@
   ],
   "speaker": "楓",
   "jp": "「思案」",
-  "en": "",
-  "status": "new",
+  "en": "\"Pondering\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2566,8 +2566,8 @@
   ],
   "speaker": "圭介 / 霞",
   "jp": "「普通!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Normal!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2583,8 +2583,8 @@
   ],
   "speaker": "圭介 / 霞",
   "jp": "「微笑!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Smiling!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2598,8 +2598,8 @@
   ],
   "speaker": "圭介",
   "jp": "「怒り!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Angry!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2613,8 +2613,8 @@
   ],
   "speaker": "圭介",
   "jp": "「落ち込み!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Depressed!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2628,8 +2628,8 @@
   ],
   "speaker": "圭介",
   "jp": "「驚き!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Surprised!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2643,8 +2643,8 @@
   ],
   "speaker": "圭介",
   "jp": "「照れ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Bashful!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2658,8 +2658,8 @@
   ],
   "speaker": "圭介",
   "jp": "「へ･ん･し･ん! 真剣!」",
-  "en": "",
-  "status": "new",
+  "en": "\"T-r-a-n-s-f-o-r-m! Serious!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2673,8 +2673,8 @@
   ],
   "speaker": "圭介",
   "jp": "「睨む!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Glaring!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2688,8 +2688,8 @@
   ],
   "speaker": "圭介",
   "jp": "「叫ぶ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Shouting!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2703,8 +2703,8 @@
   ],
   "speaker": "霞",
   "jp": "「困る!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Troubled!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2718,8 +2718,8 @@
   ],
   "speaker": "霞",
   "jp": "「涙ぐむ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Teary-eyed!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2733,8 +2733,8 @@
   ],
   "speaker": "霞",
   "jp": "「慌てる!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Flustered!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2748,8 +2748,8 @@
   ],
   "speaker": "霞",
   "jp": "「せｰの! 俯く_怯える」",
-  "en": "",
-  "status": "new",
+  "en": "\"Ready, go! Looking down_Scared\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2763,8 +2763,8 @@
   ],
   "speaker": "霞",
   "jp": "「喜ぶ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Happy\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2778,8 +2778,8 @@
   ],
   "speaker": "霞",
   "jp": "「上目遣い」",
-  "en": "",
-  "status": "new",
+  "en": "\"Upturned eyes\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2795,8 +2795,8 @@
   ],
   "speaker": "霞 / つむじ",
   "jp": "「叫ぶ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Shouting\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2810,8 +2810,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「微笑」",
-  "en": "",
-  "status": "new",
+  "en": "\"Smiling\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2825,8 +2825,8 @@
   ],
   "speaker": "つむじ",
   "jp": "「拗ねる」",
-  "en": "",
-  "status": "new",
+  "en": "\"Sulking\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2840,8 +2840,8 @@
   ],
   "speaker": "ジャック",
   "jp": "「普通だぜ! ふひゃひゃ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Normal, yeah! Fwahaha!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2855,8 +2855,8 @@
   ],
   "speaker": "ジャック",
   "jp": "「睨むぜ! ふひゃひゃ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Glaring, yeah! Fwahaha!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2870,8 +2870,8 @@
   ],
   "speaker": "ジャック",
   "jp": "「高笑い! ふひゃひゃひゃひゃひゃ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Roaring laugh! Fwahahahahaha!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2885,8 +2885,8 @@
   ],
   "speaker": "ジャック",
   "jp": "「ニヤニヤ……」",
-  "en": "",
-  "status": "new",
+  "en": "\"Grinning...\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2900,8 +2900,8 @@
   ],
   "speaker": "ジャック",
   "jp": "「怪訝。ああん?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Dubious. Huhhh?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2919,8 +2919,8 @@
   ],
   "speaker": "西野 / はるか",
   "jp": "「ん、どうだね?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mm, how is this?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2934,8 +2934,8 @@
   ],
   "speaker": "西野",
   "jp": "「ん、睨むのだよ?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mm, I'm glaring, see?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2949,8 +2949,8 @@
   ],
   "speaker": "西野",
   "jp": "「叫ぶ! 何を言っているのかね!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Shouting! What are you talking about!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2964,8 +2964,8 @@
   ],
   "speaker": "西野",
   "jp": "「ん、慌ててなどいない。んんんん?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mm, I am not flustered at all. Mmmmm?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2981,8 +2981,8 @@
   ],
   "speaker": "西野 / はるか",
   "jp": "「ん、終わりかね?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mm, is it over?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2998,8 +2998,8 @@
   ],
   "speaker": "はるか",
   "jp": "「ん、微笑のだよ?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mm, I'm smiling, see?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3015,8 +3015,8 @@
   ],
   "speaker": "はるか",
   "jp": "「笑顔! 何を言っているのかね!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Big smile! What are you talking about!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3032,8 +3032,8 @@
   ],
   "speaker": "はるか",
   "jp": "「ん、落ち込むなどいない。んんんん?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mm, I am not depressed at all. Mmmmm?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3049,8 +3049,8 @@
   ],
   "speaker": "はるか",
   "jp": "「ん、拗ねるなどいない。んんんん?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Mm, I am not sulking at all. Mmmmm?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3064,8 +3064,8 @@
   ],
   "speaker": "はるか",
   "jp": "「せいれｰつ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Line uuup\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3081,8 +3081,8 @@
   ],
   "speaker": "はるか",
   "jp": "「Y:-110で指定中」",
-  "en": "",
-  "status": "new",
+  "en": "\"Currently set to Y:-110\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3096,8 +3096,8 @@
   ],
   "speaker": "唯柚",
   "jp": "「ゆゆなんだか眠くなってきたよ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Yuyu's getting kinda sleepy\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3111,8 +3111,8 @@
   ],
   "speaker": "唯柚",
   "jp": "「おやすみ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Good night\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3126,8 +3126,8 @@
   ],
   "speaker": "唯柚",
   "jp": "「念願のお花を手に入れたぞ!」",
-  "en": "",
-  "status": "new",
+  "en": "\"At last, I've got the flowers I longed for!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3141,8 +3141,8 @@
   ],
   "speaker": "唯柚",
   "jp": "「な、何をする貴様らｰ!!」",
-  "en": "",
-  "status": "new",
+  "en": "\"Wh-What are you doing, you knaaaves!!\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3156,8 +3156,8 @@
   ],
   "speaker": "唯柚",
   "jp": "「ふああ、おはよｰ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Fwaaah, morniiing\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3171,8 +3171,8 @@
   ],
   "speaker": "昇",
   "jp": "「黒子できるかな?」",
-  "en": "",
-  "status": "new",
+  "en": "\"Can I pull off a stagehand in black?\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3186,8 +3186,8 @@
   ],
   "speaker": "地",
   "jp": "フェードテスト開始",
-  "en": "",
-  "status": "new",
+  "en": "Starting the fade test",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3201,8 +3201,8 @@
   ],
   "speaker": "地",
   "jp": "わかるように背景を出しとくお",
-  "en": "",
-  "status": "new",
+  "en": "Puttin' up a background so you can tell",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3216,8 +3216,8 @@
   ],
   "speaker": "地",
   "jp": "んじゃまずフェードアウト",
-  "en": "",
-  "status": "new",
+  "en": "Okay, first up, a fade-out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3243,8 +3243,8 @@
   ],
   "speaker": "地",
   "jp": "次はフェードイン",
-  "en": "",
-  "status": "new",
+  "en": "Next, a fade-in",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3258,8 +3258,8 @@
   ],
   "speaker": "地",
   "jp": "次はエロフェードだ!",
-  "en": "",
-  "status": "new",
+  "en": "Next, a sexy fade!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3273,8 +3273,8 @@
   ],
   "speaker": "地",
   "jp": "フェードイン!",
-  "en": "",
-  "status": "new",
+  "en": "Fade in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3288,8 +3288,8 @@
   ],
   "speaker": "地",
   "jp": "雷",
-  "en": "",
-  "status": "new",
+  "en": "Lightning",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3303,8 +3303,8 @@
   ],
   "speaker": "地",
   "jp": "加速フェードアウト",
-  "en": "",
-  "status": "new",
+  "en": "Accelerating fade-out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3318,8 +3318,8 @@
   ],
   "speaker": "地",
   "jp": "減速フェードアウト",
-  "en": "",
-  "status": "new",
+  "en": "Decelerating fade-out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3333,8 +3333,8 @@
   ],
   "speaker": "地",
   "jp": "上フェードアウト",
-  "en": "",
-  "status": "new",
+  "en": "Upward fade-out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3348,8 +3348,8 @@
   ],
   "speaker": "地",
   "jp": "下フェードアウト",
-  "en": "",
-  "status": "new",
+  "en": "Downward fade-out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3363,8 +3363,8 @@
   ],
   "speaker": "地",
   "jp": "左フェードアウト",
-  "en": "",
-  "status": "new",
+  "en": "Leftward fade-out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3378,8 +3378,8 @@
   ],
   "speaker": "地",
   "jp": "右フェードアウト",
-  "en": "",
-  "status": "new",
+  "en": "Rightward fade-out",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3393,8 +3393,8 @@
   ],
   "speaker": "地",
   "jp": "どう?",
-  "en": "",
-  "status": "new",
+  "en": "How is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3408,8 +3408,8 @@
   ],
   "speaker": "地",
   "jp": "フェードテスト終了",
-  "en": "",
-  "status": "new",
+  "en": "Fade test finished",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3423,8 +3423,8 @@
   ],
   "speaker": "地",
   "jp": "でっきるっかな、でっきるっかな♪",
-  "en": "",
-  "status": "new",
+  "en": "Can we do it, can we do it~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3438,8 +3438,8 @@
   ],
   "speaker": "霞",
   "jp": "手紙をよんでね。",
-  "en": "",
-  "status": "new",
+  "en": "Read the letter, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3470,8 +3470,8 @@
   ],
   "speaker": "地 / 西野",
   "jp": "ん、チミ、まだ未実装じゃないか。",
-  "en": "",
-  "status": "new",
+  "en": "Mm, see here, this isn't implemented yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3487,8 +3487,8 @@
   ],
   "speaker": "地 / 西野",
   "jp": "早くしたまえ",
-  "en": "",
-  "status": "new",
+  "en": "Do hurry it up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3502,8 +3502,8 @@
   ],
   "speaker": "西野",
   "jp": "「とうひょうされちゃった」",
-  "en": "",
-  "status": "new",
+  "en": "\"I got voted for\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3517,8 +3517,8 @@
   ],
   "speaker": "西野",
   "jp": "「失礼、死にました」",
-  "en": "",
-  "status": "new",
+  "en": "\"Pardon me, I have died\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3532,8 +3532,8 @@
   ],
   "speaker": "西野",
   "jp": "「あれ? 画面がみえなくなったぞ」",
-  "en": "",
-  "status": "new",
+  "en": "\"Huh? I can't see the screen anymore\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3547,8 +3547,8 @@
   ],
   "speaker": "西野",
   "jp": "「やっぱりだめでした」",
-  "en": "",
-  "status": "new",
+  "en": "\"It was no good after all\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3562,8 +3562,8 @@
   ],
   "speaker": "地",
   "jp": "言葉が聞き取れたのは、そこまでだった。",
-  "en": "",
-  "status": "new",
+  "en": "Those were the last words I could make out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3577,8 +3577,8 @@
   ],
   "speaker": "地",
   "jp": "ジャックの足が、回転する刃に触れた。",
-  "en": "",
-  "status": "new",
+  "en": "Jack's foot touched the spinning blade.",
+  "status": "done",
   "notes": ""
  }
 ]

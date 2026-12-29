@@ -10,8 +10,8 @@
   ],
   "speaker": "",
   "jp": "順マップデバッグ",
-  "en": "",
-  "status": "new",
+  "en": "Ordered Map Debug",
+  "status": "done",
   "notes": ""
  },
  {
@@ -25,8 +25,8 @@
   ],
   "speaker": "",
   "jp": "指定マップデバッグ",
-  "en": "",
-  "status": "new",
+  "en": "Selected Map Debug",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   ],
   "speaker": "",
   "jp": "作成マップデバッグ",
-  "en": "",
-  "status": "new",
+  "en": "Created Map Debug",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   ],
   "speaker": "",
   "jp": "次ページ",
-  "en": "",
-  "status": "new",
+  "en": "Next Page",
+  "status": "done",
   "notes": ""
  },
  {
@@ -70,8 +70,8 @@
   ],
   "speaker": "",
   "jp": "ゾノデバッグ",
-  "en": "",
-  "status": "new",
+  "en": "Zono Debug",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
   ],
   "speaker": "",
   "jp": "SCR用デバ",
-  "en": "",
-  "status": "new",
+  "en": "SCR Debug",
+  "status": "done",
   "notes": ""
  },
  {
@@ -100,8 +100,8 @@
   ],
   "speaker": "",
   "jp": "BU一覧",
-  "en": "",
-  "status": "new",
+  "en": "BU List",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   ],
   "speaker": "",
   "jp": "シーン選択",
-  "en": "",
-  "status": "new",
+  "en": "Scene Select",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   ],
   "speaker": "地",
   "jp": "まだない5",
-  "en": "",
-  "status": "new",
+  "en": "Not there yet 5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -145,8 +145,8 @@
   ],
   "speaker": "地",
   "jp": "まだない6",
-  "en": "",
-  "status": "new",
+  "en": "Not there yet 6",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   ],
   "speaker": "地",
   "jp": "まだない7",
-  "en": "",
-  "status": "new",
+  "en": "Not there yet 7",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   ],
   "speaker": "地",
   "jp": "まだない8",
-  "en": "",
-  "status": "new",
+  "en": "Not there yet 8",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,6 +8,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Extract:  `python -X utf8 tools/extract.py --check` (original ISO + `work/EBOOT.elf`). Use `--dump` to create missing script files.
 - Markers:  `python -X utf8 tools/marker.py --check` (pyeboot, original ELF, cold-boot shots and width gate, see `docs/re/engine.md`).
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Text:     `python -X utf8 tools/batches.py lint` (whole script); change English with `batches.py fix FILE`; reviews: `tools/review.py`
+- Graphics: `python -X utf8 tools/gfx.py [NAME] [--check]` (redraws in `work/gfx_en/`, JP|EN pairs in its `sheets/`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/kanoyan_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600`
 - States:   `python -X utf8 tools/debug/scene_states.py regen tools/debug/scenes.tsv --rom build/kanoyan_en.iso --out work/states --jobs 3 --sav-cases "work/saves/case_*" --timeout 3600` (warp: `tools/debug/warp.py`; string viewer: `tools/debug/viewer.py`; saves: `tools/debug/save.py`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
