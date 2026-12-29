@@ -2,6 +2,7 @@
 from collections import defaultdict
 import re
 
+import boxes
 import extract
 import iso9660
 import sts
@@ -118,6 +119,12 @@ def validate(row, groups_for_id, budgets):
     for group in groups_for_id:
         width = max(map(len, drawn(en).split(r"\n")))
         extract.require(width <= budgets[group], f"{key}: {width} > {budgets[group]} in {group}")
+
+
+def gate(path):
+    """The skill's box gate on an exported TSV: wrap modes and proof shots, not only widths."""
+    bad = boxes.problems(boxes.read_tsv(path, 4), boxes.read_tsv(BOXES, 4), extract.ROOT)
+    extract.require(not bad, "\n".join(bad))
 
 
 def export(docs, source, path):

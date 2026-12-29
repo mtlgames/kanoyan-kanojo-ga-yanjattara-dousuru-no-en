@@ -9,6 +9,8 @@ import build
 import extract
 import insert
 import iso9660
+import jp_scan
+import layout
 import sts
 import verify_build
 
@@ -33,6 +35,22 @@ def test_stale_story_operand(disc_file):
 
     with pytest.raises(ValueError, match=first["id"]):
         verify_build.story(original, sts.rebuild(built, stale), docs)
+
+
+def test_leftover_japanese(disc_file):
+    hits = list(jp_scan.global_text("\0Save?\0セーブ\0".encode("cp932")))
+    assert hits == [("global 2", "セーブ")]
+    with pytest.raises(ValueError, match="global 2"):
+        jp_scan.check(hits)
+    original = dict(jp_scan.story(disc_file("STS.DAT")))
+    assert "sts 3e" in original  # an untranslated dialogue line is caught at its pointer
+
+
+def test_box_gate(tmp_path):
+    text = tmp_path / "text.tsv"
+    text.write_text("x\tundeclared\tjp\ten\n", encoding="utf8")
+    with pytest.raises(ValueError, match="no box row"):
+        layout.gate(text)
 
 
 def test_unrelated_byte():

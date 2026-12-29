@@ -1,11 +1,19 @@
 """tools/review.py reads the FIX rows codex really wrote."""
+import os
+import subprocess
 import sys
 from pathlib import Path
 
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+TOOLS = Path(__file__).resolve().parents[1] / "tools"
+sys.path.insert(0, str(TOOLS))
 import review  # noqa: E402
+
+
+def test_imports_without_the_skill():
+    subprocess.run([sys.executable, "-c", "import review"], cwd=TOOLS, check=True,
+                   env={**os.environ, "TRANSLATE_SKILL": "nonexistent"})
 
 
 @pytest.mark.parametrize("written, now, want", [

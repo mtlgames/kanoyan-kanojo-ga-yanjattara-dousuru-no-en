@@ -1,0 +1,128 @@
+# where<TAB>text<TAB>why it may stay Japanese. Checked by tools/jp_scan.py; a stale row fails too.
+def t10+24	また明日	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	リリィ	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	処刑	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	小さな勇気	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	摩天楼	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	日はまた沈む	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	月	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	果てない暗闇を	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	浅はかなる休息	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	異端の破綻	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	疑惑	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	穏やかな時間	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	血潮に鎮む	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t10+24	－－－－－－－－－－	inherited track title, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	オフィス跡	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	ダミー	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	マシンルーム	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	主人公	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	休憩所	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	廊下１	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	廊下２	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	所在不明	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	投票ホール	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	書庫	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	第１会議室	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t13+0	第２会議室	legacy location name, no known player-facing view (docs/re/engine.md, Exclusions)
+def t4+0	オプション	legacy menu key; the menu draws sprites (docs/re/engine.md, Exclusions)
+def t4+0	セーブ	legacy menu key; the menu draws sprites (docs/re/engine.md, Exclusions)
+def t4+0	チップス	legacy menu key; the menu draws sprites (docs/re/engine.md, Exclusions)
+def t4+0	バックログ	legacy menu key; the menu draws sprites (docs/re/engine.md, Exclusions)
+def t4+0	ロード	legacy menu key; the menu draws sprites (docs/re/engine.md, Exclusions)
+def t4+0	情報	legacy menu key; the menu draws sprites (docs/re/engine.md, Exclusions)
+eboot 0cf61c	%s : %s画像の展開でメモリが足りなかった\n	developer diagnostic
+eboot 0cf92c	CMpbDraw::draw()(apPixs_ がNULLです。)\n	developer diagnostic
+eboot 0cfcf4	mallocの空管理リストが不正\t	developer diagnostic
+eboot 0d0540	SoundManager::Load　start\n	developer log line
+eboot 0d0d1c	おかしい%d\n	developer diagnostic
+eboot 0d0d28	おかしい(err)%d\n	developer diagnostic
+eboot 0d0d4a	 2筍mﾐﾌﾌﾌ	binary constants between the save file name pattern and SV.DAT
+eboot 0d1ccc	終了しきってないってさ！！！！\n	developer diagnostic
+eboot 0d1d9c	完全に止まってないってさ！！！！\n	developer diagnostic
+eboot 0d1dc0	再生中だってさ！！！！\n	developer diagnostic
+eboot 0d1dd8	ビジーだってさ！！！！\n	developer diagnostic
+eboot 0d2c10	知らない命令だ(0x%02x)\n	developer diagnostic
+eboot 0d2c28	エントリー番号が 0。\nサブルーチンコール・スタック矛盾の可能性	developer diagnostic
+eboot 0d2c68	ENTRY %d はロードされていない	developer diagnostic
+eboot 0d2c88	ブランチ先が不正(pc:%x,o:%x,c:%x)\n	developer diagnostic
+eboot 0d2cc0	ブランチ先が不正(leadPc_:%x,o:%x,c:%x)\n	developer diagnostic
+eboot 0d333c	%s：	developer logging format
+eboot 0d3400	<mcall> で飛び先のない値が指定された\n	developer diagnostic
+eboot 0d3428	ecall の番号(%d)は範囲外\n	developer diagnostic
+eboot 0d3534	ダミー	dummy string
+eboot 0d3744	変数番号が不正(0x%02x)\n	developer diagnostic
+eboot 0d375c	変数[%d](%d～%d)の値が範囲外(%d)	developer diagnostic
+eboot 0d3794	exprスタックがあふれた\n	developer diagnostic
+eboot 0d37ac	exprスタックが空なのにpopしようとした\n	developer diagnostic
+eboot 0d37d4	スタックがあふれた\n	developer diagnostic
+eboot 0d37e8	スタックが空なのにpopしようとした\n	developer diagnostic
+eboot 0d381c	変数 %s の値が範囲(%d～%d)外 %d になった\n	developer diagnostic
+eboot 0d3870	フラグ番号が不正(0x%02x)\n	developer diagnostic
+eboot 0d388c	ローカル変数番号が不正(0x%02x)\n	developer diagnostic
+eboot 0d4694	ブランチ先が不正(vpc_:%x,o:%x,c:%x)\n	developer diagnostic
+eboot 0d46bc	エントリー番号が 0。\nサブルーチンコール・スタック矛盾の可能性	developer diagnostic
+eboot 0d46fc	ENTRY %d はロードされていない	developer diagnostic
+eboot 0d471c	exprスタックがあふれた\n	developer diagnostic
+eboot 0d4734	exprスタックが空なのにpopしようとした\n	developer diagnostic
+eboot 0d475c	スタックがあふれた\n	developer diagnostic
+eboot 0d4770	スタックが空なのにpopしようとした\n	developer diagnostic
+eboot 0d4794	変数番号が不正(0x%02x)\n	developer diagnostic
+eboot 0d47ac	変数[%d](%d～%d)の値が範囲外(%d)	developer diagnostic
+eboot 0d47f8	<mcall> で飛び先のない値が指定された\n	developer diagnostic
+eboot 0d4820	ecall の番号(%d)は範囲外\n	developer diagnostic
+eboot 0d483c	変数 %s の値が範囲(%d～%d)外 %d になった\n	developer diagnostic
+eboot 0d4890	フラグ番号が不正(0x%02x)\n	developer diagnostic
+eboot 0d48ac	ローカル変数番号が不正(0x%02x)\n	developer diagnostic
+eboot 0d8171	ﾋ法	binary table bytes that decode as kana, not a string
+eboot 0d8195	ﾋ泡	binary table bytes that decode as kana, not a string
+eboot 0d81b1	ﾂ猤	binary table bytes that decode as kana, not a string
+eboot 0d84d4	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84dc	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84e0	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84e4	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84e8	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84f0	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84f4	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84f8	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d84fc	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8500	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8504	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8508	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d850c	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8510	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8514	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8518	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d851c	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8520	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8524	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8528	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d852c	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8530	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8534	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8538	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d853c	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8540	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8544	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8548	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d854c	ﾈﾒ\t	binary table bytes that decode as kana, not a string
+eboot 0d8634	ﾄﾛ\t	binary table bytes that decode as kana, not a string
+eboot 0d866c	ｬﾖ\t	binary table bytes that decode as kana, not a string
+eboot 0d8698	ｰﾙ\t	binary table bytes that decode as kana, not a string
+eboot 0d86c0	ｨﾜ\t	binary table bytes that decode as kana, not a string
+eboot 0d8b37	ﾌﾉﾄ	binary table bytes that decode as kana, not a string
+eboot 0d8f00	ｬｪ\n	binary table bytes that decode as kana, not a string
+eboot 0d8f08	ｬｪ\n	binary table bytes that decode as kana, not a string
+eboot 0d8f58	ｬﾐ\n	binary table bytes that decode as kana, not a string
+eboot 0d8f5c	ｸﾐ\n	binary table bytes that decode as kana, not a string
+eboot 0d8f60	ﾄﾐ\n	binary table bytes that decode as kana, not a string
+eboot 0d8f64	ﾐﾐ\n	binary table bytes that decode as kana, not a string
+eboot 0d8f68	ﾜﾐ\n	binary table bytes that decode as kana, not a string
+eboot 0d8f8c	ﾐﾜ\n	binary table bytes that decode as kana, not a string
+eboot 0df43e	oVqVrV儼朷ｩVｬVｳVﾉVﾊV\nW	binary table bytes that decode as kana, not a string
+eboot 0df486	|X厩杞	binary table bytes that decode as kana, not a string
+eboot 161c80	ﾀﾕ	binary table bytes that decode as kana, not a string
+eboot 16309c	ﾌﾌ	binary table bytes that decode as kana, not a string
+sts 0c	"エラーテスト"	script error diagnostic (opcode 0C)
+sts 0c	<switch_err> に分岐してきた	script error diagnostic (opcode 0C)
+sts 84	香菜	not a name: opcode 84 reads volume 007F, which is also this string's pool offset (engine.md)

@@ -1,21 +1,21 @@
 # group	wrap	line_max	shot	note
 # line_max counts printable ASCII per stored line. For px rows tools/layout.py checks English at the indicated size.
-narration	px	46	work/qa/marker/shots/prologue.png	8 px from x60 to 428. Three lines per page. Keep clear of the arrow at x435.
-speech	px	46	work/qa/marker/shots/portrait.png	8 px from x60. Same three lines with portrait and nameplate.
-letter	px	46	work/qa/marker/shots/letter.png	8 px from x66. Opcode 48 selects nine lines.
-small	px	48	work/qa/marker/shots/small.png	75 percent. 6 px from x60. Limit to 48 for the backlog.
-large	px	36	work/qa/marker/shots/large.png	125 percent. 10 px from x66. Preserve blank rows.
-backlog	px	46	work/qa/marker/shots/backlog.png	8 px from x48. Retain the original page breaks.
-backlog_small	px	48	work/qa/marker/shots/log_small.png	Log resets to 8 px from x48. Stop at x432.
-backlog_large	px	36	work/qa/marker/shots/log_large.png	Log resets to 8 px from x48. Bound by the 125 percent story line.
-speaker	none	13	work/qa/marker/shots/alias.png	8 px from x12 inside the x1..122 plate. One line.
-log_name	none	13	work/qa/marker/shots/log_name.png	8 px from x48 followed by a colon. Bound by the plate.
-choice	none	46	work/qa/marker/shots/heroine_select.png	8 px from x65 to 433 inside the x31..448 frame. One line.
-debug_choice	none	46	work/qa/marker/shots/debug_menu.png	8 px from x65 in the developer menu. One line per option.
-notice	px	48	work/qa/marker/shots/boot_autosave.png	8 px from x40. Four lines plus terminal newline.
-system	px	48	work/qa/marker/shots/option_confirm.png	8 px. Preserve each prompt's line count and terminal newline. Allow 10 digits for %d.
-stage_prompt	stored	48	work/qa/marker/shots/retry.png	8 px. One or two lines above Yes and No. ELF slots also apply.
-tutorial_prompt	px	43	work/qa/marker/shots/tutorial_prompt.png	8 px. Two lines and one newline in 88 bytes including NUL.
-tutorial_menu	none	31	work/qa/marker/shots/tutorial_menu_p2.png	8 px from x34 inside x28..384. One line. Largest ELF slot holds 31 plus NUL.
-metadata	px	127	work/qa/marker/shots/save.png	PSP firmware fields. Slot bytes less NUL, up to 127 for SFO. See docs/re/engine.md.
-save_detail	none	32	work/qa/marker/shots/save_details.png	One scene title in the firmware save detail between the heading and play time.
+narration	px	46	docs/boxes/prologue.png	8 px from x60 to 428. Three lines per page. Keep clear of the arrow at x435.
+speech	px	46	docs/boxes/portrait.png	8 px from x60. Same three lines with portrait and nameplate.
+letter	px	46	docs/boxes/letter.png	8 px from x66. Opcode 48 selects nine lines.
+small	px	48	docs/boxes/small.png	75 percent. 6 px from x60. Limit to 48 for the backlog.
+large	px	36	docs/boxes/large.png	125 percent. 10 px from x66. Preserve blank rows.
+backlog	px	46	docs/boxes/backlog.png	8 px from x48. Retain the original page breaks.
+backlog_small	px	48	docs/boxes/log_small.png	Log resets to 8 px from x48. Stop at x432.
+backlog_large	px	36	docs/boxes/log_large.png	Log resets to 8 px from x48. Bound by the 125 percent story line.
+speaker	none	13	docs/boxes/alias.png	8 px from x12 inside the x1..122 plate. One line.
+log_name	none	13	docs/boxes/log_name.png	8 px from x48 followed by a colon. Bound by the plate.
+choice	none	46	docs/boxes/heroine_select.png	8 px from x65 to 433 inside the x31..448 frame. One line.
+debug_choice	none	46	docs/boxes/debug_menu.png	8 px from x65 in the developer menu. One line per option.
+notice	px	48	docs/boxes/boot_autosave.png	8 px from x40. Four lines plus terminal newline.
+system	px	48	docs/boxes/option_confirm.png	8 px. Preserve each prompt's line count and terminal newline. Allow 10 digits for %d.
+stage_prompt	stored	48	docs/boxes/retry.png	8 px. One or two lines above Yes and No. ELF slots also apply.
+tutorial_prompt	px	43	docs/boxes/tutorial_prompt.png	8 px. Two lines and one newline in 88 bytes including NUL.
+tutorial_menu	none	31	docs/boxes/tutorial_menu_p2.png	8 px from x34 inside x28..384. One line. Largest ELF slot holds 31 plus NUL.
+metadata	px	127	docs/boxes/save.png	PSP firmware fields. Slot bytes less NUL, up to 127 for SFO. See docs/re/engine.md.
+save_detail	none	32	docs/boxes/save_details.png	One scene title in the firmware save detail between the heading and play time.

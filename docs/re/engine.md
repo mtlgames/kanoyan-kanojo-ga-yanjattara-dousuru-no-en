@@ -3,8 +3,12 @@
 Run `python -X utf8 tools/marker.py --check` from the repo root. This requires the checked ISO, the
 hash-pinned original `work/EBOOT.elf`, pyeboot and the QA skill. It builds `build/kanoyan_marker.iso`,
 cold boots through the title, regenerates stale proof shots, checks the game-written story save and
-runs `boxes.py`. A byte-identical marker rebuild keeps the old file's timestamp for scene reuse.
+runs the box gate (`tools/boxes.py`). A byte-identical marker rebuild keeps the old file's timestamp for scene reuse.
 `tools/build.py --identity` always uses the no-edit path.
+
+`docs/boxes/` holds committed copies of the measured proof shots, so `verify_build.py` runs the same gate in
+a clone. After a re-measure, copy the new shot there. `verify_build.py` also scans the built game for leftover
+Japanese (`tools/jp_scan.py`, reviewed exceptions in `docs/jp_exceptions.tsv`).
 
 ## Evidence and IDs
 

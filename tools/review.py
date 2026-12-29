@@ -12,7 +12,6 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import batches
-from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/review"
@@ -21,6 +20,8 @@ FIX = re.compile(r'FIX\s+`?([0-9a-z_]+)`?\s*:\s*(?:`([^`\n]+)`|"(.*?)"(?=\s*(?:[
 
 
 def review(job):
+    from skill import SKILL  # only the reviewer run needs the skill; the FIX parser's test must not
+
     name, brief, text = job
     prompt = "\n\n".join([*(f"<file name={p}>\n{(ROOT / p).read_text(encoding='utf-8')}\n</file>" for p in
                             (brief, "glossary.md", "docs/style-reference.md", "docs/synopsis.md")),

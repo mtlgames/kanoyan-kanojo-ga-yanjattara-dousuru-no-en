@@ -19,6 +19,7 @@ import extract
 import gfx
 import insert
 import iso9660
+import jp_scan
 import layout
 import romdiff
 import sts
@@ -170,14 +171,18 @@ def verify(source, target, docs):
         translated += 1
     extract.require(new[path] == insert.fixed(old[path], docs["param"], sfo=True), "PARAM.SFO: other bytes changed")
 
-    eboot = insert.signed(engine.english(insert.fixed(extract.elf(), docs["eboot"])))
-    extract.require(new["/PSP_GAME/SYSDIR/EBOOT.BIN"] == eboot, "EBOOT.BIN is not the English executable")
+    plain = engine.english(insert.fixed(extract.elf(), docs["eboot"]))
+    extract.require(new["/PSP_GAME/SYSDIR/EBOOT.BIN"] == insert.signed(plain),"EBOOT.BIN is not the English executable")
     translated += sum(bool(r["en"]) for r in docs["eboot"])
 
     total = sum(bool(r["en"]) for rows in docs.values() for r in rows)
     extract.require(translated == total, f"verified {translated} of {total} translated rows")
+    left = jp_scan.check([*jp_scan.story(new["/PSP_GAME/USRDIR/STS.DAT"]),
+                          *jp_scan.definitions(new["/PSP_GAME/USRDIR/STS_DEF.TOB"]),
+                          *(hit for path in GLOBAL for hit in jp_scan.global_text(after[path])),
+                          *jp_scan.executable(plain)])
     print(f"{len(old)} disc files checked; {total:,} lines verified at their pointers or slots, "
-          f"{len(gfx.REDRAWS)} pictures are in the build")
+          f"{len(gfx.REDRAWS)} pictures are in the build; {left} Japanese strings left, all reviewed exceptions")
 
 
 def main(fresh=False):
@@ -190,7 +195,9 @@ def main(fresh=False):
         target = planned if fresh else build.BUILD / planned.name
         check_writes(source, target, log)
         verify(source, target, docs)
-        layout.export(docs, source, Path(tmp) / "text.tsv")  # widths and the combined save title, on the final rows
+        text = Path(tmp) / "text.tsv"
+        layout.export(docs, source, text)  # widths and the combined save title, on the final rows
+        layout.gate(text)
 
 
 if __name__ == "__main__":

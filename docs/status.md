@@ -6,6 +6,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Its review findings are fixed (same day): `verify_build.py` follows every pointer and checks a logged ISO write
   list with `romdiff.py`, `check.py` builds a temporary ISO, the ELF and graphics come straight from the dump
   (a copy with only tracked files and the ISO passes), and the combined save-title limit runs on the final rows.
+  Second review (same day) fixed: `check.py` passes without the skill, `verify_build.py` runs the box gate
+  (`docs/boxes/` shots) and a leftover-Japanese scan (`docs/jp_exceptions.tsv`).
 - **Done:**
   - Setup & recon (phases 0-1): repo wired, emulators fetched, headless boot, `DATA.DAT`/`.DAT`/DSARC containers,
     `STS.DAT` bytecode (`tools/sts.py`), IMY pictures (`tools/imy.py`, `tools/gfx_sheets.py`), font metrics,

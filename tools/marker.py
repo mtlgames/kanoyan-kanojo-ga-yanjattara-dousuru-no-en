@@ -86,7 +86,7 @@ def check(docs, source):
     for row in docs["eboot"] + docs["definitions"]:
         if row["id"] in {"elf_0d0a28", "elf_0d0a38", "elf_0d0ad0", "elf_0d0bf4", "def_5340"}:
             extract.require(row["en"].encode() in raw, f"{row['id']}: missing from game-written save")
-    run("tools/skill.py", "boxes.py", text, layout.BOXES)
+    layout.gate(text)
 
 
 def main():
