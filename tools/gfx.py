@@ -15,12 +15,13 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
+import archives
+import check_rom
 import imy
+import iso9660
 
 ROOT = Path(__file__).resolve().parents[1]
 FONT = ROOT / "fonts/Nunito.ttf"
-UNPACKED = ROOT / "work/unpacked"
-DISC = ROOT / "work/disc/PSP_GAME"
 OUT = ROOT / "work/gfx_en"
 
 SUBTITLE = "What If She Goes Yandere?"
@@ -317,8 +318,24 @@ REDRAWS = {
 }
 
 
-def path(name):
-    return DISC / name.split("/")[1] if "/" in name else UNPACKED / name
+def originals(names):
+    """{name: bytes} straight from the checked disc: "PSP_GAME/..." is a disc file, the rest are DATA.DAT members."""
+    source, = check_rom.check()
+    out = {}
+    with source.open("rb") as disc:
+        for path, lba, size, _ in iso9660.listing(disc):
+            if path[1:] in names or path == "/PSP_GAME/USRDIR/DATA.DAT":
+                disc.seek(lba * 2048)
+                out[path[1:]] = disc.read(size)
+
+    def member(path, blob):
+        name = path.split("/")[-1]
+        if name in names and out.setdefault(name, blob) != blob:
+            raise ValueError(f"{path}: two different pictures share this name")
+        return blob
+
+    archives.rebuild(out.pop("PSP_GAME/USRDIR/DATA.DAT"), member)
+    return out
 
 
 def original(name, data):
@@ -385,13 +402,14 @@ def main(argv):
     check = "--check" in argv
     wanted = [n for n in REDRAWS if not (a := [x for x in argv if x != "--check"]) or Path(n).stem in a or n in a]
     (OUT / "sheets").mkdir(parents=True, exist_ok=True)
+    data = originals(wanted)
     with ProcessPoolExecutor(4) as pool:
-        for line in pool.map(partial(render, sheet=not check), wanted):
+        for line in pool.map(partial(render, sheet=not check), wanted, [data[n] for n in wanted]):
             print(line)
 
 
-def render(name, sheet):
-    before = original(name, path(name).read_bytes())
+def render(name, data, sheet):
+    before = original(name, data)
     after = shipped(name, before, draw(name, before))
     assert after.size == before.size
     pair = [Image.alpha_composite(Image.new("RGBA", before.size, (96, 96, 96, 255)), i) for i in (before, after)]

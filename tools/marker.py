@@ -59,7 +59,7 @@ def marker(row, number):
 
 def catalog(source):
     docs = extract.from_disc(source)
-    docs["eboot"] = extract.executable(extract.ELF.read_bytes())
+    docs["eboot"] = extract.executable(extract.elf())
     extract.process(docs, extract.SCRIPT)
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / "ids.tsv").open("w", encoding="utf8") as f:

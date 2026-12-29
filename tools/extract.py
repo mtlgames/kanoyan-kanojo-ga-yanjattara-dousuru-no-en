@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import struct
+from tempfile import TemporaryDirectory
 import unicodedata
 
 import archives
@@ -18,7 +19,6 @@ from tbl import Table
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
 TARGET = "en"
-ELF = ROOT / "work/EBOOT.elf"
 ELF_SHA256 = "f309eef5be2113c370c13ef9588e4301f5e4223f0f6088f807180fae7f74ba28"
 
 
@@ -231,8 +231,25 @@ DIAGNOSTICS = {
 }
 
 
+@cache
+def elf():
+    """The original executable, decrypted from the checked disc."""
+    import pyeboot
+
+    source, = check_rom.check()
+    with source.open("rb") as disc:
+        (_, lba, size, _), = [f for f in iso9660.listing(disc) if f[0] == "/PSP_GAME/SYSDIR/EBOOT.BIN"]
+        disc.seek(lba * 2048)
+        encrypted = disc.read(size)
+    with TemporaryDirectory() as tmp:
+        binary, plain = Path(tmp) / "EBOOT.BIN", Path(tmp) / "EBOOT.elf"
+        binary.write_bytes(encrypted)
+        pyeboot.decrypt(str(binary), str(plain))
+        return plain.read_bytes()
+
+
 def executable(elf):
-    require(hashlib.sha256(elf).hexdigest() == ELF_SHA256, "expected the original work/EBOOT.elf")
+    require(hashlib.sha256(elf).hexdigest() == ELF_SHA256, "expected the original executable")
     rows, covered = [], set()
     for start, end, kind, box in LITERALS:
         for pos, text, size in strings(elf, start, end, kind, 4, zero_pad=True):
@@ -321,5 +338,5 @@ if __name__ == "__main__":
     args = parser.parse_args()
     original, = check_rom.check()
     catalog = from_disc(original)
-    catalog["eboot"] = executable(ELF.read_bytes())
+    catalog["eboot"] = executable(elf())
     process(catalog, SCRIPT, dump=args.dump)

@@ -16,7 +16,7 @@ DATA = "/PSP_GAME/USRDIR/DATA.DAT"
 STORY = "/PSP_GAME/USRDIR/STS.DAT"
 
 
-def rebuild(source, output, *, story_edit=None, data_edit=None, file_edits=None):
+def rebuild(source, output, *, story_edit=None, data_edit=None, file_edits=None, log=None):
     """Read directly from the disc. Only explicitly requested files may change."""
     files = {}
     with source.open("rb") as disc:
@@ -27,7 +27,7 @@ def rebuild(source, output, *, story_edit=None, data_edit=None, file_edits=None)
     files[DATA] = archives.rebuild(files[DATA], data_edit)
     for path, edit in (file_edits or {}).items():
         files[path] = edit(files[path])
-    iso9660.patch(source, output, files)
+    iso9660.patch(source, output, files, log)
 
 
 def verify(source, output):
@@ -45,17 +45,17 @@ def verify(source, output):
             sha1.update(b)
 
 
-def english(source, output):
+def english(source, output, log=None):
     """The translated disc: script/ rows plus the redrawn pictures."""
     import extract
     import gfx
     import insert
 
     docs = extract.from_disc(source)
-    docs["eboot"] = extract.executable(extract.ELF.read_bytes())
+    docs["eboot"] = extract.executable(extract.elf())
     extract.process(docs, extract.SCRIPT)  # checks script/ still matches the disc
     docs = {name: json.loads((extract.SCRIPT / f"{name}.json").read_text(encoding="utf-8-sig")) for name in docs}
-    insert.write(source, output, docs, gfx)
+    insert.write(source, output, docs, gfx, log)
 
 
 def build(*, identity=False):

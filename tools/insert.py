@@ -78,7 +78,7 @@ def signed(elf):
         return result
 
 
-def write(source, output, docs, pictures=None):
+def write(source, output, docs, pictures=None, log=None):
     """pictures: gfx.py, to put the English redraws in as well."""
     drawn = pictures.REDRAWS if pictures else {}
 
@@ -94,9 +94,9 @@ def write(source, output, docs, pictures=None):
     edits = {
         "/PSP_GAME/USRDIR/STS_DEF.TOB": lambda blob: definitions(blob, docs["definitions"]),
         "/PSP_GAME/PARAM.SFO": lambda blob: fixed(blob, docs["param"], sfo=True),
-        "/PSP_GAME/SYSDIR/EBOOT.BIN": lambda _: signed(engine.english(fixed(extract.ELF.read_bytes(), docs["eboot"]))),
+        "/PSP_GAME/SYSDIR/EBOOT.BIN": lambda _: signed(engine.english(fixed(extract.elf(), docs["eboot"]))),
     }
     for name in drawn:
         if name.startswith("PSP_GAME/"):
             edits["/" + name] = lambda blob, name=name: pictures.replace(name, blob)
-    build.rebuild(source, output, story_edit=story, data_edit=data, file_edits=edits)
+    build.rebuild(source, output, story_edit=story, data_edit=data, file_edits=edits, log=log)

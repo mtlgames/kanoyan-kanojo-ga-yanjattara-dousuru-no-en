@@ -3,6 +3,9 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 8. QA in the emulator: not started. Phase 7 passed 2026-12-29.
+  Its review findings are fixed (same day): `verify_build.py` follows every pointer and checks a logged ISO write
+  list with `romdiff.py`, `check.py` builds a temporary ISO, the ELF and graphics come straight from the dump
+  (a copy with only tracked files and the ISO passes), and the combined save-title limit runs on the final rows.
 - **Done:**
   - Setup & recon (phases 0-1): repo wired, emulators fetched, headless boot, `DATA.DAT`/`.DAT`/DSARC containers,
     `STS.DAT` bytecode (`tools/sts.py`), IMY pictures (`tools/imy.py`, `tools/gfx_sheets.py`), font metrics,

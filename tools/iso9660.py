@@ -27,7 +27,8 @@ def listing(f):
 
 def both(v): return struct.pack('<I', v) + struct.pack('>I', v)
 
-def patch(iso_in, iso_out, repl):
+def patch(iso_in, iso_out, repl, log=None):
+    """log: a list that receives every (offset, bytes) written."""
     with open(iso_in, 'rb') as f: files = {p: (lba, ln, pos) for p, lba, ln, pos in listing(f)}
     repl = {'/' + p.replace('\\', '/').lstrip('/'): d for p, d in repl.items()}  # Git Bash rewrites a leading /
     for p in repl:   # before the copy: a failed put must not leave OUT as an unpatched copy
@@ -48,17 +49,20 @@ def patch(iso_in, iso_out, repl):
         for q in moved:
             if q not in repl:
                 f.seek(files[q][0] * 2048); repl[q] = f.read(files[q][1])
+        def put(offset, data):
+            if log is not None: log.append((offset, data))
+            f.seek(offset); f.write(data)
         for p, data in repl.items():
             lba, ln, pos = files[p]
-            if p in grows or p not in moved and -(-len(data) // 2048) <= -(-ln // 2048): new_lba = lba
+            size = len(data)
+            if p in grows or p not in moved and -(-size // 2048) <= -(-ln // 2048): new_lba = lba
             else:
-                new_lba = end // 2048; f.seek(end); f.write(b'\0' * (-(-len(data) // 2048) * 2048)); end += -(-len(data) // 2048) * 2048
-            f.seek(new_lba * 2048); f.write(data)
-            old_pad = -(-ln // 2048) * 2048
-            if new_lba == lba and len(data) < old_pad and p not in grows:   # clear the tail so stale bytes do not linger
-                f.write(b'\0' * (old_pad - len(data)))
-            f.seek(pos + 2); f.write(both(new_lba)); f.seek(pos + 10); f.write(both(len(data)))
-        f.seek(16 * 2048 + 80); f.write(both(end // 2048))     # volume space size
+                new_lba = end // 2048; end += -(-size // 2048) * 2048
+            if new_lba != lba: data = data.ljust(-(-size // 2048) * 2048, b'\0')
+            elif p not in grows: data = data.ljust(-(-ln // 2048) * 2048, b'\0')   # clear the tail so stale bytes do not linger
+            put(new_lba * 2048, data)
+            put(pos + 2, both(new_lba)); put(pos + 10, both(size))
+        put(16 * 2048 + 80, both(end // 2048))     # volume space size
 
 if __name__ == '__main__':
     if sys.argv[1:2] in (['-h'], ['--help']):

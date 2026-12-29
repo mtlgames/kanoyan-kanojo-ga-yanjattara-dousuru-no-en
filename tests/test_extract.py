@@ -12,11 +12,8 @@ import sts
 def test_original_ranges_and_references():
     source, = extract.check_rom.check()
     docs = extract.from_disc(source)
-    # A clone with just the ISO can test all but the separately prepared ELF.
-    # The phase gate always requires the original ELF.
-    if extract.ELF.exists():
-        docs["eboot"] = extract.executable(extract.ELF.read_bytes())
-        assert len(docs["eboot"]) == 37
+    docs["eboot"] = extract.executable(extract.elf())
+    assert len(docs["eboot"]) == 37
     extract.process(docs, extract.SCRIPT)
     assert len(docs["definitions"]) == 143
     uses = Counter()

@@ -37,17 +37,19 @@ Known issues: <none known / see [Issues](../../issues)>.
 
 ## Build from the original ISO
 
-The current build reproduces the Japanese disc byte for byte. English text insertion is still to come.
-You need Python 3.12+ and your own dump of the Japanese game. The test suite also needs pytest.
+The build puts the English script and redrawn graphics into a copy of the Japanese disc.
+You need Python 3.12+ and your own dump of the Japanese game. Everything else is derived from that dump.
 
 ```sh
 git clone https://github.com/mtlgames/kanoyan-kanojo-ga-yanjattara-dousuru-no-en
 cd kanoyan-kanojo-ga-yanjattara-dousuru-no-en
+pip install pyeboot pillow numpy pytest                 # pytest is only for tools/check.py
 # copy your dump to: rom/KanoYan Kanojo ga Yanjattara Dousuru no.iso
 #   (253,886,464 bytes, SHA-1 68cc9e5fbd6a8f41114422ee44afd711f49d153f; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/kanoyan_en.iso
 python -X utf8 tools/build.py --identity               # compare a temporary rebuild with the original
-python -X utf8 tools/check.py                          # tests, including the identity check
+python -X utf8 tools/check.py                          # lint, tests and a temporary build, checked byte for byte
+python -X utf8 tools/verify_build.py                   # check build/kanoyan_en.iso
 ```
 
 ## Support
