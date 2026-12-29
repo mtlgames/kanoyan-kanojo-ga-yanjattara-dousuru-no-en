@@ -13,6 +13,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Graphics: `python -X utf8 tools/gfx.py [NAME] [--check]` (redraws in `work/gfx_en/`, JP|EN pairs in its `sheets/`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/kanoyan_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600`
 - States:   `python -X utf8 tools/debug/scene_states.py regen tools/debug/scenes.tsv --rom build/kanoyan_en.iso --out work/states --jobs 3 --sav-cases "work/saves/case_*" --timeout 3600` (warp: `tools/debug/warp.py`; string viewer: `tools/debug/viewer.py`; saves: `tools/debug/save.py`)
+- QA tours: after a rebuild `qa_gate.py scope work/qa/manifest.tsv` lists what to re-tour. Each of these takes `--rom build/kanoyan_en.iso --out work/qa/cover/NAME`: `tools/debug/tour.py` (story, `--jobs 3`), `flow.py` (flow, `--jobs 3`), `prompts.py` (prompts), `captions.py` (captions, `--base work/saves/story_base`), `viewer.py --developer` (debug). Then `sheets.py work/qa/cover work/qa/tour` and `strings.py work/qa/cover`.
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

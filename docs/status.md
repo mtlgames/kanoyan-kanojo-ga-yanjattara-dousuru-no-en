@@ -56,6 +56,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     grows `DATA.DAT` in place and moves the small files behind it. `check.py` runs lint and `gfx.py --check`.
     Polish list done, three more Codex story rounds, all 10 chapters ok. Cold boot smoke passed, title redraw
     seen in game; no other redraw or English line has been looked at in the game yet.
+  - Phase 8 tours, all from cold boots of the built ISO (`tools/debug/`): `tour.py` every story line, `flow.py`
+    menus, puzzles, saves, endings and developer menus (`flow.tsv`), `prompts.py` all system messages and ELF prompts,
+    `captions.py` a full 44-slot Load list with every scene title, `viewer.py --developer` the developer scripts.
+    `sheets.py` makes the sheets, `strings.py` the coverage lists; `docs/text_unshown.tsv` holds the 38 waivers.
+    Fixed on the way: pictures garbled at texture tile edges (`imy.py`), NATUMI/AKIGUTI/TIWA in Puzzle Mode (`EXFONT01`).
 - **Next:** phase 8. Tour the English build with the debug tool; the viewer and scene checks were proven on the
   Japanese and marker discs only. Look first at `FICTION00` (its lines wrap across the 256 px texture), the combined
   save title, and story playback (`STS.MAO` moved on the disc).

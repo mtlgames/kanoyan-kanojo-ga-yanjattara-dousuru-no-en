@@ -15,6 +15,7 @@ Examples:
     python -X utf8 tools/debug/viewer.py --out work/qa/viewer_t1_01 --tob r1_t1_01.tob --state work/states/title_menu.ppst
 """
 import argparse
+import json
 import struct
 import subprocess
 import sys
@@ -36,6 +37,9 @@ STORY_TOBS = [
     "r1_t2_01.tob",
     "common.tob",
 ]
+
+
+DEVELOPER_SCRIPTS = "sts_deb", "sts_debASA", "sts_omake", "sts_debZONO", "sts_debIWAI"
 
 
 def collect_ids(sts_idx: dict, *, ids_arg: str | None = None, tob: str | None = None,
@@ -107,6 +111,7 @@ def main(argv=None):
     ap.add_argument("--ids", help="comma-separated entry:word_off or tob:word_off list")
     ap.add_argument("--tob", help="show every op 0x3E string in this .tob file")
     ap.add_argument("--all", action="store_true", help="show every op 0x3E string in all story .tob files")
+    ap.add_argument("--developer", action="store_true", help="show every translated line of the developer scripts")
     ap.add_argument("--sample", type=int, default=0, help="show N strings sampled across all story .tob files")
     ap.add_argument("--per-page", type=int, default=3, choices=[1, 2, 3], help="lines per box (default 3)")
     ap.add_argument("--start", type=int, default=0, help="start index into collected string list")
@@ -116,7 +121,12 @@ def main(argv=None):
 
     psp = kanoyan.load_psp()
     sts_idx = kanoyan.load_sts_index()
-    ids = collect_ids(sts_idx, ids_arg=a.ids, tob=a.tob, all_story=a.all, sample=a.sample)
+    if a.developer:
+        ids = [int(r["id"], 16) for name in DEVELOPER_SCRIPTS
+               for r in json.loads((ROOT / f"script/{name}.json").read_text(encoding="utf8"))
+               if r["box"] == "dialogue" and r["en"]]
+    else:
+        ids = collect_ids(sts_idx, ids_arg=a.ids, tob=a.tob, all_story=a.all, sample=a.sample)
     relocated = live_ids(sts_idx, a.rom)
     if a.start:
         ids = ids[a.start:]

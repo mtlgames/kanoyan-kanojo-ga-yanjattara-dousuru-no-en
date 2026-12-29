@@ -223,7 +223,7 @@ TUTORIAL = {
         (101, "Wall {w3} becomes {w2}{w1} as turns pass, then turns into floor {f3}."),
         (137, "Both you and enemies can enter floor {f3}."),
         (155, "Floor {f3} becomes {f2}{f1} as turns pass, then turns into wall {w3}."),
-        (187, "*"), (209, "While you or an enemy stand on floor {f3}{f2}{f1},"), (227, "its turn count does not change.")]),
+        (187, "*"), (209, "While you or an enemy stands on floor {f3}{f2}{f1},"), (227, "its turn count does not change.")]),
     "TUT_TEX03": ((52, 98, 429, 186), "Breakable Walls", {"b": (120, 128, 137, 145)}, [
         (137, "Breakable walls {b} can be broken by trying to enter them."), (173, "Breaking a breakable wall {b} takes one turn.")]),
     "TUT_TEX04": ((58, 43, 424, 240), "Twin Walls", {"b": (125, 72, 142, 90), "t": (127, 108, 143, 125)}, [
