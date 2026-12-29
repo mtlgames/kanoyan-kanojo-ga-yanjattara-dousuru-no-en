@@ -3,6 +3,8 @@ import struct
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools/debug"))
 import kanoyan  # noqa: E402
@@ -10,8 +12,9 @@ import save as save_mod  # noqa: E402
 import viewer  # noqa: E402
 
 
-def test_scenes_tsv_resolves_all_script_targets(story_file):
-    rows = kanoyan.read_scenes(ROOT / "tools/debug/scenes.tsv")
+@pytest.mark.parametrize("table", ["scenes", "flow"])
+def test_scenes_tsv_resolves_all_script_targets(story_file, table):
+    rows = kanoyan.read_scenes(ROOT / f"tools/debug/{table}.tsv")
     assert len(rows) >= 25
     names = [r[0] for r in rows]
     assert len(names) == len(set(names)), "duplicate scene names in scenes.tsv"

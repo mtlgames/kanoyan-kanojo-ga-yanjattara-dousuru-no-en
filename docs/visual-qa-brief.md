@@ -29,6 +29,7 @@ Standing non-bugs, `ok`:
 - anything identical in the original half: portraits cut by the crop, a black or rainbow-gradient background after a
   jump between scenes, a fade in progress;
 - a page with one or two lines, or a sentence that continues on the next page, when the original does the same;
+- a short sentence on a line of its own ("Ow."): each stored line keeps its own line, only a split sentence counts;
 - the fixed-width font, straight quotes, `...`, `--` for a dash, no opening quote on the second page of a speech;
 - honorifics (-san, -kun, -senpai), Onii-chan, and the coined words Yanderu, Yan Zone, Yan Power, Love Shard;
 - mild English for a sexual joke (a project ruling);

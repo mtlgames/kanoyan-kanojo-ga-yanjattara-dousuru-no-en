@@ -14,10 +14,13 @@ tutorial_07	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 
 tutorial_08	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
 tutorial_09	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
 tutorial_10	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
-puzzle_win	script	r1_t1_03.tob:op=0xd2:1	420 shot; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 30 shot; 60 shot*8; 6 circle; 60 shot*6	any
+puzzle_win	script	r1_t1_03.tob:op=0xd2:1	420 shot; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 30 shot; 60 shot*8; 6 circle; 60 shot*6	any
 puzzle_sight	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 triangle; 60 shot*3; 30 ltrigger; 1 shot; 60 -; 30 rtrigger; 1 shot; 60 -; 6 start; 60 shot; 6 cross; 60 shot	any
 puzzle_fail	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 circle; 60 shot; 120 shot; 6 right; 30 shot; 6 circle; 60 shot*8	any
 puzzle_mode_prompts	menu	10 -; 6 down; 30 -; 6 circle; 180 -	unlock; 6 circle; 420 shot; 6 start; 60 shot; 6 cross; 60 shot; 6 select; 60 shot; 6 cross; 60 shot; 6 triangle; 60 shot; 6 square; 60 shot	any
+change_natsumi	script	r1_t1_03.tob:0x1708	8 shot*40	any
+change_chiwa	script	r1_t1_04.tob:0x1276	8 shot*40	any
+change_akiguchi	script	r1_t2_01.tob:0xc6b	8 shot*40	any
 tutorial_win	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 circle; 360 -; 6 circle; 100 -	6 right; 40 shot; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 60 shot*10; 6 circle; 60 shot*5	any
 side_menu	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 90 shot; 6 down; 40 shot; 6 down; 40 shot; 6 down; 40 shot; 6 down; 40 shot; 6 circle; 90 shot	any
 save	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 105 -; 6 circle; 180 shot; 6 circle; 220 shot; 6 circle; 300 shot; 6 cross; 150 shot; 6 circle; 180 -; 6 triangle; 90 shot	any
