@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Phase 4 passed 2026-12-29.
+- **Phase:** 6. Translation and graphics redraws, not started. Phase 5 passed 2026-12-29.
 - **Done:**
   - Setup & recon (phases 0-1): repo wired, emulators fetched, headless boot, `DATA.DAT`/`.DAT`/DSARC containers,
     `STS.DAT` bytecode (`tools/sts.py`), IMY pictures (`tools/imy.py`, `tools/gfx_sheets.py`), font metrics,
@@ -27,9 +27,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     string roundtrips. The gate needs the original ISO and hash-checked `work/EBOOT.elf`. See `docs/re/text.md`
     for pointer units, data exclusions and marker candidates. The unchanged phase 3 ISO reached the menu
     again in 6.3 s, 1,824 frames (`work/qa/extract_smoke/final.png`).
-- **Next:** phase 5. Prove the font metrics and text groups with an ID marker build and cold-boot measurements.
-  Test compact hiragana, name overrides, debug-only candidates and shared label/display pointers. Update both
-  GLOBALTEXT copies. Keep the no-edit build independent of translations. Run the `boxes.py` width gate.
+  - Phase 5 engine and insertion tools: `tools/marker.py`, `tools/engine.py`, `tools/insert.py`,
+    `tools/layout.py`, [measurements](boxes.tsv) and [engine notes](re/engine.md). Fixed half-width ASCII,
+    one-byte runs, correct percent and backslash rendering, both GLOBALTEXT copies and a verified signed EBOOT.
+    The viewer now resolves relocated dialogue words from the tested ISO while logging stable source IDs.
+    All 6,076 original IDs remain in the extraction. Of these, 6,024 get markers and 52 are data or layout.
+    A 60-character small line fit dialogue but clipped when the backlog reset to 8 px. Use 48 in both.
+    `python -X utf8 tools/marker.py --check` exited 0. The private test disc `build/kanoyan_marker.iso`
+    (254,793,728 bytes, SHA-1 `bb0f4c7db437fec3718d5c45679d6af396788a45`) passed the 1,824-frame smoke
+    in 147.7 s, 25 cold-boot scenes, save metadata checks and 19 layout groups with zero box errors.
+    The corrected log and save heading fit in `work/qa/marker/shots/log_small.png` and `save_details.png`.
+    PPSSPP only. Firmware XMB, low-storage conditions and unused legacy tables need separate consideration.
+    The normal ISO still contains the Japanese identity build.
+- **Next:** phase 6. Use `layout.excluded`, `layout.story_groups`, `layout.groups`, `layout.limits`
+  and `layout.validate` in the batch tools. Preserve tags, spaces, page boundaries and explicit breaks.
+  Check the combined save title too. Follow the translation and graphics references, update the glossary,
+  review with Codex per the harness and complete the story pass before insertion.
 - **Open bugs:** none.
 - **Machine load:** other projects share the 8 emulator slots. Keep `--jobs 3` and `--timeout 3600`; `kanoyan.start_run`
   retries transient "debugger port never opened" errors automatically.

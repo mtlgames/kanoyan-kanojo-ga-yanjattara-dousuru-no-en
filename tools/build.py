@@ -15,8 +15,8 @@ DATA = "/PSP_GAME/USRDIR/DATA.DAT"
 STORY = "/PSP_GAME/USRDIR/STS.DAT"
 
 
-def rebuild(source, output, *, story_edit=None, data_edit=None):
-    """Read directly from the disc. Preserve signed executables and other opaque files verbatim."""
+def rebuild(source, output, *, story_edit=None, data_edit=None, file_edits=None):
+    """Read directly from the disc. Only explicitly requested files may change."""
     files = {}
     with source.open("rb") as disc:
         for path, lba, size, _ in iso9660.listing(disc):
@@ -24,6 +24,8 @@ def rebuild(source, output, *, story_edit=None, data_edit=None):
             files[path] = disc.read(size)
     files[STORY] = sts.rebuild(files[STORY], story_edit)
     files[DATA] = archives.rebuild(files[DATA], data_edit)
+    for path, edit in (file_edits or {}).items():
+        files[path] = edit(files[path])
     iso9660.patch(source, output, files)
 
 

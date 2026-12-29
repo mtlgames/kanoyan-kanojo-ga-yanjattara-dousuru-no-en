@@ -1,0 +1,16 @@
+# Additional stress cases for the text engine. PC values are code word offsets.
+glyphs	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 circle; 270 -	dialogue=7
+alias	script	r1_t1_04.tob:0x5b4	240 -	dialogue=10
+side	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 90 -	sidemenu
+log_name	script	r1_t1_04.tob:0x5b4	240 -; 6 square; 90 -	backlog
+quick	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 ltrigger; 90 -	dialogue=7
+retry	menu	10 -; 6 down; 30 -; 6 circle; 180 -; 6 circle; 450 -; 6 right; 90 -; 6 start; 90 -	-	gm_state=13
+save	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 105 -; 6 circle; 180 -; 6 circle; 220 -	dialogue=7
+letter	script	r1_t1_03.tob:0x20a5	600 -	dialogue=9
+small	script	r1_t1_03.tob:0x2fbf	270 -	dialogue=9
+large	script	r1_t1_04.tob:0x56c8	300 -	dialogue=10
+log_small	script	r1_t1_03.tob:0x2fbf	270 -; 6 square; 90 -	backlog
+log_large	script	r1_t1_04.tob:0x56c8	300 -; 6 square; 90 -	backlog
+portrait	script	r1_t1_03.tob:夏海_エピローグ	260 -	dialogue=9
+debug_audio	script	sts_debASA.tob:0x2cb7	250 -	dialogue=3
+save_details	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 105 -; 6 circle; 180 -; 6 circle; 220 -; 6 cross; 150 -; 6 circle; 180 -; 6 triangle; 90 -	dialogue=7

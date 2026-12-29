@@ -5,5 +5,6 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| FONT16 | Original disc, inside FONTARC.DAT | Proprietary | No font file distributed | Dialogue and system text | Glyph sheet and metrics unchanged. The renderer uses half-size advances and flips the slash vertically for backslash. |
+
+The phase 5 build uses no external fonts. See [engine notes](re/engine.md) and add any fonts used in redraws here.

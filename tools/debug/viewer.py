@@ -15,6 +15,7 @@ Examples:
     python -X utf8 tools/debug/viewer.py --out work/qa/viewer_t1_01 --tob r1_t1_01.tob --state work/states/title_menu.ppst
 """
 import argparse
+import struct
 import subprocess
 import sys
 import time
@@ -23,6 +24,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kanoyan  # noqa: E402
+import iso9660  # noqa: E402
+import sts  # noqa: E402
 
 STORY_TOBS = [
     "r1_t1_01.tob",
@@ -73,6 +76,29 @@ def collect_ids(sts_idx: dict, *, ids_arg: str | None = None, tob: str | None = 
     raise ValueError("specify one of --ids, --tob, --all, or --sample")
 
 
+def live_ids(sts_idx, rom):
+    """Keep logs in source-ID space while injecting the built disc's pool words."""
+    with rom.open("rb") as disc:
+        (_, lba, size, _), = [r for r in iso9660.listing(disc) if r[0] == "/PSP_GAME/USRDIR/STS.DAT"]
+        disc.seek(2048 * lba)
+        files = sts.files(disc.read(size))
+    mapping = {}
+    for eid, (name, tob) in enumerate(files, 1):
+        original = sts_idx[name]
+        if original["entry_id"] != eid:
+            raise ValueError(f"entry ID changed: {name}")
+        for pc, opcode, args in original["ops"]:
+            if opcode != 0x3e:
+                continue
+            if tob[pc:pc + 2] != b"\x02\x3e":
+                raise ValueError(f"dialogue moved in {name} at {pc:#x}")
+            key = eid << 16 | struct.unpack("<H", args)[0]
+            live = eid << 16 | struct.unpack_from("<H", tob, pc + 2)[0]
+            if mapping.setdefault(key, live) != live:
+                raise ValueError(f"ambiguous replacement for {key:08x}")
+    return mapping
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--rom", type=Path, default=kanoyan.DEFAULT_ROM)
@@ -91,6 +117,7 @@ def main(argv=None):
     psp = kanoyan.load_psp()
     sts_idx = kanoyan.load_sts_index()
     ids = collect_ids(sts_idx, ids_arg=a.ids, tob=a.tob, all_story=a.all, sample=a.sample)
+    relocated = live_ids(sts_idx, a.rom)
     if a.start:
         ids = ids[a.start:]
     if a.limit:
@@ -145,7 +172,7 @@ def main(argv=None):
                         ring_buf, start_idx = g["a1"], g["a2"]
                         # Inject up to 3 packed string IDs into the game's ring buffer!
                         for i, pid in enumerate(batch):
-                            kanoyan.write_u32(run.ws, ring_buf + (start_idx + i) * 4, pid)
+                            kanoyan.write_u32(run.ws, ring_buf + (start_idx + i) * 4, relocated.get(pid, pid))
                         run.ws.call("cpu.setReg", name="a3", value=len(batch))
                         # Rewind CScena->pc to pc_loop (also op 0x3F) so dismissing this box runs the next 3-line block
                         kanoyan.write_u32(run.ws, cscena + kanoyan.CSCENA_PC_W, pc_loop)
