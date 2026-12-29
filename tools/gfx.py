@@ -394,7 +394,9 @@ def replace(name, data):
     else:
         colours, indices = fit_palette(before, after)
         palette, pixels = bytes(v for c in colours for v in c), indices.tobytes()
-    block = data[:offset] + imy.encode(data[offset:], palette, pixels)
+    tile = imy.tile_height(data)
+    block = data[:offset] + imy.encode(data[offset:], palette, pixels, tile)
+    imy.decode(block[offset:], tile)
     return block + bytes(-len(block) % 4)
 
 

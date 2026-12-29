@@ -8,8 +8,14 @@ import sys
 from pathlib import Path
 
 
-def decode(buf):
-    """(width px, height, bpp, flags, palette RGBA bytes, pixel bytes) of the IMY block at buf[0]."""
+def tile_height(mpb):
+    """Rows per tile in an .MPB header. The game decodes each tile into its own buffer."""
+    return struct.unpack_from("<H", mpb, 0x16)[0]
+
+
+def decode(buf, tile=0):
+    """(width px, height, bpp, flags, palette RGBA bytes, pixel bytes) of the IMY block at buf[0].
+    With `tile` rows, fail like the game does on an operation that runs into or copies from another tile."""
     assert buf[:4] == b"IMY\0", "not IMY"
     dsize, stride, flags, bpp, height, colors = struct.unpack_from("<IHBBHH", buf, 4)
     pal = buf[32:32 + colors * 4]
@@ -27,13 +33,17 @@ def decode(buf):
         info, data = buf[p:p + n], buf[p + n:]
         out, cur = bytearray(), 0
         delta = (e, stride, stride + e, stride - e)
+        size = tile * stride or end
         for b in info:
             if len(out) >= end:
                 break
+            first, last = len(out), len(out) + (1 if 0x0F < b <= 0xBF else (b & 0x0F) + 1) * e - 1
+            source = first - delta[(b >> 4) & 3] if b > 0xBF else first
+            assert not tile or source // size == last // size, "operation crosses a tile"
             if b <= 0x0F:
-                size = (b + 1) * e
-                out += data[cur:cur + size]
-                cur += size
+                n = (b + 1) * e
+                out += data[cur:cur + n]
+                cur += n
             elif b <= 0xBF:
                 s = cur - e * (b - 0x0F)
                 out += data[s:s + e]
@@ -77,8 +87,9 @@ def swizzle(pix, stride):
     return bytes(out)
 
 
-def encode(block, palette, linear):
-    """The IMY block at block[0:] with a new palette (RGBA bytes, same colour count) and linear pixel bytes."""
+def encode(block, palette, linear, tile=0):
+    """The IMY block at block[0:] with a new palette (RGBA bytes, same colour count) and linear pixel bytes.
+    No operation crosses a multiple of `tile` rows (tile_height)."""
     stride, flags, _, height, colors = struct.unpack_from("<HBBHH", block, 8)
     assert not flags & 1 and len(palette) == 4 * colors and len(linear) == stride * height
     pix = swizzle(linear, stride) if stride % 16 == 0 and height % 8 == 0 else linear
@@ -94,11 +105,16 @@ def encode(block, palette, linear):
             literal = 0
 
     seen = {}  # unit -> where it last went into data, for the 0x10..0xBF "that unit again" ops
+    size = tile * stride or len(pix)
     while i < len(pix):
         best, op = 0, 0
+        top = i // size * size
+        end = min(top + size, len(pix))
+        if i == top:
+            flush()
         for k, d in enumerate(deltas):
             run = 0
-            while run < 16 and d <= i + run * e < len(pix) and pix[i + run * e:i + run * e + e] == pix[i + run * e - d:i + run * e - d + e]:
+            while i - d >= top and run < 16 and i + run * e < end and pix[i + run * e:i + run * e + e] == pix[i + run * e - d:i + run * e - d + e]:
                 run += 1
             if run > best:
                 best, op = run, 0xC0 | k << 4 | run - 1

@@ -1,0 +1,30 @@
+# Flow scenes for tools/debug/flow.py. Columns: scene, kind, target, route with "N shot" steps, proof.
+boot	boot	-	250 shot; 30 shot; 320 shot; 6 circle; 144 shot; 6 circle; 144 shot; 6 circle; 594 shot; 6 start; 200 shot	gm_state=19
+title_loop	menu	-	60 shot*30	any
+tutorial_prompt	menu	10 -; 6 circle; 90 -; 6 circle	90 shot	gm_state=19
+options	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -	6 - ; 30 shot; 6 down; 30 shot; 6 down; 30 shot; 6 down; 30 shot; 6 down; 30 shot; 6 triangle; 60 shot; 6 circle; 60 shot; 6 left; 60 shot; 6 cross; 60 shot	any
+puzzle_menu	menu	10 -; 6 down; 30 -; 6 circle; 180 -	unlock; 30 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot; 6 rtrigger; 60 shot	gm_state=13
+tutorial_01	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_02	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_03	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_04	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_05	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_06	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_07	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_08	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_09	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+tutorial_10	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 rtrigger; 60 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 down; 30 -; 6 circle	360 shot; 6 circle; 100 shot	gm_state=14
+puzzle_win	script	r1_t1_03.tob:op=0xd2:1	420 shot; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 6 right; 40 -; 6 down; 40 -; 30 shot; 60 shot*8; 6 circle; 60 shot*6	any
+puzzle_sight	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 triangle; 60 shot*3; 30 ltrigger; 1 shot; 60 -; 30 rtrigger; 1 shot; 60 -; 6 start; 60 shot; 6 cross; 60 shot	any
+puzzle_fail	script	r1_t1_03.tob:op=0xd2:1	420 -; 6 circle; 60 shot; 120 shot; 6 right; 30 shot; 6 circle; 60 shot*8	any
+puzzle_mode_prompts	menu	10 -; 6 down; 30 -; 6 circle; 180 -	unlock; 6 circle; 420 shot; 6 start; 60 shot; 6 cross; 60 shot; 6 select; 60 shot; 6 cross; 60 shot; 6 triangle; 60 shot; 6 square; 60 shot	any
+tutorial_win	menu	10 -; 6 down; 30 -; 6 down; 30 -; 6 circle; 180 -; 6 circle; 360 -; 6 circle; 100 -	6 right; 40 shot; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 6 right; 40 -; 60 shot*10; 6 circle; 60 shot*5	any
+side_menu	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 90 shot; 6 down; 40 shot; 6 down; 40 shot; 6 down; 40 shot; 6 down; 40 shot; 6 circle; 90 shot	any
+save	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 triangle; 105 -; 6 circle; 180 shot; 6 circle; 220 shot; 6 circle; 300 shot; 6 cross; 150 shot; 6 circle; 180 -; 6 triangle; 90 shot	any
+quicksave	script	r1_t1_01.tob:佐倉学校でﾉ生活ぶﾘ	240 -; 6 ltrigger; 90 shot; 6 left; 30 -; 6 circle; 60 shot*4; 6 rtrigger; 90 shot; 6 left; 30 -; 6 circle; 60 shot*4; 6 select; 60 shot	any
+log	script	r1_t1_04.tob:0x5b4	240 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 circle; 90 -; 6 square; 90 shot; 6 up; 60 shot; 6 up; 60 shot	backlog
+heroine_select	script	r1_t1_02.tob:op=0x53	240 -; 6 down; 60 shot; 6 down; 60 shot; 6 down; 60 shot	choice=8
+staff	script	r1_t1_03.tob:op=0xdd	120 shot*40	any
+gameover	script	r1_t1_03.tob:op=0xf6	240 shot; 6 circle; 90 shot*3	any
+debug_menu	script	sts_deb.tob:0x2	240 -; 6 down; 60 shot	choice=2
+bad_end_natsumi	script	r1_t1_03.tob:夏海_バッド	240 shot	dialogue=9
