@@ -1,0 +1,1984 @@
+[
+ {
+  "id": "000d001e",
+  "box": "dialogue",
+  "ptr": [
+   214
+  ],
+  "lines": [
+   24
+  ],
+  "speaker": "声",
+  "jp": "「あｰらら、やっぱりなっちゃったか」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0023",
+  "box": "dialogue",
+  "ptr": [
+   244
+  ],
+  "lines": [
+   28
+  ],
+  "speaker": "春樹",
+  "jp": "「な、なんだ?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0026",
+  "box": "dialogue",
+  "ptr": [
+   302
+  ],
+  "lines": [
+   34
+  ],
+  "speaker": "地",
+  "jp": "いつぞやのよくわからん物体が浮いていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d002d",
+  "box": "dialogue",
+  "ptr": [
+   314
+  ],
+  "lines": [
+   36
+  ],
+  "speaker": "地",
+  "jp": "なんだ、こいつは?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0030",
+  "box": "dialogue",
+  "ptr": [
+   326
+  ],
+  "lines": [
+   38
+  ],
+  "speaker": "地",
+  "jp": "というか、なんだこの状況は。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0035",
+  "box": "dialogue",
+  "ptr": [
+   338
+  ],
+  "lines": [
+   40
+  ],
+  "speaker": "地",
+  "jp": "あれか、頭を強く打った後遺症が",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d003b",
+  "box": "dialogue",
+  "ptr": [
+   348
+  ],
+  "lines": [
+   41
+  ],
+  "speaker": "地",
+  "jp": "今更でてきたのか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d003f",
+  "box": "dialogue",
+  "ptr": [
+   360
+  ],
+  "lines": [
+   43
+  ],
+  "speaker": "地",
+  "jp": "自分の頬をつねってみる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0043",
+  "box": "dialogue",
+  "ptr": [
+   370
+  ],
+  "lines": [
+   44
+  ],
+  "speaker": "地",
+  "jp": "痛い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0045",
+  "box": "dialogue",
+  "ptr": [
+   382
+  ],
+  "lines": [
+   46
+  ],
+  "speaker": "地",
+  "jp": "目は覚めない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0048",
+  "box": "dialogue",
+  "ptr": [
+   392
+  ],
+  "lines": [
+   47
+  ],
+  "speaker": "地",
+  "jp": "夢じゃないのか……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d004c",
+  "box": "dialogue",
+  "ptr": [
+   404
+  ],
+  "lines": [
+   49
+  ],
+  "speaker": "地",
+  "jp": "オレは混乱したまま、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0050",
+  "box": "dialogue",
+  "ptr": [
+   414
+  ],
+  "lines": [
+   50
+  ],
+  "speaker": "地",
+  "jp": "今現在唯一話しかけることができそうな、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0057",
+  "box": "dialogue",
+  "ptr": [
+   424
+  ],
+  "lines": [
+   51
+  ],
+  "speaker": "地",
+  "jp": "目の前の小さいのを問い詰める。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d005d",
+  "box": "dialogue",
+  "ptr": [
+   454
+  ],
+  "lines": [
+   55
+  ],
+  "speaker": "春樹",
+  "jp": "「おい、ちょっと待てよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0061",
+  "box": "dialogue",
+  "ptr": [
+   464
+  ],
+  "lines": [
+   56
+  ],
+  "speaker": "春樹",
+  "jp": "なんなんだ、お前は」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0065",
+  "box": "dialogue",
+  "ptr": [
+   494
+  ],
+  "lines": [
+   60
+  ],
+  "speaker": "？？？",
+  "jp": "「ヤンデル」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0068",
+  "box": "dialogue",
+  "ptr": [
+   524
+  ],
+  "lines": [
+   64
+  ],
+  "speaker": "地",
+  "jp": "なんだ? 病んでる?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d006c",
+  "box": "dialogue",
+  "ptr": [
+   554
+  ],
+  "lines": [
+   68
+  ],
+  "speaker": "？？？",
+  "jp": "「私の名前は『ヤンデル』",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0072",
+  "box": "dialogue",
+  "ptr": [
+   564
+  ],
+  "lines": [
+   69
+  ],
+  "speaker": "？？？",
+  "jp": "『愛天使☆ヤンデル』よ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0078",
+  "box": "dialogue",
+  "ptr": [
+   594
+  ],
+  "lines": [
+   73
+  ],
+  "speaker": "地",
+  "jp": "ヤンデル? 名前? 愛天使?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d007e",
+  "box": "dialogue",
+  "ptr": [
+   624
+  ],
+  "lines": [
+   77
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「お前とか呼ぶんじゃないわよ、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0083",
+  "box": "dialogue",
+  "ptr": [
+   634
+  ],
+  "lines": [
+   78
+  ],
+  "speaker": "ヤンデル",
+  "jp": "なれなれしい」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0085",
+  "box": "dialogue",
+  "ptr": [
+   664
+  ],
+  "lines": [
+   82
+  ],
+  "speaker": "地",
+  "jp": "お前の名前とかどうでもいいんだよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d008b",
+  "box": "dialogue",
+  "ptr": [
+   694
+  ],
+  "lines": [
+   86
+  ],
+  "speaker": "春樹",
+  "jp": "「ふざけんな、お前、何か知ってんのか」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0091",
+  "box": "dialogue",
+  "ptr": [
+   724
+  ],
+  "lines": [
+   91
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「んん? 何の話かしらｰ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0095",
+  "box": "dialogue",
+  "ptr": [
+   734
+  ],
+  "lines": [
+   92
+  ],
+  "speaker": "ヤンデル",
+  "jp": "私は何も知らなｰい、知らなｰい」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d009b",
+  "box": "dialogue",
+  "ptr": [
+   764
+  ],
+  "lines": [
+   96
+  ],
+  "speaker": "地",
+  "jp": "ヤンデルは露骨に目をそらし、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00a1",
+  "box": "dialogue",
+  "ptr": [
+   774
+  ],
+  "lines": [
+   97
+  ],
+  "speaker": "地",
+  "jp": "急に手にしたリンゴを磨き始めた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00a7",
+  "box": "dialogue",
+  "ptr": [
+   786
+  ],
+  "lines": [
+   99
+  ],
+  "speaker": "地",
+  "jp": "今度は『お前』呼ばわりはスルーされたらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00b0",
+  "box": "dialogue",
+  "ptr": [
+   798
+  ],
+  "lines": [
+   101
+  ],
+  "speaker": "地",
+  "jp": "……いや、そんなことより。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00b4",
+  "box": "dialogue",
+  "ptr": [
+   810
+  ],
+  "lines": [
+   103
+  ],
+  "speaker": "地",
+  "jp": "こいつは確実に何か知っている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00b9",
+  "box": "dialogue",
+  "ptr": [
+   820
+  ],
+  "lines": [
+   104
+  ],
+  "speaker": "地",
+  "jp": "そのうえではぐらかしている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00be",
+  "box": "dialogue",
+  "ptr": [
+   850
+  ],
+  "lines": [
+   108
+  ],
+  "speaker": "春樹",
+  "jp": "「とぼけんな!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00c1",
+  "box": "dialogue",
+  "ptr": [
+   860
+  ],
+  "lines": [
+   109
+  ],
+  "speaker": "春樹",
+  "jp": "いい加減にしろよ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00c5",
+  "box": "dialogue",
+  "ptr": [
+   890
+  ],
+  "lines": [
+   113
+  ],
+  "speaker": "地",
+  "jp": "オレは思わず声を荒げた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00ca",
+  "box": "dialogue",
+  "ptr": [
+   902
+  ],
+  "lines": [
+   115
+  ],
+  "speaker": "地",
+  "jp": "そうするとヤンデルは",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00ce",
+  "box": "dialogue",
+  "ptr": [
+   912
+  ],
+  "lines": [
+   116
+  ],
+  "speaker": "地",
+  "jp": "いかにも面倒くさそうにため息をついた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00d4",
+  "box": "dialogue",
+  "ptr": [
+   942
+  ],
+  "lines": [
+   120
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「しょうがない、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00d7",
+  "box": "dialogue",
+  "ptr": [
+   952
+  ],
+  "lines": [
+   121
+  ],
+  "speaker": "ヤンデル",
+  "jp": "説明すればいいんでしょ。すれば」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00dd",
+  "box": "dialogue",
+  "ptr": [
+   964
+  ],
+  "lines": [
+   123
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「ここはヤンゾーン、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00e1",
+  "box": "dialogue",
+  "ptr": [
+   974
+  ],
+  "lines": [
+   124
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ヤンパワーの生み出した",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00e6",
+  "box": "dialogue",
+  "ptr": [
+   984
+  ],
+  "lines": [
+   125
+  ],
+  "speaker": "ヤンデル",
+  "jp": "異世界よ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00e9",
+  "box": "dialogue",
+  "ptr": [
+   1014
+  ],
+  "lines": [
+   130
+  ],
+  "speaker": "地",
+  "jp": "……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00eb",
+  "box": "dialogue",
+  "ptr": [
+   1026
+  ],
+  "lines": [
+   132
+  ],
+  "speaker": "地",
+  "jp": "……は?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00ed",
+  "box": "dialogue",
+  "ptr": [
+   1038
+  ],
+  "lines": [
+   134
+  ],
+  "speaker": "地",
+  "jp": "いやいや、人間語で説明しろよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00f3",
+  "box": "dialogue",
+  "ptr": [
+   1048
+  ],
+  "lines": [
+   135
+  ],
+  "speaker": "地",
+  "jp": "いくら人外だからって、人間と話すときは",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d00fa",
+  "box": "dialogue",
+  "ptr": [
+   1058
+  ],
+  "lines": [
+   136
+  ],
+  "speaker": "地",
+  "jp": "人間の言葉で話すのがルールだろ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0101",
+  "box": "dialogue",
+  "ptr": [
+   1070
+  ],
+  "lines": [
+   138
+  ],
+  "speaker": "地",
+  "jp": "オレの戸惑いには一切構わずに、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0107",
+  "box": "dialogue",
+  "ptr": [
+   1080
+  ],
+  "lines": [
+   139
+  ],
+  "speaker": "地",
+  "jp": "ヤンデルは話を続ける。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d010c",
+  "box": "dialogue",
+  "ptr": [
+   1110
+  ],
+  "lines": [
+   143
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「私は人間の持ってる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0110",
+  "box": "dialogue",
+  "ptr": [
+   1120
+  ],
+  "lines": [
+   144
+  ],
+  "speaker": "ヤンデル",
+  "jp": "アイの欠片をはぐくみ、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0115",
+  "box": "dialogue",
+  "ptr": [
+   1130
+  ],
+  "lines": [
+   145
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ヤンパワーを掃除する」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d011a",
+  "box": "dialogue",
+  "ptr": [
+   1142
+  ],
+  "lines": [
+   147
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「それが私の仕事よ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d011e",
+  "box": "dialogue",
+  "ptr": [
+   1154
+  ],
+  "lines": [
+   149
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「そうなんだけど事故が起こってね」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0124",
+  "box": "dialogue",
+  "ptr": [
+   1166
+  ],
+  "lines": [
+   151
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「私の集めていたヤンパワーの詰まった",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d012b",
+  "box": "dialogue",
+  "ptr": [
+   1176
+  ],
+  "lines": [
+   152
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ビンがなくなっちゃったのよ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0130",
+  "box": "dialogue",
+  "ptr": [
+   1188
+  ],
+  "lines": [
+   154
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「それで探しに来たら、アンタの頭に",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0137",
+  "box": "dialogue",
+  "ptr": [
+   1198
+  ],
+  "lines": [
+   155
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ビンがぶつかって、割れていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d013d",
+  "box": "dialogue",
+  "ptr": [
+   1208
+  ],
+  "lines": [
+   156
+  ],
+  "speaker": "ヤンデル",
+  "jp": "というわけね」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d013f",
+  "box": "dialogue",
+  "ptr": [
+   1238
+  ],
+  "lines": [
+   160
+  ],
+  "speaker": "地",
+  "jp": "なにが、というわけね、だよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0144",
+  "box": "dialogue",
+  "ptr": [
+   1268
+  ],
+  "lines": [
+   164
+  ],
+  "speaker": "春樹",
+  "jp": "「……で、事故の原因は?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d014a",
+  "box": "dialogue",
+  "ptr": [
+   1298
+  ],
+  "lines": [
+   168
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「いや、手が滑って落とした」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d014f",
+  "box": "dialogue",
+  "ptr": [
+   1328
+  ],
+  "lines": [
+   172
+  ],
+  "speaker": "地",
+  "jp": "ふざけんな。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0151",
+  "box": "dialogue",
+  "ptr": [
+   1340
+  ],
+  "lines": [
+   174
+  ],
+  "speaker": "地",
+  "jp": "ただの不注意じゃねえか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0156",
+  "box": "dialogue",
+  "ptr": [
+   1352
+  ],
+  "lines": [
+   176
+  ],
+  "speaker": "地",
+  "jp": "なんか頭が痛いが、要約すると",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d015c",
+  "box": "dialogue",
+  "ptr": [
+   1362
+  ],
+  "lines": [
+   177
+  ],
+  "speaker": "地",
+  "jp": "こいつのせいなわけだな。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0160",
+  "box": "dialogue",
+  "ptr": [
+   1392
+  ],
+  "lines": [
+   181
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「まあそういうわけだから。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0164",
+  "box": "dialogue",
+  "ptr": [
+   1402
+  ],
+  "lines": [
+   182
+  ],
+  "speaker": "ヤンデル",
+  "jp": "アンタがここを抜け出すには、どこかにある",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d016b",
+  "box": "dialogue",
+  "ptr": [
+   1412
+  ],
+  "lines": [
+   183
+  ],
+  "speaker": "ヤンデル",
+  "jp": "アイの欠片を探し出すしかないってわけ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0172",
+  "box": "dialogue",
+  "ptr": [
+   1442
+  ],
+  "lines": [
+   187
+  ],
+  "speaker": "春樹",
+  "jp": "「ちょっと待てよ。なにがなんだか」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0178",
+  "box": "dialogue",
+  "ptr": [
+   1472
+  ],
+  "lines": [
+   191
+  ],
+  "speaker": "地",
+  "jp": "わからねえよ。そう言おうとした。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d017d",
+  "box": "dialogue",
+  "ptr": [
+   1502
+  ],
+  "lines": [
+   195
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「あｰさっそく来たわね」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0181",
+  "box": "dialogue",
+  "ptr": [
+   1532
+  ],
+  "lines": [
+   199
+  ],
+  "speaker": "地",
+  "jp": "ヤンデルの声が、オレの発言を遮った。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0189",
+  "box": "dialogue",
+  "ptr": [
+   1544
+  ],
+  "lines": [
+   201
+  ],
+  "speaker": "地",
+  "jp": "来た? 何が?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d018c",
+  "box": "dialogue",
+  "ptr": [
+   1556
+  ],
+  "lines": [
+   203
+  ],
+  "speaker": "地",
+  "jp": "オレは振り向いた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0195",
+  "box": "dialogue",
+  "ptr": [
+   1616
+  ],
+  "lines": [
+   216
+  ],
+  "speaker": "春樹",
+  "jp": "「なんだ? 戻ったのか?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0199",
+  "box": "dialogue",
+  "ptr": [
+   1646
+  ],
+  "lines": [
+   220
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「アイの欠片を手にしたからね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d019f",
+  "box": "dialogue",
+  "ptr": [
+   1656
+  ],
+  "lines": [
+   221
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ヤンパワーが相殺されるのは当然よ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01a6",
+  "box": "dialogue",
+  "ptr": [
+   1686
+  ],
+  "lines": [
+   225
+  ],
+  "speaker": "地",
+  "jp": "だからわかんねｰんだって。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01aa",
+  "box": "dialogue",
+  "ptr": [
+   1696,
+   2644
+  ],
+  "lines": [
+   226,
+   360
+  ],
+  "speaker": "地",
+  "jp": "まったく。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01ac",
+  "box": "dialogue",
+  "ptr": [
+   1726
+  ],
+  "lines": [
+   230
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「んで、こっち見てる場合なの?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01b2",
+  "box": "dialogue",
+  "ptr": [
+   1756
+  ],
+  "lines": [
+   234
+  ],
+  "speaker": "地",
+  "jp": "うん? 場合って……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01b6",
+  "box": "dialogue",
+  "ptr": [
+   1786
+  ],
+  "lines": [
+   239
+  ],
+  "speaker": "春樹",
+  "jp": "「え……あぁ!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01bd",
+  "box": "dialogue",
+  "ptr": [
+   1880
+  ],
+  "lines": [
+   254
+  ],
+  "speaker": "地",
+  "jp": "いや、一回説明されたんだが、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01c3",
+  "box": "dialogue",
+  "ptr": [
+   1890
+  ],
+  "lines": [
+   255
+  ],
+  "speaker": "地",
+  "jp": "正直言って理解できなかったんだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01c9",
+  "box": "dialogue",
+  "ptr": [
+   1902
+  ],
+  "lines": [
+   257
+  ],
+  "speaker": "地",
+  "jp": "で、改めて落ち着いてから聞いてみての感想は、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01d1",
+  "box": "dialogue",
+  "ptr": [
+   1912
+  ],
+  "lines": [
+   258
+  ],
+  "speaker": "地",
+  "jp": "やっぱりよくわからないという",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01d5",
+  "box": "dialogue",
+  "ptr": [
+   1922
+  ],
+  "lines": [
+   259
+  ],
+  "speaker": "地",
+  "jp": "非常に残念なものだった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01da",
+  "box": "dialogue",
+  "ptr": [
+   1934
+  ],
+  "lines": [
+   261
+  ],
+  "speaker": "地",
+  "jp": "一応、ヤンデルから聞いたことをありのまま",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01e1",
+  "box": "dialogue",
+  "ptr": [
+   1944
+  ],
+  "lines": [
+   262
+  ],
+  "speaker": "地",
+  "jp": "話すと。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01e3",
+  "box": "dialogue",
+  "ptr": [
+   1956
+  ],
+  "lines": [
+   264
+  ],
+  "speaker": "地",
+  "jp": "世の中にはアイパワーとヤンパワーなる",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01eb",
+  "box": "dialogue",
+  "ptr": [
+   1966
+  ],
+  "lines": [
+   265
+  ],
+  "speaker": "地",
+  "jp": "相反する二つの力が存在しているらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01f2",
+  "box": "dialogue",
+  "ptr": [
+   1978
+  ],
+  "lines": [
+   267
+  ],
+  "speaker": "地",
+  "jp": "で、奴はアイのほうを保護してヤンのほうを",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d01fa",
+  "box": "dialogue",
+  "ptr": [
+   1988
+  ],
+  "lines": [
+   268
+  ],
+  "speaker": "地",
+  "jp": "回収して封じ込めるのが仕事なのだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0201",
+  "box": "dialogue",
+  "ptr": [
+   2000
+  ],
+  "lines": [
+   270
+  ],
+  "speaker": "地",
+  "jp": "ところが、そのヤンのつまったビンを奴が",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0208",
+  "box": "dialogue",
+  "ptr": [
+   2010
+  ],
+  "lines": [
+   271
+  ],
+  "speaker": "地",
+  "jp": "不注意で落とし、それがオレにあたる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d020f",
+  "box": "dialogue",
+  "ptr": [
+   2022
+  ],
+  "lines": [
+   273
+  ],
+  "speaker": "地",
+  "jp": "そのヤンがオレにしみこんで、オレの毒気に",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0217",
+  "box": "dialogue",
+  "ptr": [
+   2032
+  ],
+  "lines": [
+   274
+  ],
+  "speaker": "地",
+  "jp": "あてられた人物にヤンが感染。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d021d",
+  "box": "dialogue",
+  "ptr": [
+   2044
+  ],
+  "lines": [
+   276
+  ],
+  "speaker": "地",
+  "jp": "ふくらむヤンはヤンゾーンを形成する。その空間は",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0226",
+  "box": "dialogue",
+  "ptr": [
+   2054
+  ],
+  "lines": [
+   277
+  ],
+  "speaker": "地",
+  "jp": "ヤンによってその人物からはじき出された",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d022d",
+  "box": "dialogue",
+  "ptr": [
+   2064
+  ],
+  "lines": [
+   278
+  ],
+  "speaker": "地",
+  "jp": "アイの塊、通称『アイの欠片』とやらで浄化できる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0237",
+  "box": "dialogue",
+  "ptr": [
+   2076
+  ],
+  "lines": [
+   280
+  ],
+  "speaker": "地",
+  "jp": "どうだ、わかんねえだろ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d023b",
+  "box": "dialogue",
+  "ptr": [
+   2128
+  ],
+  "lines": [
+   287
+  ],
+  "speaker": "地",
+  "jp": "オレは声を潜める。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d023f",
+  "box": "dialogue",
+  "ptr": [
+   2158
+  ],
+  "lines": [
+   293
+  ],
+  "speaker": "春樹",
+  "jp": "「それで、その、ヤンゾーンとやらは",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0245",
+  "box": "dialogue",
+  "ptr": [
+   2168
+  ],
+  "lines": [
+   294
+  ],
+  "speaker": "春樹",
+  "jp": "もう出ないんだろう?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0249",
+  "box": "dialogue",
+  "ptr": [
+   2178
+  ],
+  "lines": [
+   295
+  ],
+  "speaker": "春樹",
+  "jp": "オレがアイの欠片をとったからな」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d024f",
+  "box": "dialogue",
+  "ptr": [
+   2208
+  ],
+  "lines": [
+   299
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「いや、まだね」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0252",
+  "box": "dialogue",
+  "ptr": [
+   2238
+  ],
+  "lines": [
+   303
+  ],
+  "speaker": "春樹",
+  "jp": "「なんでだよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0255",
+  "box": "dialogue",
+  "ptr": [
+   2248
+  ],
+  "lines": [
+   304
+  ],
+  "speaker": "春樹",
+  "jp": "アイの欠片とやらで浄化できるんじゃ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d025c",
+  "box": "dialogue",
+  "ptr": [
+   2258
+  ],
+  "lines": [
+   305
+  ],
+  "speaker": "春樹",
+  "jp": "なかったのかよ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d025f",
+  "box": "dialogue",
+  "ptr": [
+   2288
+  ],
+  "lines": [
+   309
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「それはそうなんだけどね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0263",
+  "box": "dialogue",
+  "ptr": [
+   2298
+  ],
+  "lines": [
+   310
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ただアンタにしみ込んだのは超高レベル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d026b",
+  "box": "dialogue",
+  "ptr": [
+   2308
+  ],
+  "lines": [
+   311
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ヤンパワー濃縮液ってとんでもないやつで」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0273",
+  "box": "dialogue",
+  "ptr": [
+   2320
+  ],
+  "lines": [
+   313
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「1回や2回アイの欠片で浄化しても、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d027a",
+  "box": "dialogue",
+  "ptr": [
+   2330
+  ],
+  "lines": [
+   314
+  ],
+  "speaker": "ヤンデル",
+  "jp": "また出てきてしまうのよ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d027e",
+  "box": "dialogue",
+  "ptr": [
+   2360
+  ],
+  "lines": [
+   318
+  ],
+  "speaker": "春樹",
+  "jp": "「なんだそりゃ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0281",
+  "box": "dialogue",
+  "ptr": [
+   2370
+  ],
+  "lines": [
+   319
+  ],
+  "speaker": "春樹",
+  "jp": "それじゃ一生終わらねえのか」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0286",
+  "box": "dialogue",
+  "ptr": [
+   2400
+  ],
+  "lines": [
+   323
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「さすがにそこまではかからないわよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d028c",
+  "box": "dialogue",
+  "ptr": [
+   2410
+  ],
+  "lines": [
+   324
+  ],
+  "speaker": "ヤンデル",
+  "jp": "気長にやればいつか終わるでしょうよ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0292",
+  "box": "dialogue",
+  "ptr": [
+   2440
+  ],
+  "lines": [
+   328
+  ],
+  "speaker": "地",
+  "jp": "他人事みたいに言いやがって。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d0297",
+  "box": "dialogue",
+  "ptr": [
+   2470
+  ],
+  "lines": [
+   332
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「そうでもないわよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d029a",
+  "box": "dialogue",
+  "ptr": [
+   2480
+  ],
+  "lines": [
+   333
+  ],
+  "speaker": "ヤンデル",
+  "jp": "私だって深刻なの」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d029e",
+  "box": "dialogue",
+  "ptr": [
+   2492
+  ],
+  "lines": [
+   335
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「今回の件がもう上にばれちゃっててね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02a5",
+  "box": "dialogue",
+  "ptr": [
+   2502
+  ],
+  "lines": [
+   336
+  ],
+  "speaker": "ヤンデル",
+  "jp": "アンタからヤンパワーが抜けるまで",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02ac",
+  "box": "dialogue",
+  "ptr": [
+   2512
+  ],
+  "lines": [
+   337
+  ],
+  "speaker": "ヤンデル",
+  "jp": "一緒にいないといけないのよｰ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02b1",
+  "box": "dialogue",
+  "ptr": [
+   2524
+  ],
+  "lines": [
+   339
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「この上で人が死んだりとかしちゃうと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02b8",
+  "box": "dialogue",
+  "ptr": [
+   2534
+  ],
+  "lines": [
+   340
+  ],
+  "speaker": "ヤンデル",
+  "jp": "困るのよねｰ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02bb",
+  "box": "dialogue",
+  "ptr": [
+   2564
+  ],
+  "lines": [
+   350
+  ],
+  "speaker": "地",
+  "jp": "え!? なに!? オレ、死ぬの!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02c1",
+  "box": "dialogue",
+  "ptr": [
+   2594
+  ],
+  "lines": [
+   354
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「大丈夫だと思うけどねｰ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02c6",
+  "box": "dialogue",
+  "ptr": [
+   2604
+  ],
+  "lines": [
+   355
+  ],
+  "speaker": "ヤンデル",
+  "jp": "まあ、がんばれ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000d02c9",
+  "box": "dialogue",
+  "ptr": [
+   2634
+  ],
+  "lines": [
+   359
+  ],
+  "speaker": "地",
+  "jp": "とんだことになっちゃったよ、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

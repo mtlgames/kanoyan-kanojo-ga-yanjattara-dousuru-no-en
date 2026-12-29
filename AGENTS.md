@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Clone setup: `git config core.hooksPath tools/hooks`
 - Build:    `python -X utf8 tools/build.py`  -> `build/kanoyan_en.iso` (checks the dump against `rom.sha1` first). Add `--identity` to compare a temporary no-edit rebuild with the original.
+- Extract:  `python -X utf8 tools/extract.py --check` (original ISO + `work/EBOOT.elf`). Use `--dump` to create missing script files.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/kanoyan_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600`
 - States:   `python -X utf8 tools/debug/scene_states.py regen tools/debug/scenes.tsv --rom build/kanoyan_en.iso --out work/states --jobs 3 --sav-cases "work/saves/case_*" --timeout 3600` (warp: `tools/debug/warp.py`; string viewer: `tools/debug/viewer.py`; saves: `tools/debug/save.py`)

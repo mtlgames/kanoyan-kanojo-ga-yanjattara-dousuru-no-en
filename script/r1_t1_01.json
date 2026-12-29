@@ -1,0 +1,3953 @@
+[
+ {
+  "id": "00070027",
+  "box": "dialogue",
+  "ptr": [
+   478
+  ],
+  "lines": [
+   56
+  ],
+  "speaker": "地",
+  "jp": "白いウサギに導かれ、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007002b",
+  "box": "dialogue",
+  "ptr": [
+   488
+  ],
+  "lines": [
+   57
+  ],
+  "speaker": "地",
+  "jp": "不思議の国を旅する夢を見た。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070031",
+  "box": "dialogue",
+  "ptr": [
+   500
+  ],
+  "lines": [
+   59
+  ],
+  "speaker": "地",
+  "jp": "お菓子の家の中で本から出てきた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070037",
+  "box": "dialogue",
+  "ptr": [
+   510
+  ],
+  "lines": [
+   60
+  ],
+  "speaker": "地",
+  "jp": "マッチョな魔人が鎖鎌を振り回して",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007003e",
+  "box": "dialogue",
+  "ptr": [
+   520
+  ],
+  "lines": [
+   61
+  ],
+  "speaker": "地",
+  "jp": "オレに襲い掛かってくる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070043",
+  "box": "dialogue",
+  "ptr": [
+   532
+  ],
+  "lines": [
+   63
+  ],
+  "speaker": "地",
+  "jp": "すごくカオスな夢だった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070048",
+  "box": "dialogue",
+  "ptr": [
+   544
+  ],
+  "lines": [
+   65
+  ],
+  "speaker": "地",
+  "jp": "魔人から逃げ回っているところを",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007004e",
+  "box": "dialogue",
+  "ptr": [
+   554
+  ],
+  "lines": [
+   66
+  ],
+  "speaker": "地",
+  "jp": "妹にたたき起こされ、夢の中の恐怖から",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070055",
+  "box": "dialogue",
+  "ptr": [
+   564
+  ],
+  "lines": [
+   67
+  ],
+  "speaker": "地",
+  "jp": "無事逃げ切ることができた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007005b",
+  "box": "dialogue",
+  "ptr": [
+   576
+  ],
+  "lines": [
+   69
+  ],
+  "speaker": "地",
+  "jp": "できたのはいいが、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007005e",
+  "box": "dialogue",
+  "ptr": [
+   586
+  ],
+  "lines": [
+   70
+  ],
+  "speaker": "地",
+  "jp": "半端なところで起こされたせいで、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070064",
+  "box": "dialogue",
+  "ptr": [
+   596
+  ],
+  "lines": [
+   71
+  ],
+  "speaker": "地",
+  "jp": "すごく眠い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070067",
+  "box": "dialogue",
+  "ptr": [
+   608
+  ],
+  "lines": [
+   73
+  ],
+  "speaker": "地",
+  "jp": "寝ぼけ眼で身支度をするものの、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007006d",
+  "box": "dialogue",
+  "ptr": [
+   618
+  ],
+  "lines": [
+   74
+  ],
+  "speaker": "地",
+  "jp": "いつまで経っても妹が降りてこない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070073",
+  "box": "dialogue",
+  "ptr": [
+   628
+  ],
+  "lines": [
+   75
+  ],
+  "speaker": "地",
+  "jp": "どうやら二度寝をしたらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070078",
+  "box": "dialogue",
+  "ptr": [
+   640
+  ],
+  "lines": [
+   77
+  ],
+  "speaker": "地",
+  "jp": "人の眠りを妨げておいて自分は寝んのかよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007007f",
+  "box": "dialogue",
+  "ptr": [
+   650
+  ],
+  "lines": [
+   78
+  ],
+  "speaker": "地",
+  "jp": "怒りをこめて妹にヘッドロックをかまして",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070086",
+  "box": "dialogue",
+  "ptr": [
+   660
+  ],
+  "lines": [
+   79
+  ],
+  "speaker": "地",
+  "jp": "たたき起こし、学校へと向かった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007008c",
+  "box": "dialogue",
+  "ptr": [
+   718
+  ],
+  "lines": [
+   86
+  ],
+  "speaker": "地",
+  "jp": "家を出るまでに少しだけゴタゴタがあったが、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070095",
+  "box": "dialogue",
+  "ptr": [
+   728
+  ],
+  "lines": [
+   87
+  ],
+  "speaker": "地",
+  "jp": "そこまで時間はかかってない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007009a",
+  "box": "dialogue",
+  "ptr": [
+   738
+  ],
+  "lines": [
+   88
+  ],
+  "speaker": "地",
+  "jp": "遅刻することは無いはず。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007009f",
+  "box": "dialogue",
+  "ptr": [
+   750
+  ],
+  "lines": [
+   90
+  ],
+  "speaker": "地",
+  "jp": "寝不足でぼんやりするので",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700a4",
+  "box": "dialogue",
+  "ptr": [
+   760
+  ],
+  "lines": [
+   91
+  ],
+  "speaker": "地",
+  "jp": "通学路をのろのろと歩いていく。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700a9",
+  "box": "dialogue",
+  "ptr": [
+   772
+  ],
+  "lines": [
+   93
+  ],
+  "speaker": "地",
+  "jp": "時間を稼いだところで、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700ae",
+  "box": "dialogue",
+  "ptr": [
+   782
+  ],
+  "lines": [
+   94
+  ],
+  "speaker": "地",
+  "jp": "睡眠時間は増えたりしないのに。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700b4",
+  "box": "dialogue",
+  "ptr": [
+   792
+  ],
+  "lines": [
+   95
+  ],
+  "speaker": "地",
+  "jp": "無駄な抵抗を試みるのだった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700ba",
+  "box": "dialogue",
+  "ptr": [
+   834
+  ],
+  "lines": [
+   101
+  ],
+  "speaker": "地",
+  "jp": "そんな感じでボーっとしていた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700bf",
+  "box": "dialogue",
+  "ptr": [
+   844
+  ],
+  "lines": [
+   102
+  ],
+  "speaker": "地",
+  "jp": "ときのことだった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700c2",
+  "box": "dialogue",
+  "ptr": [
+   914
+  ],
+  "lines": [
+   110
+  ],
+  "speaker": "地",
+  "jp": "ふいに、頭を殴られたような",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700c6",
+  "box": "dialogue",
+  "ptr": [
+   924
+  ],
+  "lines": [
+   111
+  ],
+  "speaker": "地",
+  "jp": "衝撃を感じた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700c9",
+  "box": "dialogue",
+  "ptr": [
+   936
+  ],
+  "lines": [
+   113
+  ],
+  "speaker": "地",
+  "jp": "それから、頭に冷たい感触がし、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700cf",
+  "box": "dialogue",
+  "ptr": [
+   946
+  ],
+  "lines": [
+   114
+  ],
+  "speaker": "地",
+  "jp": "何かの液体が滴り落ちてきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700d5",
+  "box": "dialogue",
+  "ptr": [
+   958
+  ],
+  "lines": [
+   116
+  ],
+  "speaker": "地",
+  "jp": "かなり遅れてから、頭に鈍痛が走る。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700db",
+  "box": "dialogue",
+  "ptr": [
+   968
+  ],
+  "lines": [
+   117
+  ],
+  "speaker": "地",
+  "jp": "痛え。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700dd",
+  "box": "dialogue",
+  "ptr": [
+   980
+  ],
+  "lines": [
+   119
+  ],
+  "speaker": "地",
+  "jp": "痛みの発信源に",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700e0",
+  "box": "dialogue",
+  "ptr": [
+   990
+  ],
+  "lines": [
+   120
+  ],
+  "speaker": "地",
+  "jp": "手を当ててみる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700e3",
+  "box": "dialogue",
+  "ptr": [
+   1002
+  ],
+  "lines": [
+   122
+  ],
+  "speaker": "地",
+  "jp": "こぶにはなっていないらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700e7",
+  "box": "dialogue",
+  "ptr": [
+   1012
+  ],
+  "lines": [
+   123
+  ],
+  "speaker": "地",
+  "jp": "それから指にどろりとした感触が",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700ed",
+  "box": "dialogue",
+  "ptr": [
+   1022
+  ],
+  "lines": [
+   124
+  ],
+  "speaker": "地",
+  "jp": "ねばりついてきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700f0",
+  "box": "dialogue",
+  "ptr": [
+   1034
+  ],
+  "lines": [
+   126
+  ],
+  "speaker": "地",
+  "jp": "手のひらを見ると、黒い液体がこびりついている。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000700f8",
+  "box": "dialogue",
+  "ptr": [
+   1044
+  ],
+  "lines": [
+   127
+  ],
+  "speaker": "地",
+  "jp": "触感は血に似ているが、血ではないようだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070100",
+  "box": "dialogue",
+  "ptr": [
+   1056
+  ],
+  "lines": [
+   129
+  ],
+  "speaker": "地",
+  "jp": "あたりに散らばるガラス片。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070105",
+  "box": "dialogue",
+  "ptr": [
+   1066
+  ],
+  "lines": [
+   130
+  ],
+  "speaker": "地",
+  "jp": "どうやらビンを頭にぶつけられ、その中身が",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007010d",
+  "box": "dialogue",
+  "ptr": [
+   1076
+  ],
+  "lines": [
+   131
+  ],
+  "speaker": "地",
+  "jp": "オレにかかった、ということらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070112",
+  "box": "dialogue",
+  "ptr": [
+   1088
+  ],
+  "lines": [
+   133
+  ],
+  "speaker": "地",
+  "jp": "しかし、痛いぞ。ちくしょうめ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070117",
+  "box": "dialogue",
+  "ptr": [
+   1098
+  ],
+  "lines": [
+   134
+  ],
+  "speaker": "地",
+  "jp": "普通なら大事故だぞ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007011c",
+  "box": "dialogue",
+  "ptr": [
+   1108
+  ],
+  "lines": [
+   135
+  ],
+  "speaker": "地",
+  "jp": "文句の一つでも言ってやる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070121",
+  "box": "dialogue",
+  "ptr": [
+   1120
+  ],
+  "lines": [
+   137
+  ],
+  "speaker": "地",
+  "jp": "そう思って頭上を仰ぎ見るが、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070127",
+  "box": "dialogue",
+  "ptr": [
+   1130
+  ],
+  "lines": [
+   138
+  ],
+  "speaker": "地",
+  "jp": "ビンを落としたと思われる人影は、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007012d",
+  "box": "dialogue",
+  "ptr": [
+   1140
+  ],
+  "lines": [
+   139
+  ],
+  "speaker": "地",
+  "jp": "オレの周囲には見当たらなかった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070133",
+  "box": "dialogue",
+  "ptr": [
+   1152
+  ],
+  "lines": [
+   141
+  ],
+  "speaker": "地",
+  "jp": "どういうことだ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070136",
+  "box": "dialogue",
+  "ptr": [
+   1162
+  ],
+  "lines": [
+   142
+  ],
+  "speaker": "地",
+  "jp": "ビンはどこから落ちてきたんだ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007013c",
+  "box": "dialogue",
+  "ptr": [
+   1192
+  ],
+  "lines": [
+   146
+  ],
+  "speaker": "声",
+  "jp": "「あｰあｰ。人間に当たっちゃった」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070142",
+  "box": "dialogue",
+  "ptr": [
+   1222
+  ],
+  "lines": [
+   150
+  ],
+  "speaker": "地",
+  "jp": "突然、頭の上から声がし、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070147",
+  "box": "dialogue",
+  "ptr": [
+   1232
+  ],
+  "lines": [
+   151
+  ],
+  "speaker": "地",
+  "jp": "空中に白いものがにじみ出てきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007014d",
+  "box": "dialogue",
+  "ptr": [
+   1338
+  ],
+  "lines": [
+   162
+  ],
+  "speaker": "地",
+  "jp": "……なんだこれ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070150",
+  "box": "dialogue",
+  "ptr": [
+   1408
+  ],
+  "lines": [
+   169
+  ],
+  "speaker": "地",
+  "jp": "目の前に異様な物体が浮いていた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070157",
+  "box": "dialogue",
+  "ptr": [
+   1438
+  ],
+  "lines": [
+   173
+  ],
+  "speaker": "？？？",
+  "jp": "「あらｰ。もうしみこんでるじゃない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007015d",
+  "box": "dialogue",
+  "ptr": [
+   1448
+  ],
+  "lines": [
+   174
+  ],
+  "speaker": "？？？",
+  "jp": "もう手遅れね」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070160",
+  "box": "dialogue",
+  "ptr": [
+   1478
+  ],
+  "lines": [
+   178
+  ],
+  "speaker": "地",
+  "jp": "しみこむ? 手遅れ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070164",
+  "box": "dialogue",
+  "ptr": [
+   1508
+  ],
+  "lines": [
+   182
+  ],
+  "speaker": "？？？",
+  "jp": "「はｰ面倒くさいことになったわねｰ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007016a",
+  "box": "dialogue",
+  "ptr": [
+   1520
+  ],
+  "lines": [
+   184
+  ],
+  "speaker": "？？？",
+  "jp": "「あｰそこのアンタ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007016e",
+  "box": "dialogue",
+  "ptr": [
+   1530
+  ],
+  "lines": [
+   185
+  ],
+  "speaker": "？？？",
+  "jp": "さっきのは、なんでもないからね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070173",
+  "box": "dialogue",
+  "ptr": [
+   1540
+  ],
+  "lines": [
+   186
+  ],
+  "speaker": "？？？",
+  "jp": "本当よ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070175",
+  "box": "dialogue",
+  "ptr": [
+   1552
+  ],
+  "lines": [
+   188
+  ],
+  "speaker": "？？？",
+  "jp": "「気にしなければ大丈夫よ、たぶん」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007017b",
+  "box": "dialogue",
+  "ptr": [
+   1564
+  ],
+  "lines": [
+   190
+  ],
+  "speaker": "？？？",
+  "jp": "「まあ、心配しなくていいから。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070180",
+  "box": "dialogue",
+  "ptr": [
+   1574
+  ],
+  "lines": [
+   191
+  ],
+  "speaker": "？？？",
+  "jp": "別に毒じゃないし」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070184",
+  "box": "dialogue",
+  "ptr": [
+   1586
+  ],
+  "lines": [
+   193
+  ],
+  "speaker": "？？？",
+  "jp": "「絶対大丈夫よ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070188",
+  "box": "dialogue",
+  "ptr": [
+   1596
+  ],
+  "lines": [
+   194
+  ],
+  "speaker": "？？？",
+  "jp": "危険なんかないから、安心しなさい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007018e",
+  "box": "dialogue",
+  "ptr": [
+   1606
+  ],
+  "lines": [
+   195
+  ],
+  "speaker": "？？？",
+  "jp": "それじゃｰ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070190",
+  "box": "dialogue",
+  "ptr": [
+   1696
+  ],
+  "lines": [
+   203
+  ],
+  "speaker": "地",
+  "jp": "え? あ……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070193",
+  "box": "dialogue",
+  "ptr": [
+   1708
+  ],
+  "lines": [
+   205
+  ],
+  "speaker": "地",
+  "jp": "そいつは一方的にまくし立てると、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070199",
+  "box": "dialogue",
+  "ptr": [
+   1718
+  ],
+  "lines": [
+   206
+  ],
+  "speaker": "地",
+  "jp": "掻き消えるようにして",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007019d",
+  "box": "dialogue",
+  "ptr": [
+   1728
+  ],
+  "lines": [
+   207
+  ],
+  "speaker": "地",
+  "jp": "いなくなってしまった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701a0",
+  "box": "dialogue",
+  "ptr": [
+   1740,
+   5236,
+   7092
+  ],
+  "lines": [
+   209,
+   647,
+   858
+  ],
+  "speaker": "地",
+  "jp": "……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701a2",
+  "box": "dialogue",
+  "ptr": [
+   1752
+  ],
+  "lines": [
+   211
+  ],
+  "speaker": "地",
+  "jp": "……ええっと。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701a9",
+  "box": "dialogue",
+  "ptr": [
+   1836
+  ],
+  "lines": [
+   248
+  ],
+  "speaker": "夏海",
+  "jp": "「おっはよｰう!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701ac",
+  "box": "dialogue",
+  "ptr": [
+   1846
+  ],
+  "lines": [
+   249
+  ],
+  "speaker": "夏海",
+  "jp": "今日も元気かい、ハル!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701b1",
+  "box": "dialogue",
+  "ptr": [
+   1888
+  ],
+  "lines": [
+   254
+  ],
+  "speaker": "地",
+  "jp": "固まっていたところに",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701b4",
+  "box": "dialogue",
+  "ptr": [
+   1898
+  ],
+  "lines": [
+   255
+  ],
+  "speaker": "地",
+  "jp": "急に声をかけられて、慌てて振り向く。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701ba",
+  "box": "dialogue",
+  "ptr": [
+   2090
+  ],
+  "lines": [
+   273
+  ],
+  "speaker": "地",
+  "jp": "こいつは小山内夏海（おさない なつみ）。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701c1",
+  "box": "dialogue",
+  "ptr": [
+   2100
+  ],
+  "lines": [
+   274
+  ],
+  "speaker": "地",
+  "jp": "クラスメイトにして、幼稚園からの付き合いの、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701ca",
+  "box": "dialogue",
+  "ptr": [
+   2110
+  ],
+  "lines": [
+   275
+  ],
+  "speaker": "地",
+  "jp": "いわゆる『幼馴染』というやつだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701d0",
+  "box": "dialogue",
+  "ptr": [
+   2122
+  ],
+  "lines": [
+   277
+  ],
+  "speaker": "地",
+  "jp": "ちなみに、『ハル』っていうのはオレの",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701d7",
+  "box": "dialogue",
+  "ptr": [
+   2132
+  ],
+  "lines": [
+   278
+  ],
+  "speaker": "地",
+  "jp": "あだ名みたいなもんだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701db",
+  "box": "dialogue",
+  "ptr": [
+   2142
+  ],
+  "lines": [
+   279
+  ],
+  "speaker": "地",
+  "jp": "『佐倉春樹（さくら はるき）』の『ハル』だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701e4",
+  "box": "dialogue",
+  "ptr": [
+   2194
+  ],
+  "lines": [
+   289
+  ],
+  "speaker": "春樹",
+  "jp": "「おおっ!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701e6",
+  "box": "dialogue",
+  "ptr": [
+   2204
+  ],
+  "lines": [
+   290
+  ],
+  "speaker": "春樹",
+  "jp": "……なんだ、夏海か」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701ea",
+  "box": "dialogue",
+  "ptr": [
+   2262
+  ],
+  "lines": [
+   296
+  ],
+  "speaker": "夏海",
+  "jp": "「ちょっとｰ! なんだってナニよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701f0",
+  "box": "dialogue",
+  "ptr": [
+   2272
+  ],
+  "lines": [
+   297
+  ],
+  "speaker": "夏海",
+  "jp": "失礼だなｰもう!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701f4",
+  "box": "dialogue",
+  "ptr": [
+   2302
+  ],
+  "lines": [
+   301
+  ],
+  "speaker": "春樹",
+  "jp": "「おはようさん。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701f7",
+  "box": "dialogue",
+  "ptr": [
+   2312
+  ],
+  "lines": [
+   302
+  ],
+  "speaker": "春樹",
+  "jp": "相変わらず騒がしいな」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000701fc",
+  "box": "dialogue",
+  "ptr": [
+   2370
+  ],
+  "lines": [
+   307
+  ],
+  "speaker": "夏海",
+  "jp": "「そりゃｰ、アタシからそれ取ったら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070202",
+  "box": "dialogue",
+  "ptr": [
+   2380
+  ],
+  "lines": [
+   308
+  ],
+  "speaker": "夏海",
+  "jp": "可愛さしか残らないじゃん!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070207",
+  "box": "dialogue",
+  "ptr": [
+   2410
+  ],
+  "lines": [
+   312
+  ],
+  "speaker": "春樹",
+  "jp": "「アホさを忘れてるぞ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007020b",
+  "box": "dialogue",
+  "ptr": [
+   2440
+  ],
+  "lines": [
+   316
+  ],
+  "speaker": "地",
+  "jp": "オレの突っ込みはスルーして、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070211",
+  "box": "dialogue",
+  "ptr": [
+   2450
+  ],
+  "lines": [
+   317
+  ],
+  "speaker": "地",
+  "jp": "夏海は話を続ける。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070215",
+  "box": "dialogue",
+  "ptr": [
+   2508
+  ],
+  "lines": [
+   322
+  ],
+  "speaker": "夏海",
+  "jp": "「んで、どしたの? 頭押さえて?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007021b",
+  "box": "dialogue",
+  "ptr": [
+   2518
+  ],
+  "lines": [
+   323
+  ],
+  "speaker": "夏海",
+  "jp": "ハゲた?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007021d",
+  "box": "dialogue",
+  "ptr": [
+   2548
+  ],
+  "lines": [
+   327
+  ],
+  "speaker": "地",
+  "jp": "んなわけあるか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070220",
+  "box": "dialogue",
+  "ptr": [
+   2560
+  ],
+  "lines": [
+   329
+  ],
+  "speaker": "地",
+  "jp": "と、突っ込みかけたが、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070224",
+  "box": "dialogue",
+  "ptr": [
+   2570
+  ],
+  "lines": [
+   330
+  ],
+  "speaker": "地",
+  "jp": "『じゃあ何してんの?』と聞かれたら",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007022a",
+  "box": "dialogue",
+  "ptr": [
+   2580
+  ],
+  "lines": [
+   331
+  ],
+  "speaker": "地",
+  "jp": "困る。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007022c",
+  "box": "dialogue",
+  "ptr": [
+   2592
+  ],
+  "lines": [
+   333
+  ],
+  "speaker": "地",
+  "jp": "まさかビンを頭にぶつけられてなぞの物体が",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070234",
+  "box": "dialogue",
+  "ptr": [
+   2602
+  ],
+  "lines": [
+   334
+  ],
+  "speaker": "地",
+  "jp": "見えてたなんて言えないし。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070238",
+  "box": "dialogue",
+  "ptr": [
+   2614
+  ],
+  "lines": [
+   336
+  ],
+  "speaker": "地",
+  "jp": "あれ? そういえばあの黒い液体は",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007023e",
+  "box": "dialogue",
+  "ptr": [
+   2624
+  ],
+  "lines": [
+   337
+  ],
+  "speaker": "地",
+  "jp": "どこにいったんだ? 手についていたのも",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070244",
+  "box": "dialogue",
+  "ptr": [
+   2634
+  ],
+  "lines": [
+   338
+  ],
+  "speaker": "地",
+  "jp": "なくなってる?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070246",
+  "box": "dialogue",
+  "ptr": [
+   2692
+  ],
+  "lines": [
+   344
+  ],
+  "speaker": "夏海",
+  "jp": "「……ホントにどしたの?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007024b",
+  "box": "dialogue",
+  "ptr": [
+   2702
+  ],
+  "lines": [
+   345
+  ],
+  "speaker": "夏海",
+  "jp": "熱でもあるの?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007024e",
+  "box": "dialogue",
+  "ptr": [
+   2760
+  ],
+  "lines": [
+   351
+  ],
+  "speaker": "地",
+  "jp": "夏海がオレの顔を覗き込んできた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070255",
+  "box": "dialogue",
+  "ptr": [
+   2790
+  ],
+  "lines": [
+   355
+  ],
+  "speaker": "春樹",
+  "jp": "「イヤ、なんでもない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070259",
+  "box": "dialogue",
+  "ptr": [
+   2800
+  ],
+  "lines": [
+   356
+  ],
+  "speaker": "春樹",
+  "jp": "ちょっと汗が目に入っただけだ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007025f",
+  "box": "dialogue",
+  "ptr": [
+   2858
+  ],
+  "lines": [
+   362
+  ],
+  "speaker": "地",
+  "jp": "ありのままを説明してもややこしいだけなので、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070266",
+  "box": "dialogue",
+  "ptr": [
+   2868
+  ],
+  "lines": [
+   363
+  ],
+  "speaker": "地",
+  "jp": "適当にごまかしておく。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007026a",
+  "box": "dialogue",
+  "ptr": [
+   2966
+  ],
+  "lines": [
+   372
+  ],
+  "speaker": "夏海",
+  "jp": "「あｰそっかｰ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007026d",
+  "box": "dialogue",
+  "ptr": [
+   2976
+  ],
+  "lines": [
+   373
+  ],
+  "speaker": "夏海",
+  "jp": "最近暑いもんねｰ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070271",
+  "box": "dialogue",
+  "ptr": [
+   3006
+  ],
+  "lines": [
+   377
+  ],
+  "speaker": "地",
+  "jp": "うん、こいつがアホでよかった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070276",
+  "box": "dialogue",
+  "ptr": [
+   3018
+  ],
+  "lines": [
+   379
+  ],
+  "speaker": "地",
+  "jp": "汗が目に入ったからって",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007027a",
+  "box": "dialogue",
+  "ptr": [
+   3028
+  ],
+  "lines": [
+   380
+  ],
+  "speaker": "地",
+  "jp": "頭押さえて空見上げることは",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007027f",
+  "box": "dialogue",
+  "ptr": [
+   3038
+  ],
+  "lines": [
+   381
+  ],
+  "speaker": "地",
+  "jp": "ないのに。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070281",
+  "box": "dialogue",
+  "ptr": [
+   3050
+  ],
+  "lines": [
+   383
+  ],
+  "speaker": "地",
+  "jp": "ひとまず、その場に立ち尽くすのもなんなので、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070288",
+  "box": "dialogue",
+  "ptr": [
+   3060
+  ],
+  "lines": [
+   384
+  ],
+  "speaker": "地",
+  "jp": "歩を進めることにする。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007028c",
+  "box": "dialogue",
+  "ptr": [
+   3118
+  ],
+  "lines": [
+   390
+  ],
+  "speaker": "夏海",
+  "jp": "「そうそう聞いてよ、昨日さｰ……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070292",
+  "box": "dialogue",
+  "ptr": [
+   3182
+  ],
+  "lines": [
+   397
+  ],
+  "speaker": "地",
+  "jp": "うｰん、しかし、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070295",
+  "box": "dialogue",
+  "ptr": [
+   3192
+  ],
+  "lines": [
+   398
+  ],
+  "speaker": "地",
+  "jp": "さっきのはなんだったんだろう。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007029a",
+  "box": "dialogue",
+  "ptr": [
+   3202
+  ],
+  "lines": [
+   399
+  ],
+  "speaker": "地",
+  "jp": "気になるな。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007029c",
+  "box": "dialogue",
+  "ptr": [
+   3260
+  ],
+  "lines": [
+   405
+  ],
+  "speaker": "夏海",
+  "jp": "「……で、友達のバイト先の子が……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702a4",
+  "box": "dialogue",
+  "ptr": [
+   3290
+  ],
+  "lines": [
+   409
+  ],
+  "speaker": "地",
+  "jp": "だからといってさっきのことを調べようとか言って",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702ab",
+  "box": "dialogue",
+  "ptr": [
+   3300
+  ],
+  "lines": [
+   410
+  ],
+  "speaker": "地",
+  "jp": "学校サボって怪奇現象を調べようとするほど",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702b3",
+  "box": "dialogue",
+  "ptr": [
+   3310
+  ],
+  "lines": [
+   411
+  ],
+  "speaker": "地",
+  "jp": "酔狂ではない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702b6",
+  "box": "dialogue",
+  "ptr": [
+   3368
+  ],
+  "lines": [
+   417
+  ],
+  "speaker": "夏海",
+  "jp": "「……そしたら、青い洗面器の男がね……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702be",
+  "box": "dialogue",
+  "ptr": [
+   3398
+  ],
+  "lines": [
+   421
+  ],
+  "speaker": "地",
+  "jp": "頭にビンをぶつけられたけど平気だった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702c5",
+  "box": "dialogue",
+  "ptr": [
+   3408
+  ],
+  "lines": [
+   422
+  ],
+  "speaker": "地",
+  "jp": "一瞬幻覚が見えたけど大丈夫!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702cc",
+  "box": "dialogue",
+  "ptr": [
+   3420
+  ],
+  "lines": [
+   424
+  ],
+  "speaker": "地",
+  "jp": "……いや、それは大丈夫じゃないか?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702d2",
+  "box": "dialogue",
+  "ptr": [
+   3430
+  ],
+  "lines": [
+   425
+  ],
+  "speaker": "地",
+  "jp": "幻覚が見えた時点で相当ヤバい気がする。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702db",
+  "box": "dialogue",
+  "ptr": [
+   3488
+  ],
+  "lines": [
+   431
+  ],
+  "speaker": "夏海",
+  "jp": "「……それでさ、決まった?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702e0",
+  "box": "dialogue",
+  "ptr": [
+   3540
+  ],
+  "lines": [
+   438
+  ],
+  "speaker": "春樹",
+  "jp": "「決まった? 何が?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702e4",
+  "box": "dialogue",
+  "ptr": [
+   3570
+  ],
+  "lines": [
+   442
+  ],
+  "speaker": "地",
+  "jp": "しまった! 全然聞いてなかった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702e9",
+  "box": "dialogue",
+  "ptr": [
+   3628
+  ],
+  "lines": [
+   447
+  ],
+  "speaker": "夏海",
+  "jp": "「何って、土曜のことに決まってるじゃない!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702f1",
+  "box": "dialogue",
+  "ptr": [
+   3658
+  ],
+  "lines": [
+   451
+  ],
+  "speaker": "地",
+  "jp": "話の流れがわからん。まずいな。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702f6",
+  "box": "dialogue",
+  "ptr": [
+   3688
+  ],
+  "lines": [
+   457
+  ],
+  "speaker": "春樹",
+  "jp": "「土曜って……??」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702fa",
+  "box": "dialogue",
+  "ptr": [
+   3746
+  ],
+  "lines": [
+   464
+  ],
+  "speaker": "夏海",
+  "jp": "「え!? ナニ??",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000702fd",
+  "box": "dialogue",
+  "ptr": [
+   3756
+  ],
+  "lines": [
+   465
+  ],
+  "speaker": "夏海",
+  "jp": "覚えてないワケ!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070301",
+  "box": "dialogue",
+  "ptr": [
+   3786
+  ],
+  "lines": [
+   469
+  ],
+  "speaker": "春樹",
+  "jp": "「えｰと、すまん。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070304",
+  "box": "dialogue",
+  "ptr": [
+   3796
+  ],
+  "lines": [
+   470
+  ],
+  "speaker": "春樹",
+  "jp": "何か約束してたっけ??」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070308",
+  "box": "dialogue",
+  "ptr": [
+   3870
+  ],
+  "lines": [
+   477
+  ],
+  "speaker": "夏海",
+  "jp": "「もういいわよ、バカ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007030c",
+  "box": "dialogue",
+  "ptr": [
+   3880
+  ],
+  "lines": [
+   478
+  ],
+  "speaker": "夏海",
+  "jp": "アホー! マヌケー!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070311",
+  "box": "dialogue",
+  "ptr": [
+   3946
+  ],
+  "lines": [
+   487
+  ],
+  "speaker": "地",
+  "jp": "思いつく限りの暴言を吐いた後、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070317",
+  "box": "dialogue",
+  "ptr": [
+   3956
+  ],
+  "lines": [
+   488
+  ],
+  "speaker": "地",
+  "jp": "夏海は通学路を駆けていった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007031d",
+  "box": "dialogue",
+  "ptr": [
+   3986
+  ],
+  "lines": [
+   492
+  ],
+  "speaker": "春樹",
+  "jp": "「何だっけな……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070321",
+  "box": "dialogue",
+  "ptr": [
+   4016
+  ],
+  "lines": [
+   496
+  ],
+  "speaker": "地",
+  "jp": "どうやら、オレは来週の土曜に、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070327",
+  "box": "dialogue",
+  "ptr": [
+   4026
+  ],
+  "lines": [
+   497
+  ],
+  "speaker": "地",
+  "jp": "何か約束ごとをしていたらしい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007032c",
+  "box": "dialogue",
+  "ptr": [
+   4038
+  ],
+  "lines": [
+   499
+  ],
+  "speaker": "地",
+  "jp": "チラっと夏海の方を見てみる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070332",
+  "box": "dialogue",
+  "ptr": [
+   4050
+  ],
+  "lines": [
+   501
+  ],
+  "speaker": "地",
+  "jp": "こちらに気づくと『フン』とそっぽを向かれた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007033a",
+  "box": "dialogue",
+  "ptr": [
+   4060
+  ],
+  "lines": [
+   502
+  ],
+  "speaker": "地",
+  "jp": "これは今日はもう口聞いてくれないパターンだな。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070343",
+  "box": "dialogue",
+  "ptr": [
+   4072
+  ],
+  "lines": [
+   504
+  ],
+  "speaker": "地",
+  "jp": "触らぬ夏海に祟りナシ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070348",
+  "box": "dialogue",
+  "ptr": [
+   4082
+  ],
+  "lines": [
+   505
+  ],
+  "speaker": "地",
+  "jp": "今はそっとしておくのが良いだろう。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070352",
+  "box": "dialogue",
+  "ptr": [
+   4348
+  ],
+  "lines": [
+   548
+  ],
+  "speaker": "地",
+  "jp": "正門をくぐり、昇降口についた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070358",
+  "box": "dialogue",
+  "ptr": [
+   4406
+  ],
+  "lines": [
+   554
+  ],
+  "speaker": "地",
+  "jp": "下駄箱の前に、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007035b",
+  "box": "dialogue",
+  "ptr": [
+   4416
+  ],
+  "lines": [
+   555
+  ],
+  "speaker": "地",
+  "jp": "女子が佇んでいるのが見えた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070361",
+  "box": "dialogue",
+  "ptr": [
+   4428
+  ],
+  "lines": [
+   557
+  ],
+  "speaker": "地",
+  "jp": "あれは。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070363",
+  "box": "dialogue",
+  "ptr": [
+   4522
+  ],
+  "lines": [
+   565
+  ],
+  "speaker": "春樹",
+  "jp": "「おはよう、秋口」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070366",
+  "box": "dialogue",
+  "ptr": [
+   4580
+  ],
+  "lines": [
+   571
+  ],
+  "speaker": "地",
+  "jp": "声をかけると、秋口はびくっと肩を震わせる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007036d",
+  "box": "dialogue",
+  "ptr": [
+   4592
+  ],
+  "lines": [
+   573
+  ],
+  "speaker": "地",
+  "jp": "そんなに驚かなくても。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070371",
+  "box": "dialogue",
+  "ptr": [
+   4650
+  ],
+  "lines": [
+   579
+  ],
+  "speaker": "秋口",
+  "jp": "「え? あ? 佐倉くん?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070375",
+  "box": "dialogue",
+  "ptr": [
+   4680
+  ],
+  "lines": [
+   583
+  ],
+  "speaker": "地",
+  "jp": "三つ編みが大きく揺れた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007037a",
+  "box": "dialogue",
+  "ptr": [
+   4774
+  ],
+  "lines": [
+   591
+  ],
+  "speaker": "秋口",
+  "jp": "「えっと、おはよう、ございます」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007037f",
+  "box": "dialogue",
+  "ptr": [
+   4804
+  ],
+  "lines": [
+   595
+  ],
+  "speaker": "春樹",
+  "jp": "「そんな同級生相手に殊勝にならんでも」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070386",
+  "box": "dialogue",
+  "ptr": [
+   4862
+  ],
+  "lines": [
+   601
+  ],
+  "speaker": "秋口",
+  "jp": "「そう、かな?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070389",
+  "box": "dialogue",
+  "ptr": [
+   4892
+  ],
+  "lines": [
+   605
+  ],
+  "speaker": "春樹",
+  "jp": "「そうだよ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007038b",
+  "box": "dialogue",
+  "ptr": [
+   4956
+  ],
+  "lines": [
+   612
+  ],
+  "speaker": "地",
+  "jp": "彼女の名は秋口一葉（あきぐち かずは）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070393",
+  "box": "dialogue",
+  "ptr": [
+   4966
+  ],
+  "lines": [
+   613
+  ],
+  "speaker": "地",
+  "jp": "オレのクラスメイトにして図書委員であり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007039c",
+  "box": "dialogue",
+  "ptr": [
+   4976
+  ],
+  "lines": [
+   614
+  ],
+  "speaker": "地",
+  "jp": "文芸部員である。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703a0",
+  "box": "dialogue",
+  "ptr": [
+   4988
+  ],
+  "lines": [
+   616
+  ],
+  "speaker": "地",
+  "jp": "教室の片隅でいつも本を読んでいるような、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703a8",
+  "box": "dialogue",
+  "ptr": [
+   4998
+  ],
+  "lines": [
+   617
+  ],
+  "speaker": "地",
+  "jp": "根っからの本好きだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703ac",
+  "box": "dialogue",
+  "ptr": [
+   5050
+  ],
+  "lines": [
+   624
+  ],
+  "speaker": "春樹",
+  "jp": "「ところで秋口、靴入れたいんだけど。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703b3",
+  "box": "dialogue",
+  "ptr": [
+   5060
+  ],
+  "lines": [
+   625
+  ],
+  "speaker": "春樹",
+  "jp": "ちょっとよけてもらってもいいか」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703b8",
+  "box": "dialogue",
+  "ptr": [
+   5090
+  ],
+  "lines": [
+   629
+  ],
+  "speaker": "地",
+  "jp": "秋口が立っているのはオレの下駄箱の前だった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703c1",
+  "box": "dialogue",
+  "ptr": [
+   5148
+  ],
+  "lines": [
+   635
+  ],
+  "speaker": "秋口",
+  "jp": "「え? あ、ごめんね」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703c5",
+  "box": "dialogue",
+  "ptr": [
+   5214
+  ],
+  "lines": [
+   644
+  ],
+  "speaker": "地",
+  "jp": "秋口は下駄箱の前から",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703ca",
+  "box": "dialogue",
+  "ptr": [
+   5224
+  ],
+  "lines": [
+   645
+  ],
+  "speaker": "地",
+  "jp": "位置をずらした。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703cd",
+  "box": "dialogue",
+  "ptr": [
+   5248
+  ],
+  "lines": [
+   649
+  ],
+  "speaker": "地",
+  "jp": "……ん? 秋口の下駄箱ってこの列だったっけ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703d5",
+  "box": "dialogue",
+  "ptr": [
+   5260
+  ],
+  "lines": [
+   651
+  ],
+  "speaker": "地",
+  "jp": "出席番号順の並びだから、秋口はもっと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703dd",
+  "box": "dialogue",
+  "ptr": [
+   5270
+  ],
+  "lines": [
+   652
+  ],
+  "speaker": "地",
+  "jp": "前の方じゃないのか?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703e1",
+  "box": "dialogue",
+  "ptr": [
+   5376
+  ],
+  "lines": [
+   664
+  ],
+  "speaker": "秋口",
+  "jp": "「あ、あの、佐倉くん!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703e5",
+  "box": "dialogue",
+  "ptr": [
+   5406
+  ],
+  "lines": [
+   668
+  ],
+  "speaker": "地",
+  "jp": "秋口にしては、大きい声で呼びかけられて、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703ec",
+  "box": "dialogue",
+  "ptr": [
+   5416
+  ],
+  "lines": [
+   669
+  ],
+  "speaker": "地",
+  "jp": "オレは一瞬びっくりしてしまった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703f2",
+  "box": "dialogue",
+  "ptr": [
+   5446
+  ],
+  "lines": [
+   673
+  ],
+  "speaker": "春樹",
+  "jp": "「お、おう。なんだ?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703f6",
+  "box": "dialogue",
+  "ptr": [
+   5516
+  ],
+  "lines": [
+   679
+  ],
+  "speaker": "地",
+  "jp": "秋口はオレの方をしっかりと見据え……",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000703fd",
+  "box": "dialogue",
+  "ptr": [
+   5526
+  ],
+  "lines": [
+   680
+  ],
+  "speaker": "地",
+  "jp": "たかと思いきや、すぐにその瞳は揺らぎだす。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070404",
+  "box": "dialogue",
+  "ptr": [
+   5556
+  ],
+  "lines": [
+   684
+  ],
+  "speaker": "秋口",
+  "jp": "「あ……ご、ごめんなさい。なんでもない、かな」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007040c",
+  "box": "dialogue",
+  "ptr": [
+   5586
+  ],
+  "lines": [
+   689
+  ],
+  "speaker": "地",
+  "jp": "結局何を言うでもなく、目を伏せて、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070413",
+  "box": "dialogue",
+  "ptr": [
+   5596
+  ],
+  "lines": [
+   690
+  ],
+  "speaker": "地",
+  "jp": "黙り込んでしまった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070417",
+  "box": "dialogue",
+  "ptr": [
+   5608
+  ],
+  "lines": [
+   692
+  ],
+  "speaker": "地",
+  "jp": "うｰん。なにかあるなら言ってほしいような",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007041d",
+  "box": "dialogue",
+  "ptr": [
+   5618
+  ],
+  "lines": [
+   693
+  ],
+  "speaker": "地",
+  "jp": "気もするが、まあいいか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070421",
+  "box": "dialogue",
+  "ptr": [
+   5676
+  ],
+  "lines": [
+   699
+  ],
+  "speaker": "秋口",
+  "jp": "「じゃあ佐倉くん、私、先に行くね」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070427",
+  "box": "dialogue",
+  "ptr": [
+   5706
+  ],
+  "lines": [
+   703
+  ],
+  "speaker": "春樹",
+  "jp": "「おう。また教室でな」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007042b",
+  "box": "dialogue",
+  "ptr": [
+   5836
+  ],
+  "lines": [
+   715
+  ],
+  "speaker": "地",
+  "jp": "秋口は少し悲しげな様子で",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070431",
+  "box": "dialogue",
+  "ptr": [
+   5846
+  ],
+  "lines": [
+   716
+  ],
+  "speaker": "地",
+  "jp": "昇降口から教室へ早足で駆けていった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070438",
+  "box": "dialogue",
+  "ptr": [
+   5858
+  ],
+  "lines": [
+   718
+  ],
+  "speaker": "地",
+  "jp": "そんなに急がなくても、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007043c",
+  "box": "dialogue",
+  "ptr": [
+   5868
+  ],
+  "lines": [
+   719
+  ],
+  "speaker": "地",
+  "jp": "まだホームルームまで十分時間があるのに。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070445",
+  "box": "dialogue",
+  "ptr": [
+   5880
+  ],
+  "lines": [
+   721
+  ],
+  "speaker": "地",
+  "jp": "オレはのんびりと、歩いていくことにする。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070450",
+  "box": "dialogue",
+  "ptr": [
+   6134
+  ],
+  "lines": [
+   750
+  ],
+  "speaker": "声",
+  "jp": "「うわっとぉ! あぶないなぁもう」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070455",
+  "box": "dialogue",
+  "ptr": [
+   6164
+  ],
+  "lines": [
+   754
+  ],
+  "speaker": "春樹",
+  "jp": "「うぉ! すまん」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070458",
+  "box": "dialogue",
+  "ptr": [
+   6222
+  ],
+  "lines": [
+   761
+  ],
+  "speaker": "地",
+  "jp": "上履きに履き替えて教室へ行こうとしたとき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007045f",
+  "box": "dialogue",
+  "ptr": [
+   6232
+  ],
+  "lines": [
+   762
+  ],
+  "speaker": "地",
+  "jp": "角から出てきた下級生とぶつかってしまった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070466",
+  "box": "dialogue",
+  "ptr": [
+   6290
+  ],
+  "lines": [
+   768
+  ],
+  "speaker": "声",
+  "jp": "「あんりゃ? 先輩?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007046a",
+  "box": "dialogue",
+  "ptr": [
+   6320
+  ],
+  "lines": [
+   772
+  ],
+  "speaker": "春樹",
+  "jp": "「……ん? 冬木?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007046e",
+  "box": "dialogue",
+  "ptr": [
+   6418
+  ],
+  "lines": [
+   782
+  ],
+  "speaker": "地",
+  "jp": "ぶつかった下級生とは、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070472",
+  "box": "dialogue",
+  "ptr": [
+   6428
+  ],
+  "lines": [
+   783
+  ],
+  "speaker": "地",
+  "jp": "顔見知りだった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070476",
+  "box": "dialogue",
+  "ptr": [
+   6492
+  ],
+  "lines": [
+   790
+  ],
+  "speaker": "地",
+  "jp": "こいつは冬木知輪（ふゆき ちわ）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007047c",
+  "box": "dialogue",
+  "ptr": [
+   6502
+  ],
+  "lines": [
+   791
+  ],
+  "speaker": "地",
+  "jp": "オレが前にちょっと所属していた美術部の後輩だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070485",
+  "box": "dialogue",
+  "ptr": [
+   6512
+  ],
+  "lines": [
+   792
+  ],
+  "speaker": "地",
+  "jp": "いや、まだ所属はしているんだけど。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007048b",
+  "box": "dialogue",
+  "ptr": [
+   6524
+  ],
+  "lines": [
+   794
+  ],
+  "speaker": "地",
+  "jp": "オレはいわゆるひとつの幽霊部員ってやつになる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070493",
+  "box": "dialogue",
+  "ptr": [
+   6592
+  ],
+  "lines": [
+   802
+  ],
+  "speaker": "冬木",
+  "jp": "「……先輩、お久しぶりです」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070499",
+  "box": "dialogue",
+  "ptr": [
+   6622,
+   7588
+  ],
+  "lines": [
+   806,
+   911
+  ],
+  "speaker": "春樹",
+  "jp": "「お、おぅ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007049b",
+  "box": "dialogue",
+  "ptr": [
+   6652
+  ],
+  "lines": [
+   810
+  ],
+  "speaker": "地",
+  "jp": "幽霊部員として所属している部活の後輩。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704a3",
+  "box": "dialogue",
+  "ptr": [
+   6662
+  ],
+  "lines": [
+   811
+  ],
+  "speaker": "地",
+  "jp": "……気まずいったらありゃしない。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704a9",
+  "box": "dialogue",
+  "ptr": [
+   6720
+  ],
+  "lines": [
+   817
+  ],
+  "speaker": "冬木",
+  "jp": "「お元気でしたか?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704ad",
+  "box": "dialogue",
+  "ptr": [
+   6750
+  ],
+  "lines": [
+   821
+  ],
+  "speaker": "春樹",
+  "jp": "「ま、まあな。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704af",
+  "box": "dialogue",
+  "ptr": [
+   6760
+  ],
+  "lines": [
+   822
+  ],
+  "speaker": "春樹",
+  "jp": "そっちはどうだ。元気か?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704b4",
+  "box": "dialogue",
+  "ptr": [
+   6818
+  ],
+  "lines": [
+   828
+  ],
+  "speaker": "冬木",
+  "jp": "「そりゃもう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704b6",
+  "box": "dialogue",
+  "ptr": [
+   6828
+  ],
+  "lines": [
+   829
+  ],
+  "speaker": "冬木",
+  "jp": "チワは元気です」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704ba",
+  "box": "dialogue",
+  "ptr": [
+   6858
+  ],
+  "lines": [
+   833
+  ],
+  "speaker": "春樹",
+  "jp": "「そ、そうか」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704bc",
+  "box": "dialogue",
+  "ptr": [
+   6916
+  ],
+  "lines": [
+   839
+  ],
+  "speaker": "冬木",
+  "jp": "「あ、そうだ聞いてくださいよ先輩!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704c2",
+  "box": "dialogue",
+  "ptr": [
+   6926
+  ],
+  "lines": [
+   840
+  ],
+  "speaker": "冬木",
+  "jp": "チワ、今度の展覧会に出展することに",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704c9",
+  "box": "dialogue",
+  "ptr": [
+   6936
+  ],
+  "lines": [
+   841
+  ],
+  "speaker": "冬木",
+  "jp": "なりまして」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704cb",
+  "box": "dialogue",
+  "ptr": [
+   6994
+  ],
+  "lines": [
+   847
+  ],
+  "speaker": "冬木",
+  "jp": "「ぜひぜひ、先輩にも見てもらいたいなぁ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704d2",
+  "box": "dialogue",
+  "ptr": [
+   7004
+  ],
+  "lines": [
+   848
+  ],
+  "speaker": "冬木",
+  "jp": "……なんてぇ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704d5",
+  "box": "dialogue",
+  "ptr": [
+   7062
+  ],
+  "lines": [
+   854
+  ],
+  "speaker": "冬木",
+  "jp": "「思っちゃったりするんですが……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704db",
+  "box": "dialogue",
+  "ptr": [
+   7150
+  ],
+  "lines": [
+   864
+  ],
+  "speaker": "地",
+  "jp": "そんな捨てられた子犬みたいな目で見られてもなぁ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704e3",
+  "box": "dialogue",
+  "ptr": [
+   7208
+  ],
+  "lines": [
+   870
+  ],
+  "speaker": "春樹",
+  "jp": "「そ、そうか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704e5",
+  "box": "dialogue",
+  "ptr": [
+   7218
+  ],
+  "lines": [
+   871
+  ],
+  "speaker": "春樹",
+  "jp": "まぁがんばれ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704e8",
+  "box": "dialogue",
+  "ptr": [
+   7276
+  ],
+  "lines": [
+   877
+  ],
+  "speaker": "冬木",
+  "jp": "「……投げやりだなぁ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704ed",
+  "box": "dialogue",
+  "ptr": [
+   7306
+  ],
+  "lines": [
+   881
+  ],
+  "speaker": "地",
+  "jp": "いや、そう言われても。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704f1",
+  "box": "dialogue",
+  "ptr": [
+   7364
+  ],
+  "lines": [
+   887
+  ],
+  "speaker": "冬木",
+  "jp": "「チワね、屋上で展覧会用の絵、書いてますんで",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000704fa",
+  "box": "dialogue",
+  "ptr": [
+   7374
+  ],
+  "lines": [
+   888
+  ],
+  "speaker": "冬木",
+  "jp": "もし暇になったら是非見に来てください」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070501",
+  "box": "dialogue",
+  "ptr": [
+   7404
+  ],
+  "lines": [
+   892
+  ],
+  "speaker": "春樹",
+  "jp": "「……暇が出来たらな」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070506",
+  "box": "dialogue",
+  "ptr": [
+   7462
+  ],
+  "lines": [
+   898
+  ],
+  "speaker": "冬木",
+  "jp": "「……んもぅ。絶対ですよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007050b",
+  "box": "dialogue",
+  "ptr": [
+   7472
+  ],
+  "lines": [
+   899
+  ],
+  "speaker": "冬木",
+  "jp": "あ、チワ移動教室行かないと」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070511",
+  "box": "dialogue",
+  "ptr": [
+   7530
+  ],
+  "lines": [
+   905
+  ],
+  "speaker": "冬木",
+  "jp": "「んじゃね、先輩」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070515",
+  "box": "dialogue",
+  "ptr": [
+   7666
+  ],
+  "lines": [
+   920
+  ],
+  "speaker": "地",
+  "jp": "だだっと走っていく冬木。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007051a",
+  "box": "dialogue",
+  "ptr": [
+   7678
+  ],
+  "lines": [
+   922
+  ],
+  "speaker": "地",
+  "jp": "焦った。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007051c",
+  "box": "dialogue",
+  "ptr": [
+   7688
+  ],
+  "lines": [
+   923
+  ],
+  "speaker": "地",
+  "jp": "部活になんで出てこないんですか?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070522",
+  "box": "dialogue",
+  "ptr": [
+   7698
+  ],
+  "lines": [
+   924
+  ],
+  "speaker": "地",
+  "jp": "とか言われたらどうしようかと思った。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070528",
+  "box": "dialogue",
+  "ptr": [
+   7710
+  ],
+  "lines": [
+   926
+  ],
+  "speaker": "地",
+  "jp": "……まぁ、言われたからといって",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007052d",
+  "box": "dialogue",
+  "ptr": [
+   7720
+  ],
+  "lines": [
+   927
+  ],
+  "speaker": "地",
+  "jp": "どうするってわけでもないんだけどさ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070533",
+  "box": "dialogue",
+  "ptr": [
+   7732
+  ],
+  "lines": [
+   929
+  ],
+  "speaker": "地",
+  "jp": "……って、アレ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070537",
+  "box": "dialogue",
+  "ptr": [
+   7742
+  ],
+  "lines": [
+   930
+  ],
+  "speaker": "地",
+  "jp": "あいつ何か落としていったぞ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007053c",
+  "box": "dialogue",
+  "ptr": [
+   7800
+  ],
+  "lines": [
+   937
+  ],
+  "speaker": "地",
+  "jp": "これ、定期入れじゃねえか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070541",
+  "box": "dialogue",
+  "ptr": [
+   7810
+  ],
+  "lines": [
+   938
+  ],
+  "speaker": "地",
+  "jp": "さっきぶつかった時に落としたのか?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070547",
+  "box": "dialogue",
+  "ptr": [
+   7868
+  ],
+  "lines": [
+   945
+  ],
+  "speaker": "地",
+  "jp": "冬木の姿はもう見えなくなってる。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007054d",
+  "box": "dialogue",
+  "ptr": [
+   7878
+  ],
+  "lines": [
+   946
+  ],
+  "speaker": "地",
+  "jp": "うｰむ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007054f",
+  "box": "dialogue",
+  "ptr": [
+   7908
+  ],
+  "lines": [
+   952
+  ],
+  "speaker": "地",
+  "jp": "おっと、予鈴だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070552",
+  "box": "dialogue",
+  "ptr": [
+   7918
+  ],
+  "lines": [
+   953
+  ],
+  "speaker": "地",
+  "jp": "しかたない、後で部室にでも届けてやるか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070561",
+  "box": "dialogue",
+  "ptr": [
+   8160
+  ],
+  "lines": [
+   987
+  ],
+  "speaker": "地",
+  "jp": "放課後。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070563",
+  "box": "dialogue",
+  "ptr": [
+   8172
+  ],
+  "lines": [
+   989
+  ],
+  "speaker": "地",
+  "jp": "級友の一人である友田友二は『ナンパ行こうぜ、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007056d",
+  "box": "dialogue",
+  "ptr": [
+   8182
+  ],
+  "lines": [
+   990
+  ],
+  "speaker": "地",
+  "jp": "ナンパ!』とはしゃいでいた。元気なこった。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070575",
+  "box": "dialogue",
+  "ptr": [
+   8194
+  ],
+  "lines": [
+   992
+  ],
+  "speaker": "地",
+  "jp": "まあやつのナンパは参加したところで",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0007057b",
+  "box": "dialogue",
+  "ptr": [
+   8204
+  ],
+  "lines": [
+   993
+  ],
+  "speaker": "地",
+  "jp": "成功率はゼロなので、するだけ無駄だ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070583",
+  "box": "dialogue",
+  "ptr": [
+   8214
+  ],
+  "lines": [
+   994
+  ],
+  "speaker": "地",
+  "jp": "丁重にお断りする。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00070587",
+  "box": "dialogue",
+  "ptr": [
+   8226
+  ],
+  "lines": [
+   996
+  ],
+  "speaker": "地",
+  "jp": "さてと、それじゃあオレは……。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "00080014_choice",
+  "box": "choice",
+  "ptr": [
+   118
+  ],
+  "lines": [
+   18
+  ],
+  "speaker": "",
+  "jp": "今日はこのまま帰っちゃう（夏海）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0008001a_choice",
+  "box": "choice",
+  "ptr": [
+   132
+  ],
+  "lines": [
+   19
+  ],
+  "speaker": "",
+  "jp": "本を借りに図書室へ行く （秋口）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00080021_choice",
+  "box": "choice",
+  "ptr": [
+   146
+  ],
+  "lines": [
+   20
+  ],
+  "speaker": "",
+  "jp": "拾った定期を渡しに行く （冬木）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00080028_error",
+  "box": "error",
+  "ptr": [
+   698
+  ],
+  "lines": [
+   68
+  ],
+  "speaker": "",
+  "jp": "<switch_err> に分岐してきた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00080035",
+  "box": "dialogue",
+  "ptr": [
+   810
+  ],
+  "lines": [
+   86
+  ],
+  "speaker": "地",
+  "jp": "テステス",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0008003b",
+  "box": "dialogue",
+  "ptr": [
+   870
+  ],
+  "lines": [
+   93
+  ],
+  "speaker": "地",
+  "jp": "テステス2",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00080041",
+  "box": "dialogue",
+  "ptr": [
+   930
+  ],
+  "lines": [
+   99
+  ],
+  "speaker": "地",
+  "jp": "テステス3",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

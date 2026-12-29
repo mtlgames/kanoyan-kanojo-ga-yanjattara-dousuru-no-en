@@ -1,0 +1,1605 @@
+[
+ {
+  "id": "def_0987",
+  "box": "speaker",
+  "ptr": [
+   69280
+  ],
+  "jp": "地",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_098a",
+  "box": "speaker",
+  "ptr": [
+   69292
+  ],
+  "jp": "昇",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_098d",
+  "box": "speaker",
+  "ptr": [
+   69304
+  ],
+  "jp": "香菜",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0992",
+  "box": "speaker",
+  "ptr": [
+   69316
+  ],
+  "jp": "楓",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0995",
+  "box": "speaker",
+  "ptr": [
+   69328
+  ],
+  "jp": "美紀",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_099a",
+  "box": "speaker",
+  "ptr": [
+   69340
+  ],
+  "jp": "圭介",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_099f",
+  "box": "speaker",
+  "ptr": [
+   69352
+  ],
+  "jp": "霞",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09a2",
+  "box": "speaker",
+  "ptr": [
+   69364
+  ],
+  "jp": "紅春",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09a7",
+  "box": "speaker",
+  "ptr": [
+   69376
+  ],
+  "jp": "唯柚",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09ac",
+  "box": "speaker",
+  "ptr": [
+   69388
+  ],
+  "jp": "つむじ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09b3",
+  "box": "speaker",
+  "ptr": [
+   69400
+  ],
+  "jp": "はるか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09ba",
+  "box": "speaker",
+  "ptr": [
+   69412
+  ],
+  "jp": "樫沢",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09bf",
+  "box": "speaker",
+  "ptr": [
+   69424
+  ],
+  "jp": "薫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09c2",
+  "box": "speaker",
+  "ptr": [
+   69436
+  ],
+  "jp": "ジャック",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09cb",
+  "box": "speaker",
+  "ptr": [
+   69448
+  ],
+  "jp": "三人",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09d0",
+  "box": "speaker",
+  "ptr": [
+   69460
+  ],
+  "jp": "合成",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09d5",
+  "box": "speaker",
+  "ptr": [
+   69472
+  ],
+  "jp": "？？？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09dc",
+  "box": "speaker",
+  "ptr": [
+   69484
+  ],
+  "jp": "声",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09df",
+  "box": "speaker",
+  "ptr": [
+   69496
+  ],
+  "jp": "少女",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09e4",
+  "box": "speaker",
+  "ptr": [
+   69508
+  ],
+  "jp": "少年",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09e9",
+  "box": "speaker",
+  "ptr": [
+   69520
+  ],
+  "jp": "女性",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09ee",
+  "box": "speaker",
+  "ptr": [
+   69532
+  ],
+  "jp": "中年男性",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09f7",
+  "box": "speaker",
+  "ptr": [
+   69544
+  ],
+  "jp": "青年",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_09fc",
+  "box": "speaker",
+  "ptr": [
+   69556
+  ],
+  "jp": "男の子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a03",
+  "box": "speaker",
+  "ptr": [
+   69568
+  ],
+  "jp": "女の子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a0a",
+  "box": "speaker",
+  "ptr": [
+   69580
+  ],
+  "jp": "警官",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a0f",
+  "box": "speaker",
+  "ptr": [
+   69592
+  ],
+  "jp": "奇妙な男",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a18",
+  "box": "speaker",
+  "ptr": [
+   69604
+  ],
+  "jp": "お姉さん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a21",
+  "box": "speaker",
+  "ptr": [
+   69616
+  ],
+  "jp": "少女の声",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a2a",
+  "box": "speaker",
+  "ptr": [
+   69628
+  ],
+  "jp": "少年の声",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a33",
+  "box": "speaker",
+  "ptr": [
+   69640
+  ],
+  "jp": "カナえもん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a3e",
+  "box": "speaker",
+  "ptr": [
+   69652
+  ],
+  "jp": "ゆゆ？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a45",
+  "box": "speaker",
+  "ptr": [
+   69664
+  ],
+  "jp": "男",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a48",
+  "box": "speaker",
+  "ptr": [
+   69676
+  ],
+  "jp": "細身の男性",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a53",
+  "box": "speaker",
+  "ptr": [
+   69688
+  ],
+  "jp": "巨乳の女性",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a5e",
+  "box": "speaker",
+  "ptr": [
+   69700
+  ],
+  "jp": "高円寺",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a65",
+  "box": "speaker",
+  "ptr": [
+   69712
+  ],
+  "jp": "Ｘ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a68",
+  "box": "speaker",
+  "ptr": [
+   69724
+  ],
+  "jp": "女の子の声",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a73",
+  "box": "speaker",
+  "ptr": [
+   69736
+  ],
+  "jp": "春樹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a78",
+  "box": "speaker",
+  "ptr": [
+   69748
+  ],
+  "jp": "夏海",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a7d",
+  "box": "speaker",
+  "ptr": [
+   69760
+  ],
+  "jp": "知輪",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a82",
+  "box": "speaker",
+  "ptr": [
+   69772
+  ],
+  "jp": "秋口",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a87",
+  "box": "speaker",
+  "ptr": [
+   69784
+  ],
+  "jp": "友田",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a8c",
+  "box": "speaker",
+  "ptr": [
+   69796
+  ],
+  "jp": "ヤンデル",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a95",
+  "box": "speaker",
+  "ptr": [
+   69808
+  ],
+  "jp": "冬木",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a9a",
+  "box": "speaker",
+  "ptr": [
+   69820
+  ],
+  "jp": "颯希",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0a9f",
+  "box": "speaker",
+  "ptr": [
+   69832
+  ],
+  "jp": "女生徒２の声",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0aac",
+  "box": "speaker",
+  "ptr": [
+   69844
+  ],
+  "jp": "女生徒",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0ab3",
+  "box": "speaker",
+  "ptr": [
+   69856
+  ],
+  "jp": "女生徒２",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0abc",
+  "box": "speaker",
+  "ptr": [
+   69868
+  ],
+  "jp": "妹",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0abf",
+  "box": "speaker",
+  "ptr": [
+   69880
+  ],
+  "jp": "男子生徒",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0ac8",
+  "box": "speaker",
+  "ptr": [
+   69892
+  ],
+  "jp": "女子生徒",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0ad1",
+  "box": "speaker",
+  "ptr": [
+   69904
+  ],
+  "jp": "先生",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0ad6",
+  "box": "speaker",
+  "ptr": [
+   69916
+  ],
+  "jp": "チャイム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0adf",
+  "box": "speaker",
+  "ptr": [
+   69928
+  ],
+  "jp": "西野",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0ae4",
+  "box": "speaker",
+  "ptr": [
+   70120
+  ],
+  "jp": "ぴよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0ae9",
+  "box": "speaker",
+  "ptr": [
+   70132
+  ],
+  "jp": "にょん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0af0",
+  "box": "speaker",
+  "ptr": [
+   70144
+  ],
+  "jp": "猫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0af3",
+  "box": "side_menu",
+  "ptr": [
+   70828
+  ],
+  "jp": "セーブ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0afa",
+  "box": "side_menu",
+  "ptr": [
+   70840
+  ],
+  "jp": "ロード",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0b01",
+  "box": "side_menu",
+  "ptr": [
+   70852
+  ],
+  "jp": "バックログ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0b0c",
+  "box": "side_menu",
+  "ptr": [
+   70864
+  ],
+  "jp": "チップス",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0b15",
+  "box": "side_menu",
+  "ptr": [
+   70876
+  ],
+  "jp": "情報",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0b1a",
+  "box": "side_menu",
+  "ptr": [
+   70888
+  ],
+  "jp": "オプション",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_0b25",
+  "box": "side_menu",
+  "ptr": [
+   70900
+  ],
+  "jp": "MENU_CANCEL",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3264",
+  "box": "item",
+  "ptr": [
+   92568,
+   92580,
+   92592,
+   92604,
+   92616,
+   92628,
+   92640,
+   92652,
+   92664,
+   92676,
+   92688,
+   92700,
+   92712,
+   92724,
+   92736,
+   92748,
+   92760
+  ],
+  "jp": "Dummy",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3a14",
+  "box": "track",
+  "ptr": [
+   145576
+  ],
+  "jp": "－－－－－－－－－－",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3a43",
+  "box": "track",
+  "ptr": [
+   145604
+  ],
+  "jp": "urbanlegend",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3a69",
+  "box": "track",
+  "ptr": [
+   145632
+  ],
+  "jp": "EncountX",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3a8c",
+  "box": "track",
+  "ptr": [
+   145660
+  ],
+  "jp": "疑惑",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3aab",
+  "box": "track",
+  "ptr": [
+   145688
+  ],
+  "jp": "穏やかな時間",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3ad2",
+  "box": "track",
+  "ptr": [
+   145716
+  ],
+  "jp": "PrettyLogic",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3af8",
+  "box": "track",
+  "ptr": [
+   145744
+  ],
+  "jp": "果てない暗闇を",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3b21",
+  "box": "track",
+  "ptr": [
+   145772
+  ],
+  "jp": "処刑",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3b40",
+  "box": "track",
+  "ptr": [
+   145800
+  ],
+  "jp": "また明日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3b63",
+  "box": "track",
+  "ptr": [
+   145828
+  ],
+  "jp": "月",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3b82",
+  "box": "track",
+  "ptr": [
+   145856
+  ],
+  "jp": "TimeLimit",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3ba8",
+  "box": "track",
+  "ptr": [
+   145884
+  ],
+  "jp": "小さな勇気",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3bcf",
+  "box": "track",
+  "ptr": [
+   145912
+  ],
+  "jp": "異端の破綻",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3bf6",
+  "box": "track",
+  "ptr": [
+   145940
+  ],
+  "jp": "血潮に鎮む",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3c1d",
+  "box": "track",
+  "ptr": [
+   145968
+  ],
+  "jp": "リリィ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3c40",
+  "box": "track",
+  "ptr": [
+   145996
+  ],
+  "jp": "VersusX",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3c64",
+  "box": "track",
+  "ptr": [
+   146024
+  ],
+  "jp": "Solution",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3c89",
+  "box": "track",
+  "ptr": [
+   146052
+  ],
+  "jp": "Looking for",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3cb1",
+  "box": "track",
+  "ptr": [
+   146080
+  ],
+  "jp": "日はまた沈む",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3cda",
+  "box": "track",
+  "ptr": [
+   146108
+  ],
+  "jp": "浅はかなる休息",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_3d05",
+  "box": "track",
+  "ptr": [
+   146136,
+   146164,
+   146192,
+   146220,
+   146248,
+   146276,
+   146304,
+   146332,
+   146360,
+   146388,
+   146416,
+   146444,
+   146472,
+   146500
+  ],
+  "jp": "摩天楼",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_515f",
+  "box": "location",
+  "ptr": [
+   219344
+  ],
+  "jp": "ダミー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5166",
+  "box": "location",
+  "ptr": [
+   219364
+  ],
+  "jp": "廊下１",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_516d",
+  "box": "location",
+  "ptr": [
+   219384
+  ],
+  "jp": "廊下２",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5174",
+  "box": "location",
+  "ptr": [
+   219404
+  ],
+  "jp": "第１会議室",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_517f",
+  "box": "location",
+  "ptr": [
+   219424
+  ],
+  "jp": "第２会議室",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_518a",
+  "box": "location",
+  "ptr": [
+   219444
+  ],
+  "jp": "書庫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_518f",
+  "box": "location",
+  "ptr": [
+   219464
+  ],
+  "jp": "マシンルーム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_519c",
+  "box": "location",
+  "ptr": [
+   219484
+  ],
+  "jp": "投票ホール",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_51a7",
+  "box": "location",
+  "ptr": [
+   219504
+  ],
+  "jp": "休憩所",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_51ae",
+  "box": "location",
+  "ptr": [
+   219524
+  ],
+  "jp": "オフィス跡",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_51b9",
+  "box": "location",
+  "ptr": [
+   221304
+  ],
+  "jp": "所在不明",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_51c2",
+  "box": "location",
+  "ptr": [
+   221324
+  ],
+  "jp": "主人公",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5340",
+  "box": "scene",
+  "ptr": [
+   222676
+  ],
+  "jp": "ダミーだよう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_090a",
+  "box": "scene",
+  "ptr": [
+   222684
+  ],
+  "jp": "プロローグ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5379",
+  "box": "scene",
+  "ptr": [
+   222692
+  ],
+  "jp": "不機嫌な幼馴染",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_539c",
+  "box": "scene",
+  "ptr": [
+   222700
+  ],
+  "jp": "早すぎる配送",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_53bd",
+  "box": "scene",
+  "ptr": [
+   222708
+  ],
+  "jp": "ぶつかったのは美術部の後輩でした",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_53ec",
+  "box": "scene",
+  "ptr": [
+   222716
+  ],
+  "jp": "だれにしようかな？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_540b",
+  "box": "scene",
+  "ptr": [
+   222724
+  ],
+  "jp": "物忘れに注意",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5424",
+  "box": "scene",
+  "ptr": [
+   222732
+  ],
+  "jp": "ウソは災いの元",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_543f",
+  "box": "scene",
+  "ptr": [
+   222740
+  ],
+  "jp": "言葉のアヤ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5456",
+  "box": "scene",
+  "ptr": [
+   222748
+  ],
+  "jp": "妹の手も借りたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5473",
+  "box": "scene",
+  "ptr": [
+   222756
+  ],
+  "jp": "友との誓い",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_548a",
+  "box": "scene",
+  "ptr": [
+   222764
+  ],
+  "jp": "思い出した約束は……",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_54ab",
+  "box": "scene",
+  "ptr": [
+   222772
+  ],
+  "jp": "デジャヴな昼食",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_54c6",
+  "box": "scene",
+  "ptr": [
+   222780
+  ],
+  "jp": "臨界点",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_54d9",
+  "box": "scene",
+  "ptr": [
+   222788
+  ],
+  "jp": "半狂乱",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_54ee",
+  "box": "scene",
+  "ptr": [
+   222796
+  ],
+  "jp": "大正解",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5507",
+  "box": "scene",
+  "ptr": [
+   222804
+  ],
+  "jp": "ハッピーバースデー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_552e",
+  "box": "scene",
+  "ptr": [
+   222812
+  ],
+  "jp": "ゆび切りげんまん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_554b",
+  "box": "scene",
+  "ptr": [
+   222820
+  ],
+  "jp": "注文の多い図書委員",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_556a",
+  "box": "scene",
+  "ptr": [
+   222828
+  ],
+  "jp": "クラスメイトとして気になること",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5595",
+  "box": "scene",
+  "ptr": [
+   222836
+  ],
+  "jp": "みだれ紙",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_55aa",
+  "box": "scene",
+  "ptr": [
+   222844
+  ],
+  "jp": "○様の耳はロバの耳",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_55c9",
+  "box": "scene",
+  "ptr": [
+   222852
+  ],
+  "jp": "兄者の贈り物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_55e2",
+  "box": "scene",
+  "ptr": [
+   222860
+  ],
+  "jp": "Ａｓ　Ｙｏｕ　Ｌｏｖｅ　Ｉｔ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_560b",
+  "box": "scene",
+  "ptr": [
+   222868
+  ],
+  "jp": "水着の踊子",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5622",
+  "box": "scene",
+  "ptr": [
+   222876
+  ],
+  "jp": "愛読書の感想",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_563b",
+  "box": "scene",
+  "ptr": [
+   222884
+  ],
+  "jp": "颯希雨",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5650",
+  "box": "scene",
+  "ptr": [
+   222892
+  ],
+  "jp": "ぐっど・ばい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_566f",
+  "box": "scene",
+  "ptr": [
+   222900
+  ],
+  "jp": "それから……",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5690",
+  "box": "scene",
+  "ptr": [
+   222908
+  ],
+  "jp": "箱の中から見た同級生の裏面",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_56b7",
+  "box": "scene",
+  "ptr": [
+   222916
+  ],
+  "jp": "チワと最初の鬼ごっこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_56d8",
+  "box": "scene",
+  "ptr": [
+   222924
+  ],
+  "jp": "チワとお買い物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_56f3",
+  "box": "scene",
+  "ptr": [
+   222932
+  ],
+  "jp": "チワと語らい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_570c",
+  "box": "scene",
+  "ptr": [
+   222940
+  ],
+  "jp": "チワとイタズラ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5727",
+  "box": "scene",
+  "ptr": [
+   222948
+  ],
+  "jp": "チワと夕方の帰り道",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5746",
+  "box": "scene",
+  "ptr": [
+   222956
+  ],
+  "jp": "チワとお弁当",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_575f",
+  "box": "scene",
+  "ptr": [
+   222964
+  ],
+  "jp": "チワとメール",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5778",
+  "box": "scene",
+  "ptr": [
+   222972
+  ],
+  "jp": "チワと嫉妬の炎",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5793",
+  "box": "scene",
+  "ptr": [
+   222980
+  ],
+  "jp": "チワと暴走",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_57ac",
+  "box": "scene",
+  "ptr": [
+   222988
+  ],
+  "jp": "チワと最後の鬼ごっこ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_57d3",
+  "box": "scene",
+  "ptr": [
+   222996
+  ],
+  "jp": "チワと春樹とヘッドロック",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5800",
+  "box": "scene",
+  "ptr": [
+   223004
+  ],
+  "jp": "ペットと飼い主",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5821",
+  "box": "scene",
+  "ptr": [
+   223012
+  ],
+  "jp": "クリアおめでと！！",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "def_5842",
+  "box": "scene",
+  "ptr": [
+   223020,
+   223028
+  ],
+  "jp": "シーン名を設定してくださいよ～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

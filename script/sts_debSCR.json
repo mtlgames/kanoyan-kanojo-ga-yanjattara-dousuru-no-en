@@ -1,0 +1,97 @@
+[
+ {
+  "id": "00050017_choice",
+  "box": "choice",
+  "ptr": [
+   124
+  ],
+  "lines": [
+   23
+  ],
+  "speaker": "",
+  "jp": "テストメニュー1",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0005001b_choice",
+  "box": "choice",
+  "ptr": [
+   138
+  ],
+  "lines": [
+   24
+  ],
+  "speaker": "",
+  "jp": "テストメニュー2",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0005001f_choice",
+  "box": "choice",
+  "ptr": [
+   152
+  ],
+  "lines": [
+   25
+  ],
+  "speaker": "",
+  "jp": "テストメニュー3",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00050023_choice",
+  "box": "choice",
+  "ptr": [
+   398
+  ],
+  "lines": [
+   45
+  ],
+  "speaker": "",
+  "jp": "相沢デバッグ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00050027_choice",
+  "box": "choice",
+  "ptr": [
+   412,
+   426,
+   440,
+   730,
+   744,
+   758,
+   772,
+   1062,
+   1076,
+   1090,
+   1104
+  ],
+  "lines": [
+   46,
+   47,
+   48,
+   70,
+   71,
+   72,
+   73,
+   96,
+   97,
+   98,
+   99
+  ],
+  "speaker": "",
+  "jp": "空き",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

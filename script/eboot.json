@@ -1,0 +1,483 @@
+[
+ {
+  "id": "elf_0d0a28",
+  "box": "save_info",
+  "slots": [
+   854568,
+   16
+  ],
+  "encoding": "utf8",
+  "jp": "かの☆やん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0a38",
+  "box": "save_info",
+  "slots": [
+   854584,
+   52
+  ],
+  "encoding": "utf8",
+  "jp": "-彼女がやんじゃったらどうするの？-",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0a6c",
+  "box": "save_info",
+  "slots": [
+   854636,
+   56
+  ],
+  "encoding": "utf8",
+  "jp": "-君とこの果てることない暗闇を- 体験版",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0aa4",
+  "box": "save_info",
+  "slots": [
+   854692,
+   24
+  ],
+  "encoding": "utf8",
+  "jp": "システムデータ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0abc",
+  "box": "save_info",
+  "slots": [
+   854716,
+   20
+  ],
+  "encoding": "utf8",
+  "jp": "スコアデータ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0ad0",
+  "box": "save_info",
+  "slots": [
+   854736,
+   20
+  ],
+  "encoding": "utf8",
+  "jp": "プレイデータ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0ae4",
+  "box": "save_info",
+  "slots": [
+   854756,
+   8
+  ],
+  "encoding": "utf8",
+  "jp": "日目",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0aec",
+  "box": "save_info",
+  "slots": [
+   854764,
+   12
+  ],
+  "encoding": "utf8",
+  "jp": "日曜日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0af8",
+  "box": "save_info",
+  "slots": [
+   854776,
+   12
+  ],
+  "encoding": "utf8",
+  "jp": "月曜日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0b04",
+  "box": "save_info",
+  "slots": [
+   854788,
+   12
+  ],
+  "encoding": "utf8",
+  "jp": "火曜日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0b10",
+  "box": "save_info",
+  "slots": [
+   854800,
+   12
+  ],
+  "encoding": "utf8",
+  "jp": "水曜日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0b1c",
+  "box": "save_info",
+  "slots": [
+   854812,
+   12
+  ],
+  "encoding": "utf8",
+  "jp": "木曜日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0b28",
+  "box": "save_info",
+  "slots": [
+   854824,
+   12
+  ],
+  "encoding": "utf8",
+  "jp": "金曜日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0b34",
+  "box": "save_info",
+  "slots": [
+   854836,
+   12
+  ],
+  "encoding": "utf8",
+  "jp": "土曜日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0b40",
+  "box": "save_info",
+  "slots": [
+   854848,
+   100
+  ],
+  "encoding": "utf8",
+  "jp": "オプション設定、イベント既読情報などのデータが保存されております。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0ba4",
+  "box": "save_info",
+  "slots": [
+   854948,
+   80
+  ],
+  "encoding": "utf8",
+  "jp": "パズルモードの各マップの最短手が保存されております。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d0bf4",
+  "box": "save_info",
+  "slots": [
+   855028,
+   16
+  ],
+  "encoding": "utf8",
+  "jp": "プレイ時間",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d1e10",
+  "box": "stage_prompt",
+  "slots": [
+   859664,
+   32
+  ],
+  "encoding": "cp932",
+  "jp": "失敗！もう一度やり直しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d1e30",
+  "box": "stage_prompt",
+  "slots": [
+   859696,
+   40
+  ],
+  "encoding": "cp932",
+  "jp": "このステージを最初からやり直しますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d1e58",
+  "box": "stage_prompt",
+  "slots": [
+   859736,
+   72
+  ],
+  "encoding": "cp932",
+  "jp": "このステージは一度クリアしています。\\nこのステージをスキップしますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d1ea0",
+  "box": "stage_prompt",
+  "slots": [
+   859808,
+   32
+  ],
+  "encoding": "cp932",
+  "jp": "このステージをあきらめますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d3c20",
+  "box": "choice",
+  "slots": [
+   867360,
+   8
+  ],
+  "encoding": "sts",
+  "jp": "〈戻る〉",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d3c28",
+  "box": "name_format",
+  "slots": [
+   867368,
+   8
+  ],
+  "encoding": "cp932",
+  "jp": "【%s】",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6188",
+  "box": "stage_prompt",
+  "slots": [
+   876936,
+   48
+  ],
+  "encoding": "cp932",
+  "jp": "次のステージをプレイできるようになりました！",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d62c0",
+  "box": "save_prompt",
+  "slots": [
+   877248,
+   176
+  ],
+  "encoding": "cp932",
+  "jp": "新規セーブデータ作成をするには記録メディアの空き容量が不足しています。\\nこのゲームのセーブデータを作成するには空き容量があと%dKB以上必要です。\\nセーブデータの削除を行いますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d63c0",
+  "box": "save_prompt",
+  "slots": [
+   877504,
+   16
+  ],
+  "encoding": "cp932",
+  "jp": "新しいデータ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6a50",
+  "box": "tutorial_prompt",
+  "slots": [
+   879184,
+   88
+  ],
+  "encoding": "cp932",
+  "jp": "まだパズルゲームのチュートリアルをプレイしていません。\\nチュートリアルをプレイしますか？",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6cc0",
+  "box": "tutorial_menu",
+  "slots": [
+   879808,
+   28
+  ],
+  "encoding": "cp932",
+  "jp": "パズルのクリア条件について",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6cdc",
+  "box": "tutorial_menu",
+  "slots": [
+   879836,
+   20
+  ],
+  "encoding": "cp932",
+  "jp": "ワープドアについて",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6cf0",
+  "box": "tutorial_menu",
+  "slots": [
+   879856,
+   24
+  ],
+  "encoding": "cp932",
+  "jp": "３ターン変化壁について",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6d08",
+  "box": "tutorial_menu",
+  "slots": [
+   879880,
+   20
+  ],
+  "encoding": "cp932",
+  "jp": "壊せる壁について",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6d1c",
+  "box": "tutorial_menu",
+  "slots": [
+   879900,
+   16
+  ],
+  "encoding": "cp932",
+  "jp": "次のページへ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6d2c",
+  "box": "tutorial_menu",
+  "slots": [
+   879916,
+   20
+  ],
+  "encoding": "cp932",
+  "jp": "双子の壁について",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6d40",
+  "box": "tutorial_menu",
+  "slots": [
+   879936,
+   24
+  ],
+  "encoding": "cp932",
+  "jp": "方向転換マークについて",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6d58",
+  "box": "tutorial_menu",
+  "slots": [
+   879960,
+   28
+  ],
+  "encoding": "cp932",
+  "jp": "ジグザグに進んで敵をまこう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6d74",
+  "box": "tutorial_menu",
+  "slots": [
+   879988,
+   24
+  ],
+  "encoding": "cp932",
+  "jp": "四角く動いて敵をまこう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "elf_0d6d8c",
+  "box": "tutorial_menu",
+  "slots": [
+   880012,
+   32
+  ],
+  "encoding": "cp932",
+  "jp": "最短手ナビゲーションについて",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

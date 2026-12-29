@@ -1,0 +1,808 @@
+[
+ {
+  "id": "global_0001",
+  "box": "system",
+  "index": 1,
+  "slots": [
+   1,
+   18
+  ],
+  "jp": "テスト用文字列１\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0013",
+  "box": "system",
+  "index": 2,
+  "slots": [
+   19,
+   35
+  ],
+  "jp": "テスト用文字列２\\nテスト用文字列２\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0036",
+  "box": "system",
+  "index": 3,
+  "slots": [
+   54,
+   52
+  ],
+  "jp": "テスト用文字列３\\nテスト用文字列３\\nテスト用文字列３\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_006a",
+  "box": "system",
+  "index": 4,
+  "slots": [
+   106,
+   28
+  ],
+  "jp": "設定の変更を反映しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0086",
+  "box": "system",
+  "index": 5,
+  "slots": [
+   134,
+   61
+  ],
+  "jp": "セーブされていない情報が失われますが\\nタイトルへ戻りますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_00c3",
+  "box": "system",
+  "index": 6,
+  "slots": [
+   195,
+   26
+  ],
+  "jp": "クイックセーブしますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_00dd",
+  "box": "system",
+  "index": 7,
+  "slots": [
+   221,
+   26
+  ],
+  "jp": "クイックロードしますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_00f7",
+  "box": "system",
+  "index": 8,
+  "slots": [
+   247,
+   32
+  ],
+  "jp": "システムデータのセーブ中です。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0117",
+  "box": "system",
+  "index": 9,
+  "slots": [
+   279,
+   40
+  ],
+  "jp": "システムデータのセーブが終了しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_013f",
+  "box": "system",
+  "index": 10,
+  "slots": [
+   319,
+   40
+  ],
+  "jp": "システムデータのセーブに失敗しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0167",
+  "box": "system",
+  "index": 11,
+  "slots": [
+   359,
+   83
+  ],
+  "jp": "記録メディアの空き容量が不足しています。\\nセーブするには空き容量が%dＫＢ必要です。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_01ba",
+  "box": "system",
+  "index": 12,
+  "slots": [
+   442,
+   32
+  ],
+  "jp": "システムデータのロード中です。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_01da",
+  "box": "system",
+  "index": 13,
+  "slots": [
+   474,
+   40
+  ],
+  "jp": "システムデータのロードが終了しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0202",
+  "box": "system",
+  "index": 14,
+  "slots": [
+   514,
+   40
+  ],
+  "jp": "システムデータのロードに失敗しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_022a",
+  "box": "system",
+  "index": 15,
+  "slots": [
+   554,
+   32
+  ],
+  "jp": "システムデータが壊れています。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_024a",
+  "box": "system",
+  "index": 16,
+  "slots": [
+   586,
+   193
+  ],
+  "jp": "本ゲームではシステムデータのオートセーブを行います。\\nオートセーブ中はメモリースティック＃アクセスランプが\\n点滅しますので、その間は記録メディアを抜いたり、\\n本体の電源を切ったりしないで下さい。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_030b",
+  "box": "system",
+  "index": 17,
+  "slots": [
+   779,
+   38
+  ],
+  "jp": "記録メディアが差し込まれていません。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0331",
+  "box": "system",
+  "index": 18,
+  "slots": [
+   817,
+   40
+  ],
+  "jp": "システムデータのロードに失敗しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0359",
+  "box": "system",
+  "index": 19,
+  "slots": [
+   857,
+   134
+  ],
+  "jp": "システムデータのセーブ中にスリープモードに移行した為、\\nシステムデータのセーブに失敗しました。\\nシステムデータのセーブを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_03df",
+  "box": "system",
+  "index": 20,
+  "slots": [
+   991,
+   32
+  ],
+  "jp": "システムデータが存在しません。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_03ff",
+  "box": "system",
+  "index": 21,
+  "slots": [
+   1023,
+   34
+  ],
+  "jp": "セーブデータの削除を行いますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0421",
+  "box": "system",
+  "index": 22,
+  "slots": [
+   1057,
+   122
+  ],
+  "jp": "記録メディアの空き容量が不足しています。\\nセーブするには空き容量があと%dKB以上必要です。\\nセーブデータの削除を行いますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_049b",
+  "box": "system",
+  "index": 23,
+  "slots": [
+   1179,
+   40
+  ],
+  "jp": "システムデータのセーブを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_04c3",
+  "box": "system",
+  "index": 24,
+  "slots": [
+   1219,
+   40
+  ],
+  "jp": "システムデータのロードを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_04eb",
+  "box": "system",
+  "index": 25,
+  "slots": [
+   1259,
+   38
+  ],
+  "jp": "新規にシステムデータを作成しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0511",
+  "box": "system",
+  "index": 26,
+  "slots": [
+   1297,
+   34
+  ],
+  "jp": "記録メディアが引き抜かれました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0533",
+  "box": "system",
+  "index": 27,
+  "slots": [
+   1331,
+   40
+  ],
+  "jp": "記録メディアのアクセスに失敗しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_055b",
+  "box": "system",
+  "index": 28,
+  "slots": [
+   1371,
+   63
+  ],
+  "jp": "記録メディアを抜いたり、\\n本体の電源を切ったりしないで下さい。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_059a",
+  "box": "system",
+  "index": 29,
+  "slots": [
+   1434,
+   24
+  ],
+  "jp": "この行を削除しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_05b2",
+  "box": "system",
+  "index": 30,
+  "slots": [
+   1458,
+   71
+  ],
+  "jp": "記録メディアをチェックしています。\\n記録メディアを抜かないでください。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_05f9",
+  "box": "system",
+  "index": 31,
+  "slots": [
+   1529,
+   47
+  ],
+  "jp": "設定に変更がありました。\\n変更を反映しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0628",
+  "box": "system",
+  "index": 32,
+  "slots": [
+   1576,
+   69
+  ],
+  "jp": "編集内容に変更があります。\\n編集内容を保存してタイトルに戻りますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_066d",
+  "box": "system",
+  "index": 33,
+  "slots": [
+   1645,
+   24
+  ],
+  "jp": "タイトルに戻りますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0685",
+  "box": "system",
+  "index": 34,
+  "slots": [
+   1669,
+   63
+  ],
+  "jp": "以前のクイックセーブに上書きしますが\\nクイックセーブしますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_06c4",
+  "box": "system",
+  "index": 35,
+  "slots": [
+   1732,
+   38
+  ],
+  "jp": "システムデータの作成を中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_06ea",
+  "box": "system",
+  "index": 36,
+  "slots": [
+   1770,
+   48
+  ],
+  "jp": "システムデータはセーブ時に自動で作成されます。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_071a",
+  "box": "system",
+  "index": 37,
+  "slots": [
+   1818,
+   38
+  ],
+  "jp": "セーブデータがロックされていました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0740",
+  "box": "system",
+  "index": 38,
+  "slots": [
+   1856,
+   73
+  ],
+  "jp": "システムデータの変更がありました。\\nシステムデータのセーブを行いますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0789",
+  "box": "system",
+  "index": 39,
+  "slots": [
+   1929,
+   106
+  ],
+  "jp": "「君とこの果てることない暗闇を」の\\nクリアデータをチェックしています。\\n記録メディアを抜かないでください。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_07f3",
+  "box": "system",
+  "index": 40,
+  "slots": [
+   2035,
+   98
+  ],
+  "jp": "「死と絶望を乗り越えて」の\\nクリアデータをチェックしています。\\n記録メディアを抜かないでください。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0855",
+  "box": "system",
+  "index": 41,
+  "slots": [
+   2133,
+   65
+  ],
+  "jp": "クリアデータを読み込みました。\\n新たなキーワードが追加されます。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0896",
+  "box": "system",
+  "index": 42,
+  "slots": [
+   2198,
+   38
+  ],
+  "jp": "クリアデータが見つかりませんでした。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_08bc",
+  "box": "system",
+  "index": 43,
+  "slots": [
+   2236,
+   67
+  ],
+  "jp": "「君とこの果てることない暗闇を」の\\nクリアデータが破損しています。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_08ff",
+  "box": "system",
+  "index": 44,
+  "slots": [
+   2303,
+   59
+  ],
+  "jp": "「死と絶望を乗り越えて」の\\nクリアデータが破損しています。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_093a",
+  "box": "system",
+  "index": 45,
+  "slots": [
+   2362,
+   38
+  ],
+  "jp": "クリアデータのロードを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0960",
+  "box": "system",
+  "index": 46,
+  "slots": [
+   2400,
+   75
+  ],
+  "jp": "クリアデータのロードに失敗しました。\\nクリアデータのロードを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_09ab",
+  "box": "system",
+  "index": 47,
+  "slots": [
+   2475,
+   30
+  ],
+  "jp": "選択肢ジャンプを行いますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_09c9",
+  "box": "system",
+  "index": 48,
+  "slots": [
+   2505,
+   38
+  ],
+  "jp": "メニューにＲＵＬＥが追加されました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_09ef",
+  "box": "system",
+  "index": 49,
+  "slots": [
+   2543,
+   79
+  ],
+  "jp": "システムデータはオートセーブされますが\\nシステムデータのロードを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0a3e",
+  "box": "system",
+  "index": 50,
+  "slots": [
+   2622,
+   30
+  ],
+  "jp": "スコアデータのセーブ中です。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0a5c",
+  "box": "system",
+  "index": 51,
+  "slots": [
+   2652,
+   38
+  ],
+  "jp": "スコアデータのセーブが終了しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0a82",
+  "box": "system",
+  "index": 52,
+  "slots": [
+   2690,
+   38
+  ],
+  "jp": "スコアデータのセーブに失敗しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0aa8",
+  "box": "system",
+  "index": 53,
+  "slots": [
+   2728,
+   38
+  ],
+  "jp": "スコアデータのセーブを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0ace",
+  "box": "system",
+  "index": 54,
+  "slots": [
+   2766,
+   128
+  ],
+  "jp": "スコアデータのセーブ中にスリープモードに移行した為、\\nスコアデータのセーブに失敗しました。\\nスコアデータのセーブを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0b4e",
+  "box": "system",
+  "index": 55,
+  "slots": [
+   2894,
+   30
+  ],
+  "jp": "スコアデータのロード中です。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0b6c",
+  "box": "system",
+  "index": 56,
+  "slots": [
+   2924,
+   38
+  ],
+  "jp": "スコアデータのロードが終了しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0b92",
+  "box": "system",
+  "index": 57,
+  "slots": [
+   2962,
+   38
+  ],
+  "jp": "スコアデータのロードに失敗しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0bb8",
+  "box": "system",
+  "index": 58,
+  "slots": [
+   3000,
+   30
+  ],
+  "jp": "スコアデータが壊れています。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0bd6",
+  "box": "system",
+  "index": 59,
+  "slots": [
+   3030,
+   54
+  ],
+  "jp": "スコアデータはパズルをクリア時に自動で作成されます。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0c0c",
+  "box": "system",
+  "index": 60,
+  "slots": [
+   3084,
+   38
+  ],
+  "jp": "スコアデータのロードに失敗しました。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0c32",
+  "box": "system",
+  "index": 61,
+  "slots": [
+   3122,
+   30
+  ],
+  "jp": "スコアデータが存在しません。\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "global_0c50",
+  "box": "system",
+  "index": 62,
+  "slots": [
+   3152,
+   75
+  ],
+  "jp": "スコアデータはオートセーブされますが\\nスコアデータのロードを中止しますか？\\n",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

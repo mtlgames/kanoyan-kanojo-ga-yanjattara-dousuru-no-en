@@ -1,0 +1,1712 @@
+[
+ {
+  "id": "000b001a",
+  "box": "dialogue",
+  "ptr": [
+   402
+  ],
+  "lines": [
+   48
+  ],
+  "speaker": "夏海",
+  "jp": "「ちょっとハル! なに逃げてんの!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0020",
+  "box": "dialogue",
+  "ptr": [
+   432
+  ],
+  "lines": [
+   52
+  ],
+  "speaker": "春樹",
+  "jp": "「夏海、お前正気にもどったのか?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0026",
+  "box": "dialogue",
+  "ptr": [
+   502
+  ],
+  "lines": [
+   58
+  ],
+  "speaker": "夏海",
+  "jp": "「ん? 何のこと??」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b002a",
+  "box": "dialogue",
+  "ptr": [
+   532
+  ],
+  "lines": [
+   62
+  ],
+  "speaker": "春樹",
+  "jp": "「いや……分らないならそれでいいんだ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0031",
+  "box": "dialogue",
+  "ptr": [
+   602
+  ],
+  "lines": [
+   69
+  ],
+  "speaker": "夏海",
+  "jp": "「んじゃ、約束通り駅前のクレープ屋まで",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0039",
+  "box": "dialogue",
+  "ptr": [
+   612
+  ],
+  "lines": [
+   70
+  ],
+  "speaker": "夏海",
+  "jp": "レッツゴー!!!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b003d",
+  "box": "dialogue",
+  "ptr": [
+   682
+  ],
+  "lines": [
+   77
+  ],
+  "speaker": "夏海",
+  "jp": "「今日はハルの奢りだしねぇ～♪」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0044",
+  "box": "dialogue",
+  "ptr": [
+   712
+  ],
+  "lines": [
+   81
+  ],
+  "speaker": "春樹",
+  "jp": "「お、おい! そんなにひっぱらないでくれ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b004b",
+  "box": "dialogue",
+  "ptr": [
+   806
+  ],
+  "lines": [
+   91
+  ],
+  "speaker": "知輪",
+  "jp": "「ちょｰっとまったぁ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b004f",
+  "box": "dialogue",
+  "ptr": [
+   904
+  ],
+  "lines": [
+   101
+  ],
+  "speaker": "春樹",
+  "jp": "「うぉ、知輪!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0052",
+  "box": "dialogue",
+  "ptr": [
+   974
+  ],
+  "lines": [
+   108
+  ],
+  "speaker": "知輪",
+  "jp": "「そこの筋肉だるまぁ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0056",
+  "box": "dialogue",
+  "ptr": [
+   984
+  ],
+  "lines": [
+   109
+  ],
+  "speaker": "知輪",
+  "jp": "チワの先輩をどこにつれて行こうと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b005c",
+  "box": "dialogue",
+  "ptr": [
+   994
+  ],
+  "lines": [
+   110
+  ],
+  "speaker": "知輪",
+  "jp": "してるんですかぁ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b005f",
+  "box": "dialogue",
+  "ptr": [
+   1064
+  ],
+  "lines": [
+   117
+  ],
+  "speaker": "夏海",
+  "jp": "「筋肉だるま!? アタシが!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0065",
+  "box": "dialogue",
+  "ptr": [
+   1134
+  ],
+  "lines": [
+   124
+  ],
+  "speaker": "知輪",
+  "jp": "「先輩は私と部活に出るんです!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b006b",
+  "box": "dialogue",
+  "ptr": [
+   1144
+  ],
+  "lines": [
+   125
+  ],
+  "speaker": "知輪",
+  "jp": "んで、校内一のラブップル（ラブラブカップル）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0076",
+  "box": "dialogue",
+  "ptr": [
+   1154
+  ],
+  "lines": [
+   126
+  ],
+  "speaker": "知輪",
+  "jp": "として名をはせるんですっ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b007b",
+  "box": "dialogue",
+  "ptr": [
+   1248
+  ],
+  "lines": [
+   134
+  ],
+  "speaker": "知輪",
+  "jp": "「さぁそこどいてくださいっ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0080",
+  "box": "dialogue",
+  "ptr": [
+   1318
+  ],
+  "lines": [
+   141
+  ],
+  "speaker": "春樹",
+  "jp": "「いやいやいやその呼び方は",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0085",
+  "box": "dialogue",
+  "ptr": [
+   1328
+  ],
+  "lines": [
+   142
+  ],
+  "speaker": "春樹",
+  "jp": "激しく勘弁願いたいんだけど!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b008b",
+  "box": "dialogue",
+  "ptr": [
+   1398
+  ],
+  "lines": [
+   149
+  ],
+  "speaker": "知輪",
+  "jp": "「さぁさぁ先輩、チワとラッブラブに、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0092",
+  "box": "dialogue",
+  "ptr": [
+   1408
+  ],
+  "lines": [
+   150
+  ],
+  "speaker": "知輪",
+  "jp": "腕組みなんかしちゃったりして",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0097",
+  "box": "dialogue",
+  "ptr": [
+   1418
+  ],
+  "lines": [
+   151
+  ],
+  "speaker": "知輪",
+  "jp": "部活に行きまっしょうねぇ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b009c",
+  "box": "dialogue",
+  "ptr": [
+   1488
+  ],
+  "lines": [
+   158
+  ],
+  "speaker": "知輪",
+  "jp": "「みんなにみせびらかしちゃいましょう!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00a2",
+  "box": "dialogue",
+  "ptr": [
+   1498
+  ],
+  "lines": [
+   159
+  ],
+  "speaker": "知輪",
+  "jp": "にひひっ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00a4",
+  "box": "dialogue",
+  "ptr": [
+   1596
+  ],
+  "lines": [
+   168
+  ],
+  "speaker": "夏海",
+  "jp": "「あ、あんた、ちょっと!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00a8",
+  "box": "dialogue",
+  "ptr": [
+   1714
+  ],
+  "lines": [
+   179
+  ],
+  "speaker": "秋口",
+  "jp": "「ちょっと待って!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00ab",
+  "box": "dialogue",
+  "ptr": [
+   1868
+  ],
+  "lines": [
+   189
+  ],
+  "speaker": "知輪",
+  "jp": "「あん? ……誰よ?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00af",
+  "box": "dialogue",
+  "ptr": [
+   1966
+  ],
+  "lines": [
+   199
+  ],
+  "speaker": "夏海",
+  "jp": "「今度は秋口さん!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00b3",
+  "box": "dialogue",
+  "ptr": [
+   2036
+  ],
+  "lines": [
+   207
+  ],
+  "speaker": "秋口",
+  "jp": "「佐倉くんは、今から私と新作小説の",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00ba",
+  "box": "dialogue",
+  "ptr": [
+   2046
+  ],
+  "lines": [
+   208
+  ],
+  "speaker": "秋口",
+  "jp": "プロットを図書室で考えるの」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00c0",
+  "box": "dialogue",
+  "ptr": [
+   2198
+  ],
+  "lines": [
+   221
+  ],
+  "speaker": "秋口",
+  "jp": "「あなたみたいに頭の軽そうな子に",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00c5",
+  "box": "dialogue",
+  "ptr": [
+   2208
+  ],
+  "lines": [
+   222
+  ],
+  "speaker": "秋口",
+  "jp": "連れて行かれる筋合いはないんだよ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00cb",
+  "box": "dialogue",
+  "ptr": [
+   2384
+  ],
+  "lines": [
+   237
+  ],
+  "speaker": "知輪",
+  "jp": "「あ、頭が軽っ!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00cf",
+  "box": "dialogue",
+  "ptr": [
+   2510
+  ],
+  "lines": [
+   246
+  ],
+  "speaker": "秋口",
+  "jp": "「大体ね、佐倉くんも佐倉くんだよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00d6",
+  "box": "dialogue",
+  "ptr": [
+   2520
+  ],
+  "lines": [
+   247
+  ],
+  "speaker": "秋口",
+  "jp": "佐倉くんは私のファンなんだから」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00dc",
+  "box": "dialogue",
+  "ptr": [
+   2532
+  ],
+  "lines": [
+   249
+  ],
+  "speaker": "秋口",
+  "jp": "「ファンって事は下僕も同然。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00e2",
+  "box": "dialogue",
+  "ptr": [
+   2542
+  ],
+  "lines": [
+   250
+  ],
+  "speaker": "秋口",
+  "jp": "私以外の女の子といるなんて言語道断",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00e9",
+  "box": "dialogue",
+  "ptr": [
+   2552
+  ],
+  "lines": [
+   251
+  ],
+  "speaker": "秋口",
+  "jp": "有り得ないかな」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00ec",
+  "box": "dialogue",
+  "ptr": [
+   2582
+  ],
+  "lines": [
+   255
+  ],
+  "speaker": "春樹",
+  "jp": "「いやさすがにそれは理論が飛びすぎ……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00f4",
+  "box": "dialogue",
+  "ptr": [
+   2652
+  ],
+  "lines": [
+   263
+  ],
+  "speaker": "秋口",
+  "jp": "「貧乳ペタン子と食い意地が張った妖怪食っちゃ寝の",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b00fe",
+  "box": "dialogue",
+  "ptr": [
+   2662
+  ],
+  "lines": [
+   264
+  ],
+  "speaker": "秋口",
+  "jp": "部外者のお二人は引っ込んでてほしいかな。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0106",
+  "box": "dialogue",
+  "ptr": [
+   2672
+  ],
+  "lines": [
+   265
+  ],
+  "speaker": "秋口",
+  "jp": "さ、行こう佐倉くん」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b010a",
+  "box": "dialogue",
+  "ptr": [
+   2730
+  ],
+  "lines": [
+   272
+  ],
+  "speaker": "知輪",
+  "jp": "「ぺ、ペタっ!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b010e",
+  "box": "dialogue",
+  "ptr": [
+   2788
+  ],
+  "lines": [
+   278
+  ],
+  "speaker": "夏海",
+  "jp": "「食っちゃ!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0111",
+  "box": "dialogue",
+  "ptr": [
+   2858
+  ],
+  "lines": [
+   285
+  ],
+  "speaker": "秋口",
+  "jp": "「私ね、今度は実体験を元に",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0117",
+  "box": "dialogue",
+  "ptr": [
+   2868
+  ],
+  "lines": [
+   286
+  ],
+  "speaker": "秋口",
+  "jp": "恋愛小説を書こうかなと思ってるんだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b011e",
+  "box": "dialogue",
+  "ptr": [
+   2878
+  ],
+  "lines": [
+   287
+  ],
+  "speaker": "秋口",
+  "jp": "色々教えっこしようねっ佐倉くん」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0124",
+  "box": "dialogue",
+  "ptr": [
+   2948
+  ],
+  "lines": [
+   294
+  ],
+  "speaker": "秋口",
+  "jp": "「ふふふふふふふふふふふふふふふふふふふふ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b012a",
+  "box": "dialogue",
+  "ptr": [
+   3034
+  ],
+  "lines": [
+   315
+  ],
+  "speaker": "春樹",
+  "jp": "「あ、いでででで、秋口、それ耳、耳。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0131",
+  "box": "dialogue",
+  "ptr": [
+   3044
+  ],
+  "lines": [
+   316
+  ],
+  "speaker": "春樹",
+  "jp": "耳が千切れるぅｰ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0135",
+  "box": "dialogue",
+  "ptr": [
+   3102
+  ],
+  "lines": [
+   322
+  ],
+  "speaker": "夏海",
+  "jp": "「ちょっとちょっと!! ハルは前から",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b013b",
+  "box": "dialogue",
+  "ptr": [
+   3112
+  ],
+  "lines": [
+   323
+  ],
+  "speaker": "夏海",
+  "jp": "アタシとクレープ屋に行くって約束してたのよ!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0144",
+  "box": "dialogue",
+  "ptr": [
+   3170
+  ],
+  "lines": [
+   329
+  ],
+  "speaker": "知輪",
+  "jp": "「なぁに言っちゃってんですかっ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0149",
+  "box": "dialogue",
+  "ptr": [
+   3180
+  ],
+  "lines": [
+   330
+  ],
+  "speaker": "知輪",
+  "jp": "先輩はチワと一緒に部活にいくんです。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0150",
+  "box": "dialogue",
+  "ptr": [
+   3190
+  ],
+  "lines": [
+   331
+  ],
+  "speaker": "知輪",
+  "jp": "関係ない人らはすっ込んでてください!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0157",
+  "box": "dialogue",
+  "ptr": [
+   3248
+  ],
+  "lines": [
+   337
+  ],
+  "speaker": "秋口",
+  "jp": "「二人とも何なのかな?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b015b",
+  "box": "dialogue",
+  "ptr": [
+   3258
+  ],
+  "lines": [
+   338
+  ],
+  "speaker": "秋口",
+  "jp": "佐倉くんは私と図書室に行くの。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0161",
+  "box": "dialogue",
+  "ptr": [
+   3268
+  ],
+  "lines": [
+   339
+  ],
+  "speaker": "秋口",
+  "jp": "……邪魔しないで欲しいかな……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0168",
+  "box": "dialogue",
+  "ptr": [
+   3696
+  ],
+  "lines": [
+   373
+  ],
+  "speaker": "地",
+  "jp": "バチバチバチッ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b016c",
+  "box": "dialogue",
+  "ptr": [
+   3708
+  ],
+  "lines": [
+   375
+  ],
+  "speaker": "地",
+  "jp": "なっ、なにが起こってんだコレ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0172",
+  "box": "dialogue",
+  "ptr": [
+   3718
+  ],
+  "lines": [
+   376
+  ],
+  "speaker": "地",
+  "jp": "なんか火花が見えるYO!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0177",
+  "box": "dialogue",
+  "ptr": [
+   3730
+  ],
+  "lines": [
+   378
+  ],
+  "speaker": "地",
+  "jp": "というか、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0179",
+  "box": "dialogue",
+  "ptr": [
+   3740
+  ],
+  "lines": [
+   379
+  ],
+  "speaker": "地",
+  "jp": "お前ら全員ヤン状態のままじゃないか!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0180",
+  "box": "dialogue",
+  "ptr": [
+   3750
+  ],
+  "lines": [
+   380
+  ],
+  "speaker": "地",
+  "jp": "いろいろ怖すぎるっ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0184",
+  "box": "dialogue",
+  "ptr": [
+   3830
+  ],
+  "lines": [
+   391
+  ],
+  "speaker": "夏海",
+  "jp": "「静かに聞いてたら何なのよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0189",
+  "box": "dialogue",
+  "ptr": [
+   3840
+  ],
+  "lines": [
+   392
+  ],
+  "speaker": "夏海",
+  "jp": "大体、私とハルはあんたらとは",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b018e",
+  "box": "dialogue",
+  "ptr": [
+   3850
+  ],
+  "lines": [
+   393
+  ],
+  "speaker": "夏海",
+  "jp": "培ってきた時間が違うのよ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0193",
+  "box": "dialogue",
+  "ptr": [
+   3956
+  ],
+  "lines": [
+   401
+  ],
+  "speaker": "夏海",
+  "jp": "「それこそ、裸だって見せあった仲なのよぉ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b019a",
+  "box": "dialogue",
+  "ptr": [
+   4070
+  ],
+  "lines": [
+   410
+  ],
+  "speaker": "春樹",
+  "jp": "「ちょっ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b019c",
+  "box": "dialogue",
+  "ptr": [
+   4122
+  ],
+  "lines": [
+   415
+  ],
+  "speaker": "秋口",
+  "jp": "「はだか!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b019f",
+  "box": "dialogue",
+  "ptr": [
+   4180
+  ],
+  "lines": [
+   422
+  ],
+  "speaker": "春樹",
+  "jp": "「いやいやいやいやなにそのドヤ顔!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01a5",
+  "box": "dialogue",
+  "ptr": [
+   4190
+  ],
+  "lines": [
+   423
+  ],
+  "speaker": "春樹",
+  "jp": "小さい頃の話だからねそれ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01aa",
+  "box": "dialogue",
+  "ptr": [
+   4200
+  ],
+  "lines": [
+   424
+  ],
+  "speaker": "春樹",
+  "jp": "やめてなんかあらぬ疑いかけられそうだからぁ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01b1",
+  "box": "dialogue",
+  "ptr": [
+   4258
+  ],
+  "lines": [
+   435
+  ],
+  "speaker": "知輪",
+  "jp": "「はんッ! どっ、どうせ小さい頃とかの話でしょ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01b9",
+  "box": "dialogue",
+  "ptr": [
+   4268
+  ],
+  "lines": [
+   436
+  ],
+  "speaker": "知輪",
+  "jp": "そんなどｰでもいｰ時間が長いからって",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01c0",
+  "box": "dialogue",
+  "ptr": [
+   4278
+  ],
+  "lines": [
+   437
+  ],
+  "speaker": "知輪",
+  "jp": "なにか良いことでもあるんですかぁ?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01c6",
+  "box": "dialogue",
+  "ptr": [
+   4384
+  ],
+  "lines": [
+   446
+  ],
+  "speaker": "知輪",
+  "jp": "「私と先輩はですね、毎日屋上でそれはそれは",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01ce",
+  "box": "dialogue",
+  "ptr": [
+   4394
+  ],
+  "lines": [
+   447
+  ],
+  "speaker": "知輪",
+  "jp": "お互いねっとりじっくりたっぷり汗をかきつつ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01d5",
+  "box": "dialogue",
+  "ptr": [
+   4404
+  ],
+  "lines": [
+   448
+  ],
+  "speaker": "知輪",
+  "jp": "毎日逢瀬をくりかえしたんですよ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01db",
+  "box": "dialogue",
+  "ptr": [
+   4462
+  ],
+  "lines": [
+   453
+  ],
+  "speaker": "知輪",
+  "jp": "「ねｰ先輩! とっても楽しかったですよねぇぇ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01e3",
+  "box": "dialogue",
+  "ptr": [
+   4616
+  ],
+  "lines": [
+   464
+  ],
+  "speaker": "夏海",
+  "jp": "「ねっとり!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01e6",
+  "box": "dialogue",
+  "ptr": [
+   4646
+  ],
+  "lines": [
+   468
+  ],
+  "speaker": "春樹",
+  "jp": "「ねっとりじっくりたっぷりって人聞き悪い!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01ed",
+  "box": "dialogue",
+  "ptr": [
+   4656
+  ],
+  "lines": [
+   469
+  ],
+  "speaker": "春樹",
+  "jp": "屋上で汗かきつつ絵を描いてただけだぁ!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01f5",
+  "box": "dialogue",
+  "ptr": [
+   4714
+  ],
+  "lines": [
+   477
+  ],
+  "speaker": "秋口",
+  "jp": "「放課後といえば私だってそうだよ」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b01fc",
+  "box": "dialogue",
+  "ptr": [
+   4820
+  ],
+  "lines": [
+   485
+  ],
+  "speaker": "秋口",
+  "jp": "「佐倉くんは私の生んだ子どもを",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0202",
+  "box": "dialogue",
+  "ptr": [
+   4830
+  ],
+  "lines": [
+   486
+  ],
+  "speaker": "秋口",
+  "jp": "二人っきりで大切に愛でてくれたし」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0209",
+  "box": "dialogue",
+  "ptr": [
+   4984
+  ],
+  "lines": [
+   497
+  ],
+  "speaker": "知輪",
+  "jp": "「こっ、子どもぉ!?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b020d",
+  "box": "dialogue",
+  "ptr": [
+   5014
+  ],
+  "lines": [
+   501
+  ],
+  "speaker": "春樹",
+  "jp": "「いやもうそれ子どもって小説のことだよ! ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0214",
+  "box": "dialogue",
+  "ptr": [
+   5024
+  ],
+  "lines": [
+   502
+  ],
+  "speaker": "春樹",
+  "jp": "どこまで湾曲すんの!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0218",
+  "box": "dialogue",
+  "ptr": [
+   5150
+  ],
+  "lines": [
+   511
+  ],
+  "speaker": "地",
+  "jp": "やばい。なんかやばい。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b021c",
+  "box": "dialogue",
+  "ptr": [
+   5160
+  ],
+  "lines": [
+   512
+  ],
+  "speaker": "地",
+  "jp": "こいつら暴走しすぎだ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0220",
+  "box": "dialogue",
+  "ptr": [
+   5218
+  ],
+  "lines": [
+   518
+  ],
+  "speaker": "夏海",
+  "jp": "「まぁいいわ。とにかく行くわよハル」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0226",
+  "box": "dialogue",
+  "ptr": [
+   5276
+  ],
+  "lines": [
+   524
+  ],
+  "speaker": "秋口",
+  "jp": "「行こう、佐倉くん」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b022a",
+  "box": "dialogue",
+  "ptr": [
+   5334
+  ],
+  "lines": [
+   530
+  ],
+  "speaker": "知輪",
+  "jp": "「ほら、チワと行こっ、先輩!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0230",
+  "box": "dialogue",
+  "ptr": [
+   5364
+  ],
+  "lines": [
+   534
+  ],
+  "speaker": "春樹",
+  "jp": "「いや、あの、ちょっとまっ……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0235",
+  "box": "dialogue",
+  "ptr": [
+   5478
+  ],
+  "lines": [
+   544
+  ],
+  "speaker": "三人",
+  "jp": "「だれといっしょにいくの?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0239",
+  "box": "dialogue",
+  "ptr": [
+   5626
+  ],
+  "lines": [
+   556
+  ],
+  "speaker": "三人",
+  "jp": "「私と来なかったら……わかってるわよねぇ……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0241",
+  "box": "dialogue",
+  "ptr": [
+   5678
+  ],
+  "lines": [
+   563
+  ],
+  "speaker": "地",
+  "jp": "……",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0243",
+  "box": "dialogue",
+  "ptr": [
+   5708
+  ],
+  "lines": [
+   567
+  ],
+  "speaker": "春樹",
+  "jp": "「い……」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0245",
+  "box": "dialogue",
+  "ptr": [
+   5822
+  ],
+  "lines": [
+   576
+  ],
+  "speaker": "三人",
+  "jp": "「い?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0247",
+  "box": "dialogue",
+  "ptr": [
+   5852
+  ],
+  "lines": [
+   580
+  ],
+  "speaker": "春樹",
+  "jp": "「いっやぁああｰｰｰ!! もうやだぁｰ!!!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b024e",
+  "box": "dialogue",
+  "ptr": [
+   5994
+  ],
+  "lines": [
+   593
+  ],
+  "speaker": "三人",
+  "jp": "「あ、こらまてぇ!!!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0252",
+  "box": "dialogue",
+  "ptr": [
+   6136
+  ],
+  "lines": [
+   607
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「おｰおｰ、もてる男は辛いねぇ?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0257",
+  "box": "dialogue",
+  "ptr": [
+   6148
+  ],
+  "lines": [
+   609
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「ん? うらやましいって?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b025b",
+  "box": "dialogue",
+  "ptr": [
+   6160
+  ],
+  "lines": [
+   611
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「……ん～」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b025e",
+  "box": "dialogue",
+  "ptr": [
+   6218
+  ],
+  "lines": [
+   618
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「んじゃ、画面の前のアンタも",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0264",
+  "box": "dialogue",
+  "ptr": [
+   6228
+  ],
+  "lines": [
+   619
+  ],
+  "speaker": "ヤンデル",
+  "jp": "いっちょやってみる?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0267",
+  "box": "dialogue",
+  "ptr": [
+   6240
+  ],
+  "lines": [
+   621
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「これをかぶると、異性にモッテモテになれるよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b026f",
+  "box": "dialogue",
+  "ptr": [
+   6250
+  ],
+  "lines": [
+   622
+  ],
+  "speaker": "ヤンデル",
+  "jp": "ちょびっと好かれ過ぎちゃうのが難点だけどね!」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0278",
+  "box": "dialogue",
+  "ptr": [
+   6262
+  ],
+  "lines": [
+   624
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「やったねラッキーこの果報者!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b027e",
+  "box": "dialogue",
+  "ptr": [
+   6272
+  ],
+  "lines": [
+   625
+  ],
+  "speaker": "ヤンデル",
+  "jp": "……ん?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0280",
+  "box": "dialogue",
+  "ptr": [
+   6330
+  ],
+  "lines": [
+   631
+  ],
+  "speaker": "ヤンデル",
+  "jp": "「ちょっと、なに逃げてんの?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000b0285",
+  "box": "dialogue",
+  "ptr": [
+   6340
+  ],
+  "lines": [
+   632
+  ],
+  "speaker": "ヤンデル",
+  "jp": "遠慮すんなよほらいくよｰ?」",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

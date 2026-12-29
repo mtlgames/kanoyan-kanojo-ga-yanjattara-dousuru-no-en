@@ -1,0 +1,182 @@
+[
+ {
+  "id": "0002000e_choice",
+  "box": "choice",
+  "ptr": [
+   158
+  ],
+  "lines": [
+   31
+  ],
+  "speaker": "",
+  "jp": "順マップデバッグ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020013_choice",
+  "box": "choice",
+  "ptr": [
+   172
+  ],
+  "lines": [
+   32
+  ],
+  "speaker": "",
+  "jp": "指定マップデバッグ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020018_choice",
+  "box": "choice",
+  "ptr": [
+   186
+  ],
+  "lines": [
+   33
+  ],
+  "speaker": "",
+  "jp": "作成マップデバッグ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0002001d_choice",
+  "box": "choice",
+  "ptr": [
+   200
+  ],
+  "lines": [
+   34
+  ],
+  "speaker": "",
+  "jp": "次ページ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020020_choice",
+  "box": "choice",
+  "ptr": [
+   484
+  ],
+  "lines": [
+   58
+  ],
+  "speaker": "",
+  "jp": "ゾノデバッグ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020024_choice",
+  "box": "choice",
+  "ptr": [
+   498
+  ],
+  "lines": [
+   59
+  ],
+  "speaker": "",
+  "jp": "SCR用デバ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020027_choice",
+  "box": "choice",
+  "ptr": [
+   512
+  ],
+  "lines": [
+   60
+  ],
+  "speaker": "",
+  "jp": "BU一覧",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020029_choice",
+  "box": "choice",
+  "ptr": [
+   526
+  ],
+  "lines": [
+   61
+  ],
+  "speaker": "",
+  "jp": "シーン選択",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0002002e",
+  "box": "dialogue",
+  "ptr": [
+   860
+  ],
+  "lines": [
+   90
+  ],
+  "speaker": "地",
+  "jp": "まだない5",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020032",
+  "box": "dialogue",
+  "ptr": [
+   912
+  ],
+  "lines": [
+   96
+  ],
+  "speaker": "地",
+  "jp": "まだない6",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "00020036",
+  "box": "dialogue",
+  "ptr": [
+   964
+  ],
+  "lines": [
+   102
+  ],
+  "speaker": "地",
+  "jp": "まだない7",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "0002003a",
+  "box": "dialogue",
+  "ptr": [
+   1016
+  ],
+  "lines": [
+   108
+  ],
+  "speaker": "地",
+  "jp": "まだない8",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]

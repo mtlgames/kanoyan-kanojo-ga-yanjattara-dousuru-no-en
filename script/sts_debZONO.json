@@ -1,0 +1,4914 @@
+[
+ {
+  "id": "000e0016_choice",
+  "box": "choice",
+  "ptr": [
+   264
+  ],
+  "lines": [
+   40
+  ],
+  "speaker": "",
+  "jp": "テストメニュー1",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e001a_choice",
+  "box": "choice",
+  "ptr": [
+   278
+  ],
+  "lines": [
+   41
+  ],
+  "speaker": "",
+  "jp": "テストメニュー2",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e001e_choice",
+  "box": "choice",
+  "ptr": [
+   292
+  ],
+  "lines": [
+   42
+  ],
+  "speaker": "",
+  "jp": "テストメニュー3",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0022_choice",
+  "box": "choice",
+  "ptr": [
+   306
+  ],
+  "lines": [
+   43
+  ],
+  "speaker": "",
+  "jp": "テストメニュー4",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0026_choice",
+  "box": "choice",
+  "ptr": [
+   320
+  ],
+  "lines": [
+   44
+  ],
+  "speaker": "",
+  "jp": "テストメニュー5",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e002a_choice",
+  "box": "choice",
+  "ptr": [
+   334
+  ],
+  "lines": [
+   45
+  ],
+  "speaker": "",
+  "jp": "テストメニュー6",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e002e_choice",
+  "box": "choice",
+  "ptr": [
+   712
+  ],
+  "lines": [
+   70
+  ],
+  "speaker": "",
+  "jp": "BUテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0031_choice",
+  "box": "choice",
+  "ptr": [
+   726
+  ],
+  "lines": [
+   71
+  ],
+  "speaker": "",
+  "jp": "選択肢テスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0035_choice",
+  "box": "choice",
+  "ptr": [
+   740
+  ],
+  "lines": [
+   72
+  ],
+  "speaker": "",
+  "jp": "KWテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0038_choice",
+  "box": "choice",
+  "ptr": [
+   754
+  ],
+  "lines": [
+   73
+  ],
+  "speaker": "",
+  "jp": "BUベタテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e003c_choice",
+  "box": "choice",
+  "ptr": [
+   768
+  ],
+  "lines": [
+   74
+  ],
+  "speaker": "",
+  "jp": "バックログテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0041_choice",
+  "box": "choice",
+  "ptr": [
+   782
+  ],
+  "lines": [
+   75
+  ],
+  "speaker": "",
+  "jp": "トゥルー設定",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0045_choice",
+  "box": "choice",
+  "ptr": [
+   1144
+  ],
+  "lines": [
+   107
+  ],
+  "speaker": "",
+  "jp": "移動テスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0048_choice",
+  "box": "choice",
+  "ptr": [
+   1158
+  ],
+  "lines": [
+   108
+  ],
+  "speaker": "",
+  "jp": "アイテムテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e004c_choice",
+  "box": "choice",
+  "ptr": [
+   1172
+  ],
+  "lines": [
+   109
+  ],
+  "speaker": "",
+  "jp": "移動人物設定テスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0051_choice",
+  "box": "choice",
+  "ptr": [
+   1186
+  ],
+  "lines": [
+   110
+  ],
+  "speaker": "",
+  "jp": "投票アニメテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0056_choice",
+  "box": "choice",
+  "ptr": [
+   1200
+  ],
+  "lines": [
+   111
+  ],
+  "speaker": "",
+  "jp": "プロフィールテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e005b_choice",
+  "box": "choice",
+  "ptr": [
+   1214
+  ],
+  "lines": [
+   112
+  ],
+  "speaker": "",
+  "jp": "おっきいBUテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e005f_choice",
+  "box": "choice",
+  "ptr": [
+   1576
+  ],
+  "lines": [
+   155
+  ],
+  "speaker": "",
+  "jp": "シーン名設定テスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0064_choice",
+  "box": "choice",
+  "ptr": [
+   1590
+  ],
+  "lines": [
+   156
+  ],
+  "speaker": "",
+  "jp": "BGMテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0067_choice",
+  "box": "choice",
+  "ptr": [
+   1604
+  ],
+  "lines": [
+   157
+  ],
+  "speaker": "",
+  "jp": "イベントCGテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e006c_choice",
+  "box": "choice",
+  "ptr": [
+   1618
+  ],
+  "lines": [
+   158
+  ],
+  "speaker": "",
+  "jp": "ゲームオーバーテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0072_choice",
+  "box": "choice",
+  "ptr": [
+   1632
+  ],
+  "lines": [
+   159
+  ],
+  "speaker": "",
+  "jp": "キーワード残りテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0077_choice",
+  "box": "choice",
+  "ptr": [
+   1646
+  ],
+  "lines": [
+   160
+  ],
+  "speaker": "",
+  "jp": "キーワードキャンセル不可",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e007e_choice",
+  "box": "choice",
+  "ptr": [
+   2008
+  ],
+  "lines": [
+   190
+  ],
+  "speaker": "",
+  "jp": "BUむｰぶてすと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0081_choice",
+  "box": "choice",
+  "ptr": [
+   2022
+  ],
+  "lines": [
+   191
+  ],
+  "speaker": "",
+  "jp": "移動場所設定テスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0086_choice",
+  "box": "choice",
+  "ptr": [
+   2036
+  ],
+  "lines": [
+   192
+  ],
+  "speaker": "",
+  "jp": "閉じテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0089_choice",
+  "box": "choice",
+  "ptr": [
+   2050
+  ],
+  "lines": [
+   193
+  ],
+  "speaker": "",
+  "jp": "ルールオープンテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e008f_choice",
+  "box": "choice",
+  "ptr": [
+   2064
+  ],
+  "lines": [
+   194
+  ],
+  "speaker": "",
+  "jp": "ボイステスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0093_choice",
+  "box": "choice",
+  "ptr": [
+   2078
+  ],
+  "lines": [
+   195
+  ],
+  "speaker": "",
+  "jp": "EVベタテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0097_choice",
+  "box": "choice",
+  "ptr": [
+   2456
+  ],
+  "lines": [
+   222
+  ],
+  "speaker": "",
+  "jp": "KWあれこれテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e009b_choice",
+  "box": "choice",
+  "ptr": [
+   2470
+  ],
+  "lines": [
+   223
+  ],
+  "speaker": "",
+  "jp": "9行テスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e009e_choice",
+  "box": "choice",
+  "ptr": [
+   2484
+  ],
+  "lines": [
+   224
+  ],
+  "speaker": "",
+  "jp": "拡大テスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00a1_choice",
+  "box": "choice",
+  "ptr": [
+   2498
+  ],
+  "lines": [
+   225
+  ],
+  "speaker": "",
+  "jp": "段階フェードテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00a6_choice",
+  "box": "choice",
+  "ptr": [
+   2512,
+   2526,
+   2968,
+   2982,
+   2996,
+   3010,
+   3024,
+   3038
+  ],
+  "lines": [
+   226,
+   227,
+   259,
+   260,
+   261,
+   262,
+   263,
+   264
+  ],
+  "speaker": "",
+  "jp": "未実装",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00a8_choice",
+  "box": "choice",
+  "ptr": [
+   2746
+  ],
+  "lines": [
+   240
+  ],
+  "speaker": "",
+  "jp": "あｰｰｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00aa_choice",
+  "box": "choice",
+  "ptr": [
+   2760
+  ],
+  "lines": [
+   241
+  ],
+  "speaker": "",
+  "jp": "いｰｰｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00ac_choice",
+  "box": "choice",
+  "ptr": [
+   3426
+  ],
+  "lines": [
+   294
+  ],
+  "speaker": "",
+  "jp": "樫沢に従う",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00af_choice",
+  "box": "choice",
+  "ptr": [
+   3440
+  ],
+  "lines": [
+   295
+  ],
+  "speaker": "",
+  "jp": "信用できない",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00b2_error",
+  "box": "error",
+  "ptr": [
+   3552
+  ],
+  "lines": [
+   302
+  ],
+  "speaker": "",
+  "jp": "<switch_err> に分岐してきた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00b8_choice",
+  "box": "choice",
+  "ptr": [
+   3600
+  ],
+  "lines": [
+   306
+  ],
+  "speaker": "",
+  "jp": "うざい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00ba_choice",
+  "box": "choice",
+  "ptr": [
+   3614
+  ],
+  "lines": [
+   307
+  ],
+  "speaker": "",
+  "jp": "なにいってんの?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00bd_choice",
+  "box": "choice",
+  "ptr": [
+   3628
+  ],
+  "lines": [
+   308
+  ],
+  "speaker": "",
+  "jp": "空気読んで",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00c0_choice",
+  "box": "choice",
+  "ptr": [
+   3816
+  ],
+  "lines": [
+   321
+  ],
+  "speaker": "",
+  "jp": "うひゃｰ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00c2_choice",
+  "box": "choice",
+  "ptr": [
+   3830
+  ],
+  "lines": [
+   322
+  ],
+  "speaker": "",
+  "jp": "うひゃｰ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00c4_choice",
+  "box": "choice",
+  "ptr": [
+   3844
+  ],
+  "lines": [
+   323
+  ],
+  "speaker": "",
+  "jp": "うひゃｰ!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00c6_choice",
+  "box": "choice",
+  "ptr": [
+   3858
+  ],
+  "lines": [
+   324
+  ],
+  "speaker": "",
+  "jp": "うひゃひゃひゃｰ!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00c9_choice",
+  "box": "choice",
+  "ptr": [
+   4090
+  ],
+  "lines": [
+   339
+  ],
+  "speaker": "",
+  "jp": "ん!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00ca_choice",
+  "box": "choice",
+  "ptr": [
+   4104
+  ],
+  "lines": [
+   340
+  ],
+  "speaker": "",
+  "jp": "んん?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00cb_choice",
+  "box": "choice",
+  "ptr": [
+   4118
+  ],
+  "lines": [
+   341
+  ],
+  "speaker": "",
+  "jp": "んんんw",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00cd_choice",
+  "box": "choice",
+  "ptr": [
+   4132
+  ],
+  "lines": [
+   342
+  ],
+  "speaker": "",
+  "jp": "んんんん＞＜",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00d0_choice",
+  "box": "choice",
+  "ptr": [
+   4146
+  ],
+  "lines": [
+   343
+  ],
+  "speaker": "",
+  "jp": "んんんんん^^",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00d2_choice",
+  "box": "choice",
+  "ptr": [
+   4422
+  ],
+  "lines": [
+   360
+  ],
+  "speaker": "",
+  "jp": "35歳",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00d4_choice",
+  "box": "choice",
+  "ptr": [
+   4436
+  ],
+  "lines": [
+   361
+  ],
+  "speaker": "",
+  "jp": "18歳",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00d6_choice",
+  "box": "choice",
+  "ptr": [
+   4450
+  ],
+  "lines": [
+   362
+  ],
+  "speaker": "",
+  "jp": "43歳",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00d8_choice",
+  "box": "choice",
+  "ptr": [
+   4464
+  ],
+  "lines": [
+   363
+  ],
+  "speaker": "",
+  "jp": "彼氏いないでしょ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00dc_choice",
+  "box": "choice",
+  "ptr": [
+   4478
+  ],
+  "lines": [
+   364
+  ],
+  "speaker": "",
+  "jp": "もてないでしょ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00df_choice",
+  "box": "choice",
+  "ptr": [
+   4492
+  ],
+  "lines": [
+   365
+  ],
+  "speaker": "",
+  "jp": "ジャックさんとはどういう関係?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00fd",
+  "box": "dialogue",
+  "ptr": [
+   5182,
+   5194,
+   5216
+  ],
+  "lines": [
+   852,
+   854,
+   857
+  ],
+  "speaker": "カナえもん",
+  "jp": "123456789012345678901234",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0104",
+  "box": "dialogue",
+  "ptr": [
+   5204,
+   5226
+  ],
+  "lines": [
+   855,
+   858
+  ],
+  "speaker": "カナえもん",
+  "jp": "これくらいの文字数が最大になるっぽいんですけども",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e010d",
+  "box": "dialogue",
+  "ptr": [
+   5236
+  ],
+  "lines": [
+   859
+  ],
+  "speaker": "カナえもん",
+  "jp": "どんな感じになっていますでしょうかねぇぇぇぇぇ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0115",
+  "box": "dialogue",
+  "ptr": [
+   5248
+  ],
+  "lines": [
+   861
+  ],
+  "speaker": "カナえもん",
+  "jp": "ひとよひとよにひとみごろ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0119",
+  "box": "dialogue",
+  "ptr": [
+   5260
+  ],
+  "lines": [
+   863
+  ],
+  "speaker": "カナえもん",
+  "jp": "0.141421356",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e011c",
+  "box": "dialogue",
+  "ptr": [
+   5270
+  ],
+  "lines": [
+   864
+  ],
+  "speaker": "カナえもん",
+  "jp": "ひとなみにおごれや",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e011f",
+  "box": "dialogue",
+  "ptr": [
+   5282
+  ],
+  "lines": [
+   866
+  ],
+  "speaker": "カナえもん",
+  "jp": "0.17320508",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0122",
+  "box": "dialogue",
+  "ptr": [
+   5294
+  ],
+  "lines": [
+   868
+  ],
+  "speaker": "カナえもん",
+  "jp": "サイババ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0125",
+  "box": "dialogue",
+  "ptr": [
+   5306
+  ],
+  "lines": [
+   870
+  ],
+  "speaker": "カナえもん",
+  "jp": "ユリ・ゲラー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0129",
+  "box": "dialogue",
+  "ptr": [
+   5318
+  ],
+  "lines": [
+   872
+  ],
+  "speaker": "カナえもん",
+  "jp": "ミスター・マリック",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e012e",
+  "box": "dialogue",
+  "ptr": [
+   5348
+  ],
+  "lines": [
+   876
+  ],
+  "speaker": "地",
+  "jp": "おなかすいた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0130",
+  "box": "dialogue",
+  "ptr": [
+   5360
+  ],
+  "lines": [
+   878
+  ],
+  "speaker": "地",
+  "jp": "いいかげん、すき家もあきてきた。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0135",
+  "box": "dialogue",
+  "ptr": [
+   5370
+  ],
+  "lines": [
+   879
+  ],
+  "speaker": "地",
+  "jp": "今日は給料日",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0138",
+  "box": "dialogue",
+  "ptr": [
+   5382
+  ],
+  "lines": [
+   881
+  ],
+  "speaker": "地",
+  "jp": "銀行いかないと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e013b",
+  "box": "dialogue",
+  "ptr": [
+   5392
+  ],
+  "lines": [
+   882
+  ],
+  "speaker": "地",
+  "jp": "貯金しないと",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e013e",
+  "box": "dialogue",
+  "ptr": [
+   5404
+  ],
+  "lines": [
+   884
+  ],
+  "speaker": "地",
+  "jp": "昼飯はたぶんカレー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0142",
+  "box": "dialogue",
+  "ptr": [
+   5416
+  ],
+  "lines": [
+   886
+  ],
+  "speaker": "地",
+  "jp": "また太る",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0144",
+  "box": "dialogue",
+  "ptr": [
+   5428
+  ],
+  "lines": [
+   888
+  ],
+  "speaker": "地",
+  "jp": "太るとき",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0146",
+  "box": "dialogue",
+  "ptr": [
+   5438
+  ],
+  "lines": [
+   889
+  ],
+  "speaker": "地",
+  "jp": "太れば",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0148",
+  "box": "dialogue",
+  "ptr": [
+   5448
+  ],
+  "lines": [
+   890
+  ],
+  "speaker": "地",
+  "jp": "太らない",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e014a",
+  "box": "dialogue",
+  "ptr": [
+   5478
+  ],
+  "lines": [
+   894
+  ],
+  "speaker": "地",
+  "jp": "しかしながら、クラシックダンジョンは面白い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0153",
+  "box": "dialogue",
+  "ptr": [
+   5490
+  ],
+  "lines": [
+   896
+  ],
+  "speaker": "地",
+  "jp": "絵心があれば…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0157",
+  "box": "dialogue",
+  "ptr": [
+   5500
+  ],
+  "lines": [
+   897
+  ],
+  "speaker": "地",
+  "jp": "もっと面白いのにね…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e015b",
+  "box": "dialogue",
+  "ptr": [
+   5512
+  ],
+  "lines": [
+   899
+  ],
+  "speaker": "地",
+  "jp": "絵心があったら、デザイナー目指してたよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0163",
+  "box": "dialogue",
+  "ptr": [
+   5524
+  ],
+  "lines": [
+   901
+  ],
+  "speaker": "地",
+  "jp": "まじでまじで。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0166",
+  "box": "dialogue",
+  "ptr": [
+   5536
+  ],
+  "lines": [
+   903
+  ],
+  "speaker": "地",
+  "jp": "あｰミリオン売りたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e016a",
+  "box": "dialogue",
+  "ptr": [
+   5548
+  ],
+  "lines": [
+   905
+  ],
+  "speaker": "地",
+  "jp": "ディレクターやってみたいけども",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0170",
+  "box": "dialogue",
+  "ptr": [
+   5558
+  ],
+  "lines": [
+   906
+  ],
+  "speaker": "地",
+  "jp": "向いてないだろうなｰちきしょう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0175",
+  "box": "dialogue",
+  "ptr": [
+   5570
+  ],
+  "lines": [
+   908
+  ],
+  "speaker": "地",
+  "jp": "ゆうじゅうふだｰん!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0179",
+  "box": "dialogue",
+  "ptr": [
+   5582
+  ],
+  "lines": [
+   910
+  ],
+  "speaker": "地",
+  "jp": "カラオケいきたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e017d",
+  "box": "dialogue",
+  "ptr": [
+   5594
+  ],
+  "lines": [
+   912
+  ],
+  "speaker": "地",
+  "jp": "腹からオモイっきり声を出す。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0183",
+  "box": "dialogue",
+  "ptr": [
+   5604
+  ],
+  "lines": [
+   913
+  ],
+  "speaker": "地",
+  "jp": "最高に気持ちが良い。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0188",
+  "box": "dialogue",
+  "ptr": [
+   5616
+  ],
+  "lines": [
+   915
+  ],
+  "speaker": "地",
+  "jp": "甘いもの食べたい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e018b",
+  "box": "dialogue",
+  "ptr": [
+   5626
+  ],
+  "lines": [
+   916
+  ],
+  "speaker": "地",
+  "jp": "プリンぷりん。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e018e",
+  "box": "dialogue",
+  "ptr": [
+   5638
+  ],
+  "lines": [
+   918
+  ],
+  "speaker": "地",
+  "jp": "カレープリン",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0192",
+  "box": "dialogue",
+  "ptr": [
+   5648
+  ],
+  "lines": [
+   919
+  ],
+  "speaker": "地",
+  "jp": "カレーカステラ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0196",
+  "box": "dialogue",
+  "ptr": [
+   5658
+  ],
+  "lines": [
+   920
+  ],
+  "speaker": "地",
+  "jp": "カレーシュークリーム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e019c",
+  "box": "dialogue",
+  "ptr": [
+   5670
+  ],
+  "lines": [
+   922
+  ],
+  "speaker": "地",
+  "jp": "探したらありそう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e019f",
+  "box": "dialogue",
+  "ptr": [
+   5682,
+   5692,
+   5702,
+   15936
+  ],
+  "lines": [
+   924,
+   925,
+   926,
+   2373
+  ],
+  "speaker": "地 / 美紀",
+  "jp": "うひゃｰ!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01a6",
+  "box": "dialogue",
+  "ptr": [
+   5788
+  ],
+  "lines": [
+   995
+  ],
+  "speaker": "樫沢",
+  "jp": "みなさん、全員、僕に投票してください",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01b1",
+  "box": "dialogue",
+  "ptr": [
+   5840
+  ],
+  "lines": [
+   1003
+  ],
+  "speaker": "樫沢",
+  "jp": "ご協力ありがとうございます。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01bb",
+  "box": "dialogue",
+  "ptr": [
+   5892
+  ],
+  "lines": [
+   1011
+  ],
+  "speaker": "樫沢",
+  "jp": "…まぁいいでしょう。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01c4",
+  "box": "dialogue",
+  "ptr": [
+   5944
+  ],
+  "lines": [
+   1021
+  ],
+  "speaker": "唯柚",
+  "jp": "あぅぅ……ぐすっ……お花ぁ……",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01ce",
+  "box": "dialogue",
+  "ptr": [
+   5996
+  ],
+  "lines": [
+   1029
+  ],
+  "speaker": "唯柚",
+  "jp": "ですよね…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01d4",
+  "box": "dialogue",
+  "ptr": [
+   6048
+  ],
+  "lines": [
+   1037
+  ],
+  "speaker": "唯柚",
+  "jp": "ですよね……",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01db",
+  "box": "dialogue",
+  "ptr": [
+   6100
+  ],
+  "lines": [
+   1047
+  ],
+  "speaker": "唯柚",
+  "jp": "ですよね………",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e00c0",
+  "box": "dialogue",
+  "ptr": [
+   6152,
+   7878,
+   9342,
+   12618
+  ],
+  "lines": [
+   1058,
+   1298,
+   1436,
+   1907
+  ],
+  "speaker": "美紀 / 地",
+  "jp": "うひゃｰ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01e7",
+  "box": "dialogue",
+  "ptr": [
+   6204
+  ],
+  "lines": [
+   1066
+  ],
+  "speaker": "美紀",
+  "jp": "マネしないでください",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01ef",
+  "box": "dialogue",
+  "ptr": [
+   6256
+  ],
+  "lines": [
+   1074
+  ],
+  "speaker": "美紀",
+  "jp": "うひゃｰですよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01f6",
+  "box": "dialogue",
+  "ptr": [
+   6308
+  ],
+  "lines": [
+   1084
+  ],
+  "speaker": "美紀",
+  "jp": "何驚いてるんですか",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e01fe",
+  "box": "dialogue",
+  "ptr": [
+   6360
+  ],
+  "lines": [
+   1092
+  ],
+  "speaker": "美紀",
+  "jp": "ふざけないでください",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0207",
+  "box": "dialogue",
+  "ptr": [
+   6412
+  ],
+  "lines": [
+   1103
+  ],
+  "speaker": "西野",
+  "jp": "ん、何だね?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e020a",
+  "box": "dialogue",
+  "ptr": [
+   6422
+  ],
+  "lines": [
+   1104
+  ],
+  "speaker": "西野",
+  "jp": "何か用かね?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0211",
+  "box": "dialogue",
+  "ptr": [
+   6474
+  ],
+  "lines": [
+   1112
+  ],
+  "speaker": "西野",
+  "jp": "ん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0216",
+  "box": "dialogue",
+  "ptr": [
+   6526
+  ],
+  "lines": [
+   1120
+  ],
+  "speaker": "西野",
+  "jp": "んん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e021b",
+  "box": "dialogue",
+  "ptr": [
+   6578
+  ],
+  "lines": [
+   1130
+  ],
+  "speaker": "西野",
+  "jp": "んんん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0220",
+  "box": "dialogue",
+  "ptr": [
+   6630
+  ],
+  "lines": [
+   1138
+  ],
+  "speaker": "西野",
+  "jp": "んんんん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0226",
+  "box": "dialogue",
+  "ptr": [
+   6682
+  ],
+  "lines": [
+   1146
+  ],
+  "speaker": "西野",
+  "jp": "んんんんん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e022d",
+  "box": "dialogue",
+  "ptr": [
+   6734
+  ],
+  "lines": [
+   1157
+  ],
+  "speaker": "薫",
+  "jp": "いくつに見える?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0234",
+  "box": "dialogue",
+  "ptr": [
+   6786
+  ],
+  "lines": [
+   1165
+  ],
+  "speaker": "薫",
+  "jp": "ひどい…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e023a",
+  "box": "dialogue",
+  "ptr": [
+   6838
+  ],
+  "lines": [
+   1173
+  ],
+  "speaker": "薫",
+  "jp": "そんなに若く見えますか?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0242",
+  "box": "dialogue",
+  "ptr": [
+   6890
+  ],
+  "lines": [
+   1183
+  ],
+  "speaker": "薫",
+  "jp": "……逮捕します。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e024a",
+  "box": "dialogue",
+  "ptr": [
+   6942
+  ],
+  "lines": [
+   1191
+  ],
+  "speaker": "薫",
+  "jp": "ほっといてください",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0251",
+  "box": "dialogue",
+  "ptr": [
+   6994
+  ],
+  "lines": [
+   1199
+  ],
+  "speaker": "薫",
+  "jp": "し、失礼ですね…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0259",
+  "box": "dialogue",
+  "ptr": [
+   7046
+  ],
+  "lines": [
+   1208
+  ],
+  "speaker": "薫",
+  "jp": "追うものと追われるもの…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e025d",
+  "box": "dialogue",
+  "ptr": [
+   7056
+  ],
+  "lines": [
+   1209
+  ],
+  "speaker": "薫",
+  "jp": "ですかね…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e025f",
+  "box": "dialogue",
+  "ptr": [
+   7160
+  ],
+  "lines": [
+   1225
+  ],
+  "speaker": "西野",
+  "jp": "ん、出とるのかね???",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0263",
+  "box": "dialogue",
+  "ptr": [
+   7230,
+   18410
+  ],
+  "lines": [
+   1232,
+   2726
+  ],
+  "speaker": "美紀",
+  "jp": "うひゃｰ!!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0265",
+  "box": "dialogue",
+  "ptr": [
+   7240
+  ],
+  "lines": [
+   1233
+  ],
+  "speaker": "美紀",
+  "jp": "うひゃｰ!!!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0268",
+  "box": "dialogue",
+  "ptr": [
+   7310,
+   8454
+  ],
+  "lines": [
+   1240,
+   1345
+  ],
+  "speaker": "ジャック / 唯柚",
+  "jp": "ふひゃひゃひゃひゃ!!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e026c",
+  "box": "dialogue",
+  "ptr": [
+   7320
+  ],
+  "lines": [
+   1241
+  ],
+  "speaker": "ジャック",
+  "jp": "ふひゃひゃひゃひゃ!!!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0270",
+  "box": "dialogue",
+  "ptr": [
+   7330
+  ],
+  "lines": [
+   1242
+  ],
+  "speaker": "ジャック",
+  "jp": "ふひゃひゃひゃひゃ!!!!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0274",
+  "box": "dialogue",
+  "ptr": [
+   7496
+  ],
+  "lines": [
+   1257
+  ],
+  "speaker": "薫",
+  "jp": "出てる???",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0276",
+  "box": "dialogue",
+  "ptr": [
+   7508
+  ],
+  "lines": [
+   1259
+  ],
+  "speaker": "薫",
+  "jp": "出てる!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0278",
+  "box": "dialogue",
+  "ptr": [
+   7518
+  ],
+  "lines": [
+   1260
+  ],
+  "speaker": "薫",
+  "jp": "出てるの!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e027a",
+  "box": "dialogue",
+  "ptr": [
+   7530
+  ],
+  "lines": [
+   1262
+  ],
+  "speaker": "薫",
+  "jp": "出てるのね…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e027d",
+  "box": "dialogue",
+  "ptr": [
+   7540
+  ],
+  "lines": [
+   1263
+  ],
+  "speaker": "薫",
+  "jp": "もういいわよ…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0280",
+  "box": "dialogue",
+  "ptr": [
+   7550
+  ],
+  "lines": [
+   1264
+  ],
+  "speaker": "薫",
+  "jp": "どうせ私なんか…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0283",
+  "box": "dialogue",
+  "ptr": [
+   7668
+  ],
+  "lines": [
+   1277
+  ],
+  "speaker": "昇",
+  "jp": "ここは…?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0285",
+  "box": "dialogue",
+  "ptr": [
+   7738
+  ],
+  "lines": [
+   1284
+  ],
+  "speaker": "香菜",
+  "jp": "どこ…?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0287",
+  "box": "dialogue",
+  "ptr": [
+   7808
+  ],
+  "lines": [
+   1291
+  ],
+  "speaker": "楓",
+  "jp": "私は…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0289",
+  "box": "dialogue",
+  "ptr": [
+   8112,
+   8142,
+   8172
+  ],
+  "lines": [
+   1313,
+   1317,
+   1321
+  ],
+  "speaker": "紅春 / 圭介 / 霞",
+  "jp": "…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e028a",
+  "box": "dialogue",
+  "ptr": [
+   8382
+  ],
+  "lines": [
+   1335
+  ],
+  "speaker": "樫沢",
+  "jp": "本日はお集まりいただき、ありがとうございます。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0292",
+  "box": "dialogue",
+  "ptr": [
+   8394
+  ],
+  "lines": [
+   1337
+  ],
+  "speaker": "樫沢",
+  "jp": "今日はみなさんに殺し合いをしていただきます。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0299",
+  "box": "dialogue",
+  "ptr": [
+   8424
+  ],
+  "lines": [
+   1341
+  ],
+  "speaker": "ジャック",
+  "jp": "ええ、そんな…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e029c",
+  "box": "dialogue",
+  "ptr": [
+   8464
+  ],
+  "lines": [
+   1346
+  ],
+  "speaker": "唯柚",
+  "jp": "お花お花お花!!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02a0",
+  "box": "dialogue",
+  "ptr": [
+   8494
+  ],
+  "lines": [
+   1350
+  ],
+  "speaker": "樫沢",
+  "jp": "ひどい有様だ…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02a4",
+  "box": "dialogue",
+  "ptr": [
+   8676
+  ],
+  "lines": [
+   1363
+  ],
+  "speaker": "つむじ",
+  "jp": "つむじと～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02a6",
+  "box": "dialogue",
+  "ptr": [
+   8706
+  ],
+  "lines": [
+   1367
+  ],
+  "speaker": "はるか",
+  "jp": "はるかの～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02a8",
+  "box": "dialogue",
+  "ptr": [
+   8736
+  ],
+  "lines": [
+   1371
+  ],
+  "speaker": "地",
+  "jp": "鉄人兵団!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02ab",
+  "box": "dialogue",
+  "ptr": [
+   8866
+  ],
+  "lines": [
+   1382
+  ],
+  "speaker": "昇",
+  "jp": "変わる～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02ad",
+  "box": "dialogue",
+  "ptr": [
+   8876
+  ],
+  "lines": [
+   1383
+  ],
+  "speaker": "昇",
+  "jp": "変～わ～る～よ～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02b1",
+  "box": "dialogue",
+  "ptr": [
+   8946
+  ],
+  "lines": [
+   1390
+  ],
+  "speaker": "昇",
+  "jp": "立ち絵～が変わる～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02b5",
+  "box": "dialogue",
+  "ptr": [
+   9016
+  ],
+  "lines": [
+   1397
+  ],
+  "speaker": "昇",
+  "jp": "よろ～こび～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02b8",
+  "box": "dialogue",
+  "ptr": [
+   9086
+  ],
+  "lines": [
+   1405
+  ],
+  "speaker": "昇",
+  "jp": "かなしみ～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02ba",
+  "box": "dialogue",
+  "ptr": [
+   9156
+  ],
+  "lines": [
+   1412
+  ],
+  "speaker": "昇",
+  "jp": "ふふふふふ～～ふ～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02be",
+  "box": "dialogue",
+  "ptr": [
+   9222,
+   21020
+  ],
+  "lines": [
+   1419,
+   3025
+  ],
+  "speaker": "地",
+  "jp": "終わり",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02c5",
+  "box": "dialogue",
+  "ptr": [
+   9482,
+   9706,
+   9930,
+   10154,
+   10378,
+   10602,
+   10826,
+   11050,
+   11274,
+   11498,
+   11722,
+   11946,
+   12170,
+   12394
+  ],
+  "lines": [
+   1455,
+   1487,
+   1519,
+   1551,
+   1583,
+   1615,
+   1647,
+   1679,
+   1711,
+   1743,
+   1775,
+   1807,
+   1839,
+   1871
+  ],
+  "speaker": "昇 / 香菜 / 楓 / 美紀 / 圭介 / 霞 / 紅春 / 唯柚 / つむじ / はるか / 樫沢 / 薫 / ジャック / 西野",
+  "jp": "なに?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e02cb",
+  "box": "dialogue",
+  "ptr": [
+   9534,
+   9758,
+   9982,
+   10206,
+   10430,
+   10654,
+   10878,
+   11102,
+   11326,
+   11550,
+   11774,
+   11998,
+   12222,
+   12446
+  ],
+  "lines": [
+   1465,
+   1497,
+   1529,
+   1561,
+   1593,
+   1625,
+   1657,
+   1689,
+   1721,
+   1753,
+   1785,
+   1817,
+   1849,
+   1881
+  ],
+  "speaker": "昇 / 香菜 / 楓 / 美紀 / 圭介 / 霞 / 紅春 / 唯柚 / つむじ / はるか / 樫沢 / 薫 / ジャック / 西野",
+  "jp": "終わり?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0368",
+  "box": "dialogue",
+  "ptr": [
+   12566
+  ],
+  "lines": [
+   1897
+  ],
+  "speaker": "地",
+  "jp": "殺人ゲーム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0375",
+  "box": "dialogue",
+  "ptr": [
+   12670
+  ],
+  "lines": [
+   1917
+  ],
+  "speaker": "地",
+  "jp": "ジャミング",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e037c",
+  "box": "dialogue",
+  "ptr": [
+   12722
+  ],
+  "lines": [
+   1927
+  ],
+  "speaker": "地",
+  "jp": "本がいっぱい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0383",
+  "box": "dialogue",
+  "ptr": [
+   12774
+  ],
+  "lines": [
+   1937
+  ],
+  "speaker": "地",
+  "jp": "王将でバイトしてました",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e038f",
+  "box": "dialogue",
+  "ptr": [
+   12826,
+   12888,
+   12950,
+   13012,
+   13074
+  ],
+  "lines": [
+   1947,
+   1958,
+   1969,
+   1980,
+   1991
+  ],
+  "speaker": "地",
+  "jp": "カテゴリ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0392",
+  "box": "dialogue",
+  "ptr": [
+   12836
+  ],
+  "lines": [
+   1948
+  ],
+  "speaker": "地",
+  "jp": "ゲーム",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e039a",
+  "box": "dialogue",
+  "ptr": [
+   12898
+  ],
+  "lines": [
+   1959
+  ],
+  "speaker": "地",
+  "jp": "話題",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03a2",
+  "box": "dialogue",
+  "ptr": [
+   12960
+  ],
+  "lines": [
+   1970
+  ],
+  "speaker": "地",
+  "jp": "場所",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03aa",
+  "box": "dialogue",
+  "ptr": [
+   13022
+  ],
+  "lines": [
+   1981
+  ],
+  "speaker": "地",
+  "jp": "人物",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03b2",
+  "box": "dialogue",
+  "ptr": [
+   13084,
+   13136
+  ],
+  "lines": [
+   1992,
+   2002
+  ],
+  "speaker": "地",
+  "jp": "その他",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03bd",
+  "box": "dialogue",
+  "ptr": [
+   13188
+  ],
+  "lines": [
+   2012
+  ],
+  "speaker": "地",
+  "jp": "キャンセルされましたね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03c2",
+  "box": "dialogue",
+  "ptr": [
+   13292
+  ],
+  "lines": [
+   2028
+  ],
+  "speaker": "はるか",
+  "jp": "おなかすいた…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03c5",
+  "box": "dialogue",
+  "ptr": [
+   13348
+  ],
+  "lines": [
+   2037
+  ],
+  "speaker": "はるか",
+  "jp": "あ、クッキー",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03c8",
+  "box": "dialogue",
+  "ptr": [
+   13378
+  ],
+  "lines": [
+   2042
+  ],
+  "speaker": "はるか",
+  "jp": "眠い…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03ca",
+  "box": "dialogue",
+  "ptr": [
+   13434
+  ],
+  "lines": [
+   2049
+  ],
+  "speaker": "はるか",
+  "jp": "気分リフレッシュ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03cf",
+  "box": "dialogue",
+  "ptr": [
+   13464
+  ],
+  "lines": [
+   2053
+  ],
+  "speaker": "はるか",
+  "jp": "お花なくしちゃった…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03d3",
+  "box": "dialogue",
+  "ptr": [
+   13520
+  ],
+  "lines": [
+   2060
+  ],
+  "speaker": "はるか",
+  "jp": "ありがとう…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03d6",
+  "box": "dialogue",
+  "ptr": [
+   13550
+  ],
+  "lines": [
+   2065
+  ],
+  "speaker": "はるか",
+  "jp": "火遊びがしたい年頃なの",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03db",
+  "box": "dialogue",
+  "ptr": [
+   13606
+  ],
+  "lines": [
+   2072
+  ],
+  "speaker": "はるか",
+  "jp": "ヒャッハー!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03de",
+  "box": "dialogue",
+  "ptr": [
+   13616
+  ],
+  "lines": [
+   2073
+  ],
+  "speaker": "はるか",
+  "jp": "汚物は消毒だｰ!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03e2",
+  "box": "dialogue",
+  "ptr": [
+   13646
+  ],
+  "lines": [
+   2077
+  ],
+  "speaker": "はるか",
+  "jp": "電話貸してください。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03e6",
+  "box": "dialogue",
+  "ptr": [
+   13702
+  ],
+  "lines": [
+   2084
+  ],
+  "speaker": "はるか",
+  "jp": "もしもし",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03e8",
+  "box": "dialogue",
+  "ptr": [
+   13732
+  ],
+  "lines": [
+   2088
+  ],
+  "speaker": "はるか",
+  "jp": "お金ほしいよう…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03eb",
+  "box": "dialogue",
+  "ptr": [
+   13788
+  ],
+  "lines": [
+   2095
+  ],
+  "speaker": "はるか",
+  "jp": "ま、二束三文にはなるか…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03f0",
+  "box": "dialogue",
+  "ptr": [
+   13818
+  ],
+  "lines": [
+   2099
+  ],
+  "speaker": "はるか",
+  "jp": "今何時?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03f2",
+  "box": "dialogue",
+  "ptr": [
+   13874
+  ],
+  "lines": [
+   2106
+  ],
+  "speaker": "はるか",
+  "jp": "ふｰん",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03f3",
+  "box": "dialogue",
+  "ptr": [
+   13904
+  ],
+  "lines": [
+   2110
+  ],
+  "speaker": "はるか",
+  "jp": "あｰ、腹減ったなぁ…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03f7",
+  "box": "dialogue",
+  "ptr": [
+   13960
+  ],
+  "lines": [
+   2117
+  ],
+  "speaker": "はるか",
+  "jp": "たりねえよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03f9",
+  "box": "dialogue",
+  "ptr": [
+   13990
+  ],
+  "lines": [
+   2121
+  ],
+  "speaker": "はるか",
+  "jp": "もうめんどくさい･･･",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e03fd",
+  "box": "dialogue",
+  "ptr": [
+   14124
+  ],
+  "lines": [
+   2137
+  ],
+  "speaker": "はるか",
+  "jp": "以上。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0403",
+  "box": "dialogue",
+  "ptr": [
+   14306,
+   14488
+  ],
+  "lines": [
+   2160,
+   2182
+  ],
+  "speaker": "西野",
+  "jp": "やぁ、僕西野!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0406",
+  "box": "dialogue",
+  "ptr": [
+   14316,
+   14498
+  ],
+  "lines": [
+   2161,
+   2183
+  ],
+  "speaker": "西野",
+  "jp": "汚職議員だよ!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e040a",
+  "box": "dialogue",
+  "ptr": [
+   14528
+  ],
+  "lines": [
+   2187
+  ],
+  "speaker": "西野",
+  "jp": "今日は投票画面のテストに、",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0410",
+  "box": "dialogue",
+  "ptr": [
+   14538
+  ],
+  "lines": [
+   2188
+  ],
+  "speaker": "西野",
+  "jp": "来てくれてありがとう（^-^）",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0415",
+  "box": "dialogue",
+  "ptr": [
+   14568
+  ],
+  "lines": [
+   2192
+  ],
+  "speaker": "西野",
+  "jp": "じゃあ早速はじめるね!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0419",
+  "box": "dialogue",
+  "ptr": [
+   14598
+  ],
+  "lines": [
+   2197
+  ],
+  "speaker": "西野",
+  "jp": "投票画面が起動したよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e041e",
+  "box": "dialogue",
+  "ptr": [
+   14608
+  ],
+  "lines": [
+   2198
+  ],
+  "speaker": "西野",
+  "jp": "やったね!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0420",
+  "box": "dialogue",
+  "ptr": [
+   14648
+  ],
+  "lines": [
+   2204
+  ],
+  "speaker": "西野",
+  "jp": "腕輪を接続するんだって!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0425",
+  "box": "dialogue",
+  "ptr": [
+   14658
+  ],
+  "lines": [
+   2205
+  ],
+  "speaker": "西野",
+  "jp": "へｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0426",
+  "box": "dialogue",
+  "ptr": [
+   14698
+  ],
+  "lines": [
+   2211
+  ],
+  "speaker": "西野",
+  "jp": "役職が出てるよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e042a",
+  "box": "dialogue",
+  "ptr": [
+   14708
+  ],
+  "lines": [
+   2212
+  ],
+  "speaker": "西野",
+  "jp": "ちゃんと覚えておいてね!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e042e",
+  "box": "dialogue",
+  "ptr": [
+   14762
+  ],
+  "lines": [
+   2219
+  ],
+  "speaker": "西野",
+  "jp": "この中から誰かを選んで投票してね!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0434",
+  "box": "dialogue",
+  "ptr": [
+   14772
+  ],
+  "lines": [
+   2220
+  ],
+  "speaker": "西野",
+  "jp": "選ばれた人は死んじゃう可能性もあるから",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e043b",
+  "box": "dialogue",
+  "ptr": [
+   14782
+  ],
+  "lines": [
+   2221
+  ],
+  "speaker": "西野",
+  "jp": "慎重に考えてね!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e043f",
+  "box": "dialogue",
+  "ptr": [
+   14836,
+   15194
+  ],
+  "lines": [
+   2228,
+   2275
+  ],
+  "speaker": "西野",
+  "jp": "ええぇぇぇ!!??",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0442",
+  "box": "dialogue",
+  "ptr": [
+   14846
+  ],
+  "lines": [
+   2229
+  ],
+  "speaker": "西野",
+  "jp": "ぼ、ぼくに死んでほしいってこと!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0448",
+  "box": "dialogue",
+  "ptr": [
+   14900
+  ],
+  "lines": [
+   2236
+  ],
+  "speaker": "西野",
+  "jp": "集計中だから、ちょっと待ってね!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e044e",
+  "box": "dialogue",
+  "ptr": [
+   14910
+  ],
+  "lines": [
+   2237
+  ],
+  "speaker": "西野",
+  "jp": "それまで僕とお話しようよ!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0453",
+  "box": "dialogue",
+  "ptr": [
+   14964
+  ],
+  "lines": [
+   2244
+  ],
+  "speaker": "西野",
+  "jp": "探偵さんが、指名中だよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0458",
+  "box": "dialogue",
+  "ptr": [
+   14974
+  ],
+  "lines": [
+   2245
+  ],
+  "speaker": "西野",
+  "jp": "指名されたら、役職がバレチャウんだよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0460",
+  "box": "dialogue",
+  "ptr": [
+   14984
+  ],
+  "lines": [
+   2246
+  ],
+  "speaker": "西野",
+  "jp": "ドキドキしちゃうよね!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0465",
+  "box": "dialogue",
+  "ptr": [
+   15038
+  ],
+  "lines": [
+   2253
+  ],
+  "speaker": "西野",
+  "jp": "終わったよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0467",
+  "box": "dialogue",
+  "ptr": [
+   15048
+  ],
+  "lines": [
+   2254
+  ],
+  "speaker": "西野",
+  "jp": "お疲れ様!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e046a",
+  "box": "dialogue",
+  "ptr": [
+   15058
+  ],
+  "lines": [
+   2255
+  ],
+  "speaker": "西野",
+  "jp": "また来てね!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0471",
+  "box": "dialogue",
+  "ptr": [
+   15110
+  ],
+  "lines": [
+   2264
+  ],
+  "speaker": "西野",
+  "jp": "あ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0472",
+  "box": "dialogue",
+  "ptr": [
+   15140
+  ],
+  "lines": [
+   2268
+  ],
+  "speaker": "西野",
+  "jp": "探偵さんの結果も見てみようよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0478",
+  "box": "dialogue",
+  "ptr": [
+   15204
+  ],
+  "lines": [
+   2276
+  ],
+  "speaker": "西野",
+  "jp": "つむじくんが、シリアルキラーだったの!?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0480",
+  "box": "dialogue",
+  "ptr": [
+   15214
+  ],
+  "lines": [
+   2277
+  ],
+  "speaker": "西野",
+  "jp": "こわいねｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0482",
+  "box": "dialogue",
+  "ptr": [
+   15244
+  ],
+  "lines": [
+   2281
+  ],
+  "speaker": "西野",
+  "jp": "これでホントに終わりだよ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0487",
+  "box": "dialogue",
+  "ptr": [
+   15254
+  ],
+  "lines": [
+   2282
+  ],
+  "speaker": "西野",
+  "jp": "また遊んでね!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e048a",
+  "box": "dialogue",
+  "ptr": [
+   15394
+  ],
+  "lines": [
+   2302
+  ],
+  "speaker": "地",
+  "jp": "おっきいBUのテストだよｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e048f",
+  "box": "dialogue",
+  "ptr": [
+   15464
+  ],
+  "lines": [
+   2312
+  ],
+  "speaker": "昇",
+  "jp": "こんにちわ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0491",
+  "box": "dialogue",
+  "ptr": [
+   15534,
+   15674,
+   15814
+  ],
+  "lines": [
+   2322,
+   2339,
+   2357
+  ],
+  "speaker": "昇",
+  "jp": "お、おっきくなっちゃった･･･",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0495",
+  "box": "dialogue",
+  "ptr": [
+   15604
+  ],
+  "lines": [
+   2330
+  ],
+  "speaker": "昇",
+  "jp": "左です",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0497",
+  "box": "dialogue",
+  "ptr": [
+   15744
+  ],
+  "lines": [
+   2348
+  ],
+  "speaker": "昇",
+  "jp": "ライトです",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04a2",
+  "box": "dialogue",
+  "ptr": [
+   16044
+  ],
+  "lines": [
+   2390
+  ],
+  "speaker": "地",
+  "jp": "シーン名をプロローグにしてみたよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04b1",
+  "box": "dialogue",
+  "ptr": [
+   16096
+  ],
+  "lines": [
+   2401
+  ],
+  "speaker": "地",
+  "jp": "シーン名をエピローグにしてみたよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04b8",
+  "box": "dialogue",
+  "ptr": [
+   16148
+  ],
+  "lines": [
+   2411
+  ],
+  "speaker": "地",
+  "jp": "BGMテストだよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04bc",
+  "box": "dialogue",
+  "ptr": [
+   16190
+  ],
+  "lines": [
+   2418
+  ],
+  "speaker": "地",
+  "jp": "テスト1",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04be",
+  "box": "dialogue",
+  "ptr": [
+   16256
+  ],
+  "lines": [
+   2427
+  ],
+  "speaker": "地",
+  "jp": "テスト2",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04c0",
+  "box": "dialogue",
+  "ptr": [
+   16322
+  ],
+  "lines": [
+   2436
+  ],
+  "speaker": "地",
+  "jp": "テスト3",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04c2",
+  "box": "dialogue",
+  "ptr": [
+   16388
+  ],
+  "lines": [
+   2445
+  ],
+  "speaker": "地",
+  "jp": "テスト4",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04c4",
+  "box": "dialogue",
+  "ptr": [
+   16498
+  ],
+  "lines": [
+   2461
+  ],
+  "speaker": "昇",
+  "jp": "CG出てますか?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04c7",
+  "box": "dialogue",
+  "ptr": [
+   16562
+  ],
+  "lines": [
+   2470
+  ],
+  "speaker": "昇",
+  "jp": "CGどう?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04c9",
+  "box": "dialogue",
+  "ptr": [
+   16572,
+   16646
+  ],
+  "lines": [
+   2471,
+   2479
+  ],
+  "speaker": "昇",
+  "jp": "どうどう?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04cb",
+  "box": "dialogue",
+  "ptr": [
+   16636
+  ],
+  "lines": [
+   2478
+  ],
+  "speaker": "昇",
+  "jp": "差分だけど、どう?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04d3",
+  "box": "dialogue",
+  "ptr": [
+   16730
+  ],
+  "lines": [
+   2494
+  ],
+  "speaker": "地",
+  "jp": "キーワード聞けまへんで",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04dc",
+  "box": "dialogue",
+  "ptr": [
+   16782
+  ],
+  "lines": [
+   2504
+  ],
+  "speaker": "地",
+  "jp": "キーワード聞け末世",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04e1",
+  "box": "dialogue",
+  "ptr": [
+   16834
+  ],
+  "lines": [
+   2514
+  ],
+  "speaker": "地",
+  "jp": "ゲームオーバーになったらｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04e7",
+  "box": "dialogue",
+  "ptr": [
+   16864
+  ],
+  "lines": [
+   2518
+  ],
+  "speaker": "地",
+  "jp": "どうなるの～～～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04eb",
+  "box": "dialogue",
+  "ptr": [
+   16894
+  ],
+  "lines": [
+   2523
+  ],
+  "speaker": "地",
+  "jp": "こうなるの～～",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04ee",
+  "box": "dialogue",
+  "ptr": [
+   16932
+  ],
+  "lines": [
+   2530
+  ],
+  "speaker": "地",
+  "jp": "わかった??",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04f0",
+  "box": "dialogue",
+  "ptr": [
+   17024
+  ],
+  "lines": [
+   2543
+  ],
+  "speaker": "美紀",
+  "jp": "うひゃｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04f2",
+  "box": "dialogue",
+  "ptr": [
+   17090
+  ],
+  "lines": [
+   2550
+  ],
+  "speaker": "美紀",
+  "jp": "右にうひゃｰ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04f5",
+  "box": "dialogue",
+  "ptr": [
+   17156
+  ],
+  "lines": [
+   2557
+  ],
+  "speaker": "美紀",
+  "jp": "左にうひゃｰ!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04f8",
+  "box": "dialogue",
+  "ptr": [
+   17186
+  ],
+  "lines": [
+   2562
+  ],
+  "speaker": "美紀",
+  "jp": "う･･･",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e04fa",
+  "box": "dialogue",
+  "ptr": [
+   17252
+  ],
+  "lines": [
+   2569
+  ],
+  "speaker": "美紀",
+  "jp": "う･･･ひゃ･･･",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0504",
+  "box": "dialogue",
+  "ptr": [
+   17336
+  ],
+  "lines": [
+   2584
+  ],
+  "speaker": "地",
+  "jp": "オフィス跡",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e050c",
+  "box": "dialogue",
+  "ptr": [
+   17388
+  ],
+  "lines": [
+   2592
+  ],
+  "speaker": "地",
+  "jp": "書庫",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0515",
+  "box": "dialogue",
+  "ptr": [
+   17440
+  ],
+  "lines": [
+   2600
+  ],
+  "speaker": "地",
+  "jp": "投票ホール",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e051f",
+  "box": "dialogue",
+  "ptr": [
+   17492
+  ],
+  "lines": [
+   2608
+  ],
+  "speaker": "地",
+  "jp": "第1会議室",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0528",
+  "box": "dialogue",
+  "ptr": [
+   17544
+  ],
+  "lines": [
+   2616
+  ],
+  "speaker": "地",
+  "jp": "休憩所",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e052a",
+  "box": "dialogue",
+  "ptr": [
+   17596
+  ],
+  "lines": [
+   2626
+  ],
+  "speaker": "地",
+  "jp": "閉じないよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e052c",
+  "box": "dialogue",
+  "ptr": [
+   17626
+  ],
+  "lines": [
+   2631
+  ],
+  "speaker": "地",
+  "jp": "まだまだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e052e",
+  "box": "dialogue",
+  "ptr": [
+   17638
+  ],
+  "lines": [
+   2633
+  ],
+  "speaker": "地",
+  "jp": "閉じません",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0530",
+  "box": "dialogue",
+  "ptr": [
+   17650
+  ],
+  "lines": [
+   2635
+  ],
+  "speaker": "地",
+  "jp": "そろそろ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0532",
+  "box": "dialogue",
+  "ptr": [
+   17662
+  ],
+  "lines": [
+   2637
+  ],
+  "speaker": "地",
+  "jp": "我慢できなく･･･",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0536",
+  "box": "dialogue",
+  "ptr": [
+   17674
+  ],
+  "lines": [
+   2639
+  ],
+  "speaker": "地",
+  "jp": "閉じます",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0538",
+  "box": "dialogue",
+  "ptr": [
+   17716
+  ],
+  "lines": [
+   2646
+  ],
+  "speaker": "地",
+  "jp": "ちゃんと閉じた?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e053b",
+  "box": "dialogue",
+  "ptr": [
+   17746
+  ],
+  "lines": [
+   2651
+  ],
+  "speaker": "地",
+  "jp": "閉じたならいいよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e053e",
+  "box": "dialogue",
+  "ptr": [
+   17860
+  ],
+  "lines": [
+   2665
+  ],
+  "speaker": "香菜",
+  "jp": "メールが届いた",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0542",
+  "box": "dialogue",
+  "ptr": [
+   17954
+  ],
+  "lines": [
+   2678
+  ],
+  "speaker": "香菜",
+  "jp": "見れた?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0544_debug_number",
+  "box": "debug_number",
+  "ptr": [
+   18116,
+   18200,
+   18294,
+   18388,
+   18482,
+   18576,
+   18660,
+   18754,
+   18858,
+   18952,
+   19046,
+   19150,
+   19254,
+   19348
+  ],
+  "lines": [
+   2697,
+   2705,
+   2715,
+   2724,
+   2733,
+   2743,
+   2751,
+   2760,
+   2770,
+   2779,
+   2788,
+   2798,
+   2808,
+   2818
+  ],
+  "speaker": "",
+  "jp": "0000",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0546",
+  "box": "dialogue",
+  "ptr": [
+   18128
+  ],
+  "lines": [
+   2698
+  ],
+  "speaker": "昇",
+  "jp": "俺の名前は森崎昇",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e054a",
+  "box": "dialogue",
+  "ptr": [
+   18212
+  ],
+  "lines": [
+   2706
+  ],
+  "speaker": "香菜",
+  "jp": "私は福沢諭吉よ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e054e",
+  "box": "dialogue",
+  "ptr": [
+   18222
+  ],
+  "lines": [
+   2707
+  ],
+  "speaker": "香菜",
+  "jp": "ユッキーってよんでね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0553",
+  "box": "dialogue",
+  "ptr": [
+   18306
+  ],
+  "lines": [
+   2716
+  ],
+  "speaker": "楓",
+  "jp": "私は浅川楓。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0556",
+  "box": "dialogue",
+  "ptr": [
+   18316
+  ],
+  "lines": [
+   2717
+  ],
+  "speaker": "楓",
+  "jp": "で、こっちが…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0559",
+  "box": "dialogue",
+  "ptr": [
+   18400
+  ],
+  "lines": [
+   2725
+  ],
+  "speaker": "美紀",
+  "jp": "笹木っす! 美紀っす!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e055d",
+  "box": "dialogue",
+  "ptr": [
+   18494
+  ],
+  "lines": [
+   2734
+  ],
+  "speaker": "圭介",
+  "jp": "坂橋圭介です。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0561",
+  "box": "dialogue",
+  "ptr": [
+   18504
+  ],
+  "lines": [
+   2735
+  ],
+  "speaker": "圭介",
+  "jp": "で、こいつが･･･",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0564",
+  "box": "dialogue",
+  "ptr": [
+   18588
+  ],
+  "lines": [
+   2744
+  ],
+  "speaker": "霞",
+  "jp": "･･･み、三上霞です･･･。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0569",
+  "box": "dialogue",
+  "ptr": [
+   18672
+  ],
+  "lines": [
+   2752
+  ],
+  "speaker": "紅春",
+  "jp": "紅春です。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e056c",
+  "box": "dialogue",
+  "ptr": [
+   18682
+  ],
+  "lines": [
+   2753
+  ],
+  "speaker": "紅春",
+  "jp": "紅春ですってば。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0570",
+  "box": "dialogue",
+  "ptr": [
+   18766
+  ],
+  "lines": [
+   2761
+  ],
+  "speaker": "唯柚",
+  "jp": "脳みそお花畑。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0573",
+  "box": "dialogue",
+  "ptr": [
+   18776
+  ],
+  "lines": [
+   2762
+  ],
+  "speaker": "唯柚",
+  "jp": "高円寺唯柚です。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0577",
+  "box": "dialogue",
+  "ptr": [
+   18786
+  ],
+  "lines": [
+   2763
+  ],
+  "speaker": "唯柚",
+  "jp": "ウザくてごめｰんね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e057b",
+  "box": "dialogue",
+  "ptr": [
+   18870
+  ],
+  "lines": [
+   2771
+  ],
+  "speaker": "つむじ",
+  "jp": "体は子供、頭脳も子供!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0580",
+  "box": "dialogue",
+  "ptr": [
+   18880
+  ],
+  "lines": [
+   2772
+  ],
+  "speaker": "つむじ",
+  "jp": "こんにちわ、柏木つむじです。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0585",
+  "box": "dialogue",
+  "ptr": [
+   18964
+  ],
+  "lines": [
+   2780
+  ],
+  "speaker": "はるか",
+  "jp": "おにいちゃんなんて、別に好きじゃないんだから!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e058c",
+  "box": "dialogue",
+  "ptr": [
+   18974
+  ],
+  "lines": [
+   2781
+  ],
+  "speaker": "はるか",
+  "jp": "こんにちわ、柏木はるかです。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0591",
+  "box": "dialogue",
+  "ptr": [
+   19058
+  ],
+  "lines": [
+   2789
+  ],
+  "speaker": "樫沢",
+  "jp": "ムッツリスケベとよく言われます。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0598",
+  "box": "dialogue",
+  "ptr": [
+   19068
+  ],
+  "lines": [
+   2790
+  ],
+  "speaker": "樫沢",
+  "jp": "まあ事実なんですけどね。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e059d",
+  "box": "dialogue",
+  "ptr": [
+   19078
+  ],
+  "lines": [
+   2791
+  ],
+  "speaker": "樫沢",
+  "jp": "樫沢秀明でｰｰｰすすすすふふふｰんぬ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05a4",
+  "box": "dialogue",
+  "ptr": [
+   19162
+  ],
+  "lines": [
+   2799
+  ],
+  "speaker": "薫",
+  "jp": "あっという間に30歳。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05a8",
+  "box": "dialogue",
+  "ptr": [
+   19172
+  ],
+  "lines": [
+   2800
+  ],
+  "speaker": "薫",
+  "jp": "いきおくれたけど、毎日頑張ってます。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05ae",
+  "box": "dialogue",
+  "ptr": [
+   19182
+  ],
+  "lines": [
+   2801
+  ],
+  "speaker": "薫",
+  "jp": "わきが薫ですよ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05b1",
+  "box": "dialogue",
+  "ptr": [
+   19266
+  ],
+  "lines": [
+   2809
+  ],
+  "speaker": "ジャック",
+  "jp": "ふひゃひゃひゃひゃひゃ。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05b5",
+  "box": "dialogue",
+  "ptr": [
+   19276
+  ],
+  "lines": [
+   2810
+  ],
+  "speaker": "ジャック",
+  "jp": "今宮一郎と申します。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05b9",
+  "box": "dialogue",
+  "ptr": [
+   19360
+  ],
+  "lines": [
+   2819
+  ],
+  "speaker": "西野",
+  "jp": "こんにちわ!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05bb",
+  "box": "dialogue",
+  "ptr": [
+   19370
+  ],
+  "lines": [
+   2820
+  ],
+  "speaker": "西野",
+  "jp": "みんな大好き、西野だよ!!",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05c0",
+  "box": "dialogue",
+  "ptr": [
+   19588
+  ],
+  "lines": [
+   2842
+  ],
+  "speaker": "美紀",
+  "jp": "EVベタのテストうひゃｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05c5",
+  "box": "dialogue",
+  "ptr": [
+   19652
+  ],
+  "lines": [
+   2850
+  ],
+  "speaker": "美紀",
+  "jp": "EV出てる??",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05c8",
+  "box": "dialogue",
+  "ptr": [
+   19716
+  ],
+  "lines": [
+   2858
+  ],
+  "speaker": "美紀",
+  "jp": "ベタ出てる??",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05cb",
+  "box": "dialogue",
+  "ptr": [
+   19780
+  ],
+  "lines": [
+   2866
+  ],
+  "speaker": "美紀",
+  "jp": "ベタの色変わってｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05cf",
+  "box": "dialogue",
+  "ptr": [
+   19842
+  ],
+  "lines": [
+   2873
+  ],
+  "speaker": "美紀",
+  "jp": "EVクリアしてｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05d2",
+  "box": "dialogue",
+  "ptr": [
+   19894
+  ],
+  "lines": [
+   2880
+  ],
+  "speaker": "美紀",
+  "jp": "EVベタも消したよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05d6",
+  "box": "dialogue",
+  "ptr": [
+   20012
+  ],
+  "lines": [
+   2899
+  ],
+  "speaker": "地",
+  "jp": "ここでセーブしてみてよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05da",
+  "box": "dialogue",
+  "ptr": [
+   20022
+  ],
+  "lines": [
+   2900
+  ],
+  "speaker": "地",
+  "jp": "頼むから",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05dc",
+  "box": "dialogue",
+  "ptr": [
+   20032
+  ],
+  "lines": [
+   2901
+  ],
+  "speaker": "地",
+  "jp": "お願いだよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05de",
+  "box": "dialogue",
+  "ptr": [
+   20042
+  ],
+  "lines": [
+   2902
+  ],
+  "speaker": "地",
+  "jp": "9行って割りと長いね",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05e2",
+  "box": "dialogue",
+  "ptr": [
+   20052
+  ],
+  "lines": [
+   2903
+  ],
+  "speaker": "地",
+  "jp": "もう書くことないんだけど",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05e6",
+  "box": "dialogue",
+  "ptr": [
+   20064
+  ],
+  "lines": [
+   2905
+  ],
+  "speaker": "地",
+  "jp": "疲れた…",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05e8",
+  "box": "dialogue",
+  "ptr": [
+   20074
+  ],
+  "lines": [
+   2906
+  ],
+  "speaker": "地",
+  "jp": "6月からはしんどそうだ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05ec",
+  "box": "dialogue",
+  "ptr": [
+   20084
+  ],
+  "lines": [
+   2907
+  ],
+  "speaker": "地",
+  "jp": "おううう",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05ee",
+  "box": "dialogue",
+  "ptr": [
+   20114
+  ],
+  "lines": [
+   2912
+  ],
+  "speaker": "地",
+  "jp": "どうよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05f0",
+  "box": "dialogue",
+  "ptr": [
+   20124
+  ],
+  "lines": [
+   2913
+  ],
+  "speaker": "地",
+  "jp": "ロードしてみてどうよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05f4",
+  "box": "dialogue",
+  "ptr": [
+   20134
+  ],
+  "lines": [
+   2914
+  ],
+  "speaker": "地",
+  "jp": "ちゃんと出たかよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05f7",
+  "box": "dialogue",
+  "ptr": [
+   20144
+  ],
+  "lines": [
+   2915
+  ],
+  "speaker": "地",
+  "jp": "どうなんよ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05f9",
+  "box": "dialogue",
+  "ptr": [
+   20154
+  ],
+  "lines": [
+   2916
+  ],
+  "speaker": "地",
+  "jp": "おいおいおい",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05fb",
+  "box": "dialogue",
+  "ptr": [
+   20268
+  ],
+  "lines": [
+   2934
+  ],
+  "speaker": "美紀",
+  "jp": "でかいうひゃｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e05fe",
+  "box": "dialogue",
+  "ptr": [
+   20330
+  ],
+  "lines": [
+   2941
+  ],
+  "speaker": "美紀",
+  "jp": "どうなったうひゃｰ?",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0601",
+  "box": "dialogue",
+  "ptr": [
+   20432
+  ],
+  "lines": [
+   2951
+  ],
+  "speaker": "美紀",
+  "jp": "小さいお姉さまうひゃｰ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0605",
+  "box": "dialogue",
+  "ptr": [
+   20650
+  ],
+  "lines": [
+   2976
+  ],
+  "speaker": "地",
+  "jp": "段階フェードのテスト",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e060a",
+  "box": "dialogue",
+  "ptr": [
+   20708
+  ],
+  "lines": [
+   2983
+  ],
+  "speaker": "地",
+  "jp": "128",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0610",
+  "box": "dialogue",
+  "ptr": [
+   20788
+  ],
+  "lines": [
+   2996
+  ],
+  "speaker": "地",
+  "jp": "200",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0611",
+  "box": "dialogue",
+  "ptr": [
+   20846
+  ],
+  "lines": [
+   3003
+  ],
+  "speaker": "地",
+  "jp": "255",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0612",
+  "box": "dialogue",
+  "ptr": [
+   20904
+  ],
+  "lines": [
+   3010
+  ],
+  "speaker": "地",
+  "jp": "64",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0613",
+  "box": "dialogue",
+  "ptr": [
+   20962
+  ],
+  "lines": [
+   3017
+  ],
+  "speaker": "地",
+  "jp": "16",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e0614",
+  "box": "dialogue",
+  "ptr": [
+   21128
+  ],
+  "lines": [
+   3041
+  ],
+  "speaker": "西野",
+  "jp": "ん、チミ、まだ未実装じゃないか。",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ },
+ {
+  "id": "000e061a",
+  "box": "dialogue",
+  "ptr": [
+   21138
+  ],
+  "lines": [
+   3042
+  ],
+  "speaker": "西野",
+  "jp": "早くしたまえ",
+  "en": "",
+  "status": "new",
+  "notes": ""
+ }
+]
