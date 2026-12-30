@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 passed 2026-12-29 on the ISO with SHA-1 b7e9d5e2 (rebuilds are
+- **Phase:** 9. Release: playtesting, then `release.py --version 1.0`. Phase 8 passed 2026-12-29 on the ISO with SHA-1 b7e9d5e2 (rebuilds are
   byte-identical): 569 sheets reviewed by Codex, 5,986 of 6,024 strings shown, 38 waived.
   Phase 7 passed the same day and its review findings are fixed: `verify_build.py` follows every pointer and checks a logged ISO write
   list with `romdiff.py`, `check.py` builds a temporary ISO, the ELF and graphics come straight from the dump
@@ -64,8 +64,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Fixed on the way: pictures garbled at texture tile edges (`imy.py`), NATUMI/AKIGUTI/TIWA in Puzzle Mode (`EXFONT01`),
     three indented lines off centre, one tutorial grammar slip, a line that lost its object, one page break.
     Flags ruled ok, with reasons, are in `work/qa/verdicts/recheck_*.tsv`.
-- **Next:** phase 9. Write `tools/release.py` from the skill's `assets/release.py`, copy and fill
-  `playtester-brief.md`, playtest every chapter on the release candidate, 4 page screenshots, README. Any change to
+  - Phase 9 so far: `tools/release.py`, brief, READMEs and page screenshots are in. Prologue playtest clean
+    (`work/playtest/pt_prologue/report.md`). The SIGSEGV loop at 00000014 (PC 08858df0) comes from playing on after a
+    debug warp; the original ISO does it too (`work/crash/jp_chk_a.out`), so it is not our bug (`tools/debug/warp.py`).
+- **Next:** finish the playtests in `work/playtest/rc_natsumi`, `rc_akiguchi`, `rc_fuyuki` (all started from normal play:
+  episodes 1-5, then 6-10 with epilogue, bad ending and the shared epilogue), file and fix or rule each report line in
+  `docs/bugs.md`, then `release.py --version 1.0`. Any change to
   code, text or pictures needs the QA tours again (AGENTS.md); sheets whose pixels did not change keep their verdict.
   The Japanese twin of `common` stops 22 lines early (the original waits there), so its last sheets have no twin.
   A changed story line makes its chapter's verdict stale: rerun `batches.py chapters`, `qa_gate.py init`, `review.py story`.
