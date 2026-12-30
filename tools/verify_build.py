@@ -200,7 +200,25 @@ def main(fresh=False):
         layout.gate(text)
 
 
+def check_debug_off():
+    """Confirm build/kanoyan_en.iso ships the signed English EBOOT with no debug hooks compiled in."""
+    source, = check_rom.check()
+    target = build.BUILD / "kanoyan_en.iso"
+    extract.require(target.exists(), f"{target} not found")
+    docs = json.loads((extract.SCRIPT / "eboot.json").read_text(encoding="utf-8-sig"))
+    eboot = read(target)["/PSP_GAME/SYSDIR/EBOOT.BIN"]
+    extract.require(eboot.startswith(b"~PSP"), "EBOOT.BIN is not signed (~PSP)")
+    plain = engine.english(insert.fixed(extract.elf(), docs))
+    extract.require(eboot == insert.signed(plain), "EBOOT.BIN does not match the release English executable")
+    print("debug_off ok: signed release EBOOT.BIN matches engine.english() with no debug hooks")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--fresh", action="store_true", help="check a temporary build, not build/kanoyan_en.iso")
-    main(parser.parse_args().fresh)
+    parser.add_argument("--debug-off", action="store_true", help="verify EBOOT.BIN is the signed release binary")
+    args = parser.parse_args()
+    if args.debug_off:
+        check_debug_off()
+    else:
+        main(args.fresh)

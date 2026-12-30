@@ -147,3 +147,17 @@ def export(docs, source, path):
                     print(key, group, drawn(row["jp"]), drawn(row["en"]), sep="\t", file=out)
     extract.require(covered == budgets.keys(), f"unused groups: {budgets.keys() - covered}")
     print(f"{len(covered)} layouts. {skipped} internal or spacing-only IDs kept intact.")
+
+
+if __name__ == "__main__":
+    import json
+    import build
+    import check_rom
+
+    source, = check_rom.check()
+    docs = {p.stem: json.loads(p.read_text(encoding="utf-8-sig")) for p in extract.SCRIPT.glob("*.json")}
+    build.BUILD.mkdir(exist_ok=True)
+    text = build.BUILD / "text.tsv"
+    export(docs, source, text)
+    gate(text)
+    print(f"boxes ok: {text.relative_to(extract.ROOT).as_posix()}")

@@ -4,7 +4,7 @@ Unofficial English fan translation of **KanoYan: Kanojo ga Yanjattara Dousuru no
 PSP, NPJH-00125, System Prisma, 2012): the source text and tools that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
-no game data you can play; you need your own dump of the Japanese game.
+no game data you can play; you need your own unmodified dump of the Japanese game. Do not share pre-patched ISOs.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,13 +13,34 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue & story (all routes, epilogues, bad endings) | Translated |
+| Menus, tutorials, puzzle HUD, system prompts, save metadata | Translated |
+| Title screen, UI graphics, tutorial cards, XMB/save icons | Translated (the `かの☆やん` logo stays Japanese with the English subtitle "What If She Goes Yandere?") |
+| Credits roll (`STAFF00`) | Translated (usual Japanese name readings) |
+| Name entry | Not applicable (fixed protagonist, Haruki Sakura) |
+| Voiced lines | Original Japanese audio |
+| Unused developer diagnostics & inherited legacy tables | Left untouched (unreachable in gameplay; see `docs/jp_exceptions.tsv`) |
 
-Known issues: <none known / see [Issues](../../issues)>.
+## Base ISO & compatibility
+
+Apply the xdelta3 patch to an unmodified dump of the Japanese PSP release (NPJH-00125):
+
+- **File:** `KanoYan Kanojo ga Yanjattara Dousuru no.iso`
+- **Size:** 253,886,464 bytes
+- **CRC32:** `6809AB7D`
+- **MD5:** `b6fd2667716fccf215265b1ee15505a7`
+- **SHA-1:** `68cc9e5fbd6a8f41114422ee44afd711f49d153f`
+
+**Emulator tested:** PPSSPP only (headless PPSSPP QA fork `qa-4` with hardware-accurate settings, and windowed PPSSPP v2.0.2). Not yet tested on real PSP or PS Vita (Adrenaline) hardware.
+
+**Cold-boot note:** Always start the patched ISO from a cold boot (or an in-game save). Do not load savestates created on the Japanese ISO or an earlier patch version, as they retain old RAM pointers and textures.
+
+## Known issues
+
+- Tested in PPSSPP only; real PSP/Vita hardware and PSP XMB display (`PARAM.SFO`, `ICON0.PNG`, `PIC1.PNG`) are unverified on hardware.
+- Two lines keep the same wrong speaker nameplate as the original Japanese game (`000a01cb` narration under Fuyuki and `000a1fb6` Chiwa's line with no plate).
+- Staff roll credits use standard readings for staff names where no official English spelling is confirmed.
+- See [Issues](../../issues) for any player-reported bugs.
 
 ## What's here
 
@@ -52,6 +73,12 @@ python -X utf8 tools/check.py                          # lint, tests and a tempo
 python -X utf8 tools/verify_build.py                   # check build/kanoyan_en.iso
 ```
 
+## Credits
+
+- **Original game:** System Prisma (2012)
+- **Graphics font:** Nunito (SIL Open Font License 1.1; see `docs/fonts.md` and `fonts/Nunito-OFL.txt`)
+- **Translation & tools:** Minh-Nhat Ton-That (mtlgames) and contributors
+
 ## Support
 
 If you enjoy this translation, you can support my work on Ko-fi:
@@ -62,6 +89,6 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 Tools and English translation: MIT. The original Japanese text in `script/` is System Prisma's and is included only so
 the translation can be checked against it. The game is (c) 2012 System Prisma; this project is not affiliated with them.
-Do not share patched ISOs.
+Do not share pre-patched ISOs.
 
-The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
+The translation was made with extensive AI assistance (Claude by Anthropic, Codex by OpenAI, and Gemini by Google). Corrections are very welcome.
