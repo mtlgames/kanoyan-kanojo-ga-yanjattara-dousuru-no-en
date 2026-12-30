@@ -31,7 +31,7 @@ Apply the xdelta3 patch to an unmodified dump of the Japanese PSP release (NPJH-
 - **MD5:** `b6fd2667716fccf215265b1ee15505a7`
 - **SHA-1:** `68cc9e5fbd6a8f41114422ee44afd711f49d153f`
 
-**Emulator tested:** PPSSPP only (headless PPSSPP QA fork `qa-4` with hardware-accurate settings, and windowed PPSSPP v2.0.2). Not yet tested on real PSP or PS Vita (Adrenaline) hardware.
+**Emulator tested:** PPSSPP only (the headless QA fork `qa-4`). The normal windowed PPSSPP should behave the same, but was not tested. Not yet tested on real PSP or PS Vita (Adrenaline) hardware.
 
 **Cold-boot note:** Always start the patched ISO from a cold boot (or an in-game save). Do not load savestates created on the Japanese ISO or an earlier patch version, as they retain old RAM pointers and textures.
 

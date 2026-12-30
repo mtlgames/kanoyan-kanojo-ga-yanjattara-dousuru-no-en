@@ -30,8 +30,8 @@ xdelta3 -d -B 253886464 -s "KanoYan Kanojo ga Yanjattara Dousuru no.iso" KanoYan
 
 - **Cold boot:** Start the patched ISO from a cold boot (or an in-game save). Do not load savestates created on the
   Japanese ISO or an earlier patch version, as they hold stale RAM pointers and graphics.
-- **Emulator tested:** Tested in **PPSSPP only** (headless PPSSPP QA fork `qa-4` with hardware-accurate settings, and
-  windowed PPSSPP v2.0.2). Real PSP / PS Vita (Adrenaline) hardware has not been verified yet.
+- **Emulator tested:** Tested in **PPSSPP only** (a headless QA build). The normal windowed
+  PPSSPP should behave the same, but was not tested. Real PSP / PS Vita (Adrenaline) hardware has not been verified yet.
 
 ## Translation status
 
