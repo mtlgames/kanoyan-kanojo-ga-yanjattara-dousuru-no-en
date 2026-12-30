@@ -9,7 +9,7 @@ as your final message. If the write is refused, don't retry: keep going and retu
 - ROM (build under test), a session dir of your own, and a goal ("play until the first puzzle ends"). Optional:
   `--sav` (a stage save; preferred, it survives rebuilds) or `--state` to start near the scene. A savestate from an
   older build can show stale or garbled text: when the first screens of a `--state` start look wrong, say so
-  instead of filing them.
+  instead of filing them. Never start from a debug-warp state (`tools/debug/warp.py` says why): it crashes at the scene's end.
 - Turn budget (default 80 calls). Stop at the goal or the budget, whichever comes first.
 - Genre notes from this file's last section, and `glossary.md` for names.
 - `docs/bugs.md` if it exists: known bugs. Don't report an open one again; do report a ticked one that is back.

@@ -4,6 +4,10 @@ Examples:
     python -X utf8 tools/debug/warp.py --scene credits --out work/qa/warp_credits
     python -X utf8 tools/debug/warp.py --tob r1_t1_04.tob --label 知輪_エピローグ --out work/qa/warp_chiwa
     python -X utf8 tools/debug/warp.py --tob sts_deb.tob --pc 0x2 --out work/qa/warp_deb
+
+A warp jumps without the calls that fill the script's call stack (sp 0x60 = empty; New Game has 0x58-0x5b). Playing on
+past the scene's end returns through the empty stack and loops on SIGSEGV at 00000014, PC 08858df0, on the original ISO
+too. So never start a playtest from a warp state: use New Game or an in-game save.
 """
 import argparse
 import sys
