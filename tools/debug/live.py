@@ -90,10 +90,11 @@ class Session:
                 why = "choice"
             if why or still == 30:
                 return shots, why or "the same page for 30 presses"
-            line, shot = read(kanoyan.CSCENA_BACKLOG_CNT), self.run.shot(f"s{len(shots):03d}.png")
+            page = lambda: (read(kanoyan.CSCENA_BACKLOG_CNT), read(kanoyan.CSCENA_PC_W))  # the backlog count alone stalls later on
+            line, shot = page(), self.run.shot(f"s{len(shots):03d}.png")
             self.hold(6, {"circle"})
             self.hold(gap, set())
-            moved = read(kanoyan.CSCENA_BACKLOG_CNT) != line
+            moved = page() != line
             still = 0 if moved else still + 1
             if moved:  # the shot from before the press that turned the page shows it finished
                 shots.append(shot)

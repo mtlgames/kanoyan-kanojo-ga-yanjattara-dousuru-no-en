@@ -51,7 +51,8 @@ PNG in the same batch of tool calls as the command that makes it. Buttons for PS
   choosing it), a choice whose answer doesn't match the question.
 - Freezes, black screens, a cursor that doesn't move, input that does nothing.
 - Known original quirks (do not file): two lines have a wrong nameplate in the Japanese game too (one narration under
-  Fuyuki in Chiwa's route, one Chiwa line with no plate). Honorifics (`-san`, `-kun`, `-senpai`), `Onii-chan` / `Big Bro`,
+  Fuyuki in Chiwa's route, one Chiwa line with no plate); after a lost puzzle the bad ending opens on a red/green/blue
+  gradient; the turn count covers the middle of "CLEAR TURN". Honorifics (`-san`, `-kun`, `-senpai`), `Onii-chan` / `Big Bro`,
   straight quotes, `--` dashes, and the coined terms `Yanderu`, `Yan Zone`, `Yan Power`, `Love Shard` are intentional.
 
 ## Genre notes (KanoYan, PSP)
@@ -73,7 +74,9 @@ KanoYan is a Japanese visual novel combined with turn-based stealth grid puzzles
     cone (white/red tiles) and reach the green `EXIT` tile (or grab the Love Shard in story puzzles).
   - `circle`: Wait 1 turn in place.
   - `ltrigger` / `rtrigger`: check Enemy Sight.
-  - `triangle`: toggle Shortest Route hint.
+  - `triangle`: Shortest Route hint. Each press flashes only the NEXT tile, for about 12 frames. On Haruki's own tile it
+    means wait (`circle`), on a wall it means walk into the wall to break it. It is not always safe: if she catches you,
+    `--back` and add a wait. Fast way: `triangle` + move pairs with `--gap 14 --every 40` shows one hint per turn.
   - `start`: Retry prompt.
   - `select`: Return to menu / pause prompt (in Puzzle Mode).
 - **Menus:** Once per new menu (Title, Options, Tutorial, Puzzle Mode, Side Menu, Save/Load, Backlog), open each
