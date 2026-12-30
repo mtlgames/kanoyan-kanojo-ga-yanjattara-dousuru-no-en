@@ -15,14 +15,20 @@ as your final message. If the write is refused, don't retry: keep going and retu
 - `docs/bugs.md` if it exists: known bugs. Don't report an open one again; do report a ticked one that is back.
 
 ## The loop
-Use `python -X utf8 tools/skill.py play.py ...` from the repo root:
+Start a session with `play.py`, then play with `live.py`, which keeps one emulator open instead of waiting for a shared
+emulator slot on every call. From the repo root, one call at a time:
 ```
 python -X utf8 tools/skill.py play.py SESSION --rom build/kanoyan_en.iso --wait 600        # cold boot, step 0000
 python -X utf8 tools/skill.py play.py SESSION --rom build/kanoyan_en.iso --state STATE.ppst --wait 30
-python -X utf8 tools/skill.py play.py SESSION circle                                       # press circle, wait 60 frames
-python -X utf8 tools/skill.py play.py SESSION circle circle circle --gap 90 --every 30     # cutscene: several pages, sheets
-python -X utf8 tools/skill.py play.py SESSION --back 2                                     # undo 2 steps (wrong choice, stuck)
+python -X utf8 tools/debug/live.py SESSION --story 36        # read on: one finished page per shot, 12 shots per sheet;
+                                                             # stops at a puzzle, choice, credits or game over
+python -X utf8 tools/debug/live.py SESSION circle            # press circle, wait 60 frames
+python -X utf8 tools/debug/live.py SESSION up up right --gap 40 --every 40                 # several presses, sheets
+python -X utf8 tools/debug/live.py SESSION --back 2          # undo 2 steps (wrong choice, stuck)
+python -X utf8 tools/debug/live.py SESSION --quit            # at the end of your run
 ```
+Exit 3 means it still waits for a slot: call again. "did not start" with "debugger port never opened": call again. Exit 4
+or `CRASH`: stop, and report the step and presses as a blocker. Don't wrap calls in `timeout`; give the shell call 10 minutes.
 Each call prints one PNG path (or sheet PNGs with `--every`). Read those PNGs, then decide the next press. Never read a
 PNG in the same batch of tool calls as the command that makes it. Buttons for PSP: `up`, `down`, `left`, `right`,
 `circle`, `cross`, `square`, `triangle`, `ltrigger`, `rtrigger`, `start`, `select`.
@@ -30,9 +36,8 @@ PNG in the same batch of tool calls as the command that makes it. Buttons for PS
   corridor); on a new screen or menu, press once and look.
 - Typed text: if a box is still filling, call again with `--wait 60`. A press while text types completes the page
   instead of advancing; check the next shot before pressing again.
-- Long dialogue and cutscenes: batch `circle` presses with `--gap 90` and `--every 30` so no page goes unread (sheets
-  of 12 frames each; read all of them). Size the batch to end inside the scene: extra presses run on into a choice or
-  puzzle and pick its default.
+- Long dialogue and cutscenes: set Message Speed to 100% (side menu > OPTION; `cross` asks to apply, choose YES), then
+  `--story`. Read every sheet it prints.
 - `--back` then a replay reuses the step numbers and overwrites that step's shot: note an issue before undoing.
 - Stuck (same screen 3 calls in a row after different inputs): try `cross`, `start`, then `--back` and take another
   path. Note it in the report if a real player would get stuck too.
@@ -57,7 +62,7 @@ KanoYan is a Japanese visual novel combined with turn-based stealth grid puzzles
   TUTORIAL, OPTION).
 - **Story / Visual Novel controls:**
   - `circle`: complete typing / advance to next page.
-  - `triangle`: open Side Menu (Save, Load, Option, Skip, Auto, Title — navigate with `left`/`right`, confirm `circle`,
+  - `triangle`: open Side Menu (SAVE, LOAD, DELETE, OPTION, TITLE; does nothing while a page is typing — navigate with `left`/`right`, confirm `circle`,
     close `cross`).
   - `square`: open Backlog (`up`/`down` scroll, `cross` close).
   - `ltrigger`: Quick Save prompt (`left`/`right` to select YES/NO, `circle` confirm).
