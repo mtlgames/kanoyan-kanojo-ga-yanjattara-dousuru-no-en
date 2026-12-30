@@ -80,7 +80,7 @@ def signed(elf):
 
 def write(source, output, docs, pictures=None, log=None):
     """pictures: gfx.py, to put the English redraws in as well."""
-    drawn = pictures.REDRAWS if pictures else {}
+    drawn = pictures.replacements() if pictures else {}
 
     def story(name, tob, pool):
         return append_strings(tob, pool, docs[name[:-4]], words=True)
@@ -89,7 +89,7 @@ def write(source, output, docs, pictures=None, log=None):
         if path in ("GLOBALTEXT.DAT", "INITARC.DAT/GLOBALTEXT.DAT"):
             return globals_blob(blob, docs["global"])
         name = path.split("/")[-1]
-        return pictures.replace(name, blob) if name in drawn else blob
+        return drawn.get(name, blob)
 
     edits = {
         "/PSP_GAME/USRDIR/STS_DEF.TOB": lambda blob: definitions(blob, docs["definitions"]),
@@ -98,5 +98,5 @@ def write(source, output, docs, pictures=None, log=None):
     }
     for name in drawn:
         if name.startswith("PSP_GAME/"):
-            edits["/" + name] = lambda blob, name=name: pictures.replace(name, blob)
+            edits["/" + name] = lambda _, name=name: drawn[name]
     build.rebuild(source, output, story_edit=story, data_edit=data, file_edits=edits, log=log)

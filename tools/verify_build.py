@@ -153,11 +153,11 @@ def verify(source, target, docs):
         if path in GLOBAL:
             translated = global_text(before[path], blob, docs["global"])
         elif name in gfx.REDRAWS:
-            extract.require(blob == gfx.replace(name, before[path]), f"{path}: not the English redraw")
+            extract.require(blob == gfx.replacements()[name], f"{path}: not the English redraw")
         else:
             extract.require(blob == before[path], f"DATA.DAT/{path}: changed")
     for name in ("PSP_GAME/PIC1.PNG", "PSP_GAME/ICON0.PNG"):
-        extract.require(new["/" + name] == gfx.replace(name, old["/" + name]), f"{name}: not the English redraw")
+        extract.require(new["/" + name] == gfx.replacements()[name], f"{name}: not the English redraw")
 
     path = "/PSP_GAME/USRDIR/STS.DAT"
     translated += story(old[path], new[path], docs)

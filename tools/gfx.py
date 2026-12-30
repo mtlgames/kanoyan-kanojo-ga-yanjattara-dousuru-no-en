@@ -360,13 +360,20 @@ def draw(name, picture):
     return english
 
 
+def unique(rows):
+    """(colours, inverse, counts) of np.unique(rows, axis=0) for RGBA rows, in the same order: one big-endian integer
+    per row sorts far faster."""
+    packed, where, count = np.unique(np.ascontiguousarray(rows).view(">u4")[:, 0], return_inverse=True, return_counts=True)
+    return packed.astype(">u4").view("uint8").reshape(-1, 4), where, count
+
+
 def fit_palette(before, after):
     """(palette [256 x RGBA], indices) for the English picture: every colour still in use keeps its place, changed
     pixels take the nearest one, and slots the Japanese text freed go to the worst-served new colours."""
     a, b = np.asarray(before).reshape(-1, 4), np.asarray(after).reshape(-1, 4)
     same = (a == b).all(1)
-    palette = [tuple(map(int, c)) for c in np.unique(a[same], axis=0)]
-    new, count = np.unique(b[~same], axis=0, return_counts=True)
+    palette = [tuple(map(int, c)) for c in unique(a[same])[0]]
+    new, _, count = unique(b[~same])
     weigh = lambda c: np.concatenate([c[:, :3] * (c[:, 3:] / 255), c[:, 3:]], 1).astype(float)
     while len(palette) < 256 and len(new):
         error = ((weigh(new)[:, None] - weigh(np.array(palette or [(0, 0, 0, 0)]))[None]) ** 2).sum(2).min(1)
@@ -374,7 +381,7 @@ def fit_palette(before, after):
             break
         palette.append(tuple(map(int, new[(error * count).argmax()])))
     table = np.array(palette)
-    colours, where = np.unique(b, axis=0, return_inverse=True)
+    colours, where, _ = unique(b)
     nearest = ((weigh(colours)[:, None] - weigh(table)[None]) ** 2).sum(2).argmin(1)
     return palette + [(0, 0, 0, 0)] * (256 - len(palette)), nearest[where.reshape(-1)].astype("uint8")
 
@@ -385,6 +392,14 @@ def shipped(name, before, after):
         return after
     palette, indices = fit_palette(before, after)
     return Image.fromarray(np.array(palette, "uint8")[indices].reshape(after.height, after.width, 4))
+
+
+@cache  # verify_build.py --fresh needs them twice: once to build, once to compare
+def replacements():
+    """{name: file bytes with the English picture} for every redraw."""
+    data = originals(REDRAWS)
+    with ProcessPoolExecutor(4) as pool:
+        return dict(zip(data, pool.map(replace, data, data.values()), strict=True))
 
 
 def replace(name, data):
