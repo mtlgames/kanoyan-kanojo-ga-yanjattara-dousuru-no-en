@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: playtesting, then `release.py --version 1.0`. Phase 8 passed 2026-12-29 on the ISO with SHA-1 b7e9d5e2 (rebuilds are
+- **Phase:** 9. Release: passed 2026-12-31, v1.0 built and verified, not published. Phase 8 passed 2026-12-29 on the ISO with SHA-1 b7e9d5e2 (rebuilds are
   byte-identical): 569 sheets reviewed by Codex, 5,986 of 6,024 strings shown, 38 waived.
   Phase 7 passed the same day and its review findings are fixed: `verify_build.py` follows every pointer and checks a logged ISO write
   list with `romdiff.py`, `check.py` builds a temporary ISO, the ELF and graphics come straight from the dump
@@ -69,8 +69,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     debug warp; the original ISO does it too (`work/crash/jp_chk_a.out`), so it is not our bug (`tools/debug/warp.py`).
     All three routes, both kinds of ending and the shared epilogue were played from New Game with no crash; every line in
     `docs/bugs.md` is fixed or ruled. Story review repeated on the six changed chapters, all ok (ISO 3950c2a6).
-- **Next:** QA tours on ISO 3950c2a6 and verdicts for sheets whose pixels changed, then `release.py --version 1.0`. Any change to
-  code, text or pictures needs the QA tours again (AGENTS.md); sheets whose pixels did not change keep their verdict.
+    2026-12-31: all QA tours repeated on ISO 3950c2a6. 46 of 569 sheets changed (29 for the edited lines, 17 only for the
+    save date); Codex passed 45, one flag ruled ok (`recheck_4.tsv`). 5,986 of 6,024 strings shown, 38 waived.
+    `release/KanoYan_EN_v1.0.zip` (patch + README, 3.1 MB) built, re-applied, compared and audited. Not published.
+- **Next:** the user publishes v1.0 when they want to. Any later change to code, text or pictures needs the QA tours again
+  (AGENTS.md) and a new version number; sheets whose pixels did not change keep their verdict.
   The Japanese twin of `common` stops 22 lines early (the original waits there), so its last sheets have no twin.
   A changed story line makes its chapter's verdict stale: rerun `batches.py chapters`, `qa_gate.py init`, `review.py story`.
 - **Known original quirks:** two lines carry a wrong nameplate in the Japanese game too: 000a01cb (narration under Fuyuki)
