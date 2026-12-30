@@ -67,9 +67,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 9 so far: `tools/release.py`, brief, READMEs and page screenshots are in. Prologue playtest clean
     (`work/playtest/pt_prologue/report.md`). The SIGSEGV loop at 00000014 (PC 08858df0) comes from playing on after a
     debug warp; the original ISO does it too (`work/crash/jp_chk_a.out`), so it is not our bug (`tools/debug/warp.py`).
-- **Next:** finish the playtests in `work/playtest/rc_natsumi`, `rc_akiguchi`, `rc_fuyuki` (all started from normal play:
-  episodes 1-5, then 6-10 with epilogue, bad ending and the shared epilogue), file and fix or rule each report line in
-  `docs/bugs.md`, then `release.py --version 1.0`. Any change to
+    All three routes, both kinds of ending and the shared epilogue were played from New Game with no crash; every line in
+    `docs/bugs.md` is fixed or ruled. Story review repeated on the six changed chapters, all ok (ISO 3950c2a6).
+- **Next:** QA tours on ISO 3950c2a6 and verdicts for sheets whose pixels changed, then `release.py --version 1.0`. Any change to
   code, text or pictures needs the QA tours again (AGENTS.md); sheets whose pixels did not change keep their verdict.
   The Japanese twin of `common` stops 22 lines early (the original waits there), so its last sheets have no twin.
   A changed story line makes its chapter's verdict stale: rerun `batches.py chapters`, `qa_gate.py init`, `review.py story`.

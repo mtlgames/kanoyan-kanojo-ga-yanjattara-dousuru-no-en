@@ -74,7 +74,7 @@ KanoYan is a Japanese visual novel combined with turn-based stealth grid puzzles
     cone (white/red tiles) and reach the green `EXIT` tile (or grab the Love Shard in story puzzles).
   - `circle`: Wait 1 turn in place.
   - `ltrigger` / `rtrigger`: check Enemy Sight.
-  - `triangle`: Shortest Route hint. Each press flashes only the NEXT tile, for about 12 frames. On Haruki's own tile it
+  - `triangle`: Shortest Route hint. A tap flashes only the NEXT tile, for about 12 frames; held (`"triangle*30"`), it blinks. On Haruki's own tile it
     means wait (`circle`), on a wall it means walk into the wall to break it. It is not always safe: if she catches you,
     `--back` and add a wait. Fast way: `triangle` + move pairs with `--gap 14 --every 40` shows one hint per turn.
   - `start`: Retry prompt.
