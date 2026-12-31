@@ -2,7 +2,7 @@
 
 Setup: on the way to school a bottle of Yan Power, dropped by the angel Yanderu, breaks on Haruki Sakura's head. From then on whoever is close to him can catch the Yan: she snaps, a Yan Zone opens, he flees through it (the puzzle) and grabs her Love Shard, and she returns to normal without remembering.
 Yanderu has to stay with him until all of it is purified. After the prologue the player picks a girl: go home (Natsumi), library (Akiguchi), return the pass (Chiwa Fuyuki).
-Each route has 10 episodes, one puzzle each (A part before, B part after), an epilogue and a bad ending; clearing all three opens the shared epilogue.
+Each route has 10 episodes, one puzzle each (A part before, B part after), an epilogue and a bad ending; clearing Puzzle Mode stage 8-10, which opens after the other 109 stages, starts the shared epilogue.
 
 ## Prologue
 scripts: r1_t1_01 r1_t1_02
