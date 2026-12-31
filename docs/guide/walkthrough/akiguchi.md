@@ -11,6 +11,8 @@ bad ending.
 2. Read the prologue. It has no puzzle and no choice.
 3. After school the only choice of the game appears. Pick **Go borrow a book from the library (Akiguchi)**.
 
+   ![The choice, with the second line selected](../img/choice-akiguchi.png)
+
 Do you have a save from just before the choice? Load it and skip the prologue.
 
 ## At a glance

@@ -12,12 +12,18 @@ hint, then every move.
 - A move into a warp door includes the warp. The next move starts from the mark.
 - Start from turn 0. Enemies do the same thing every time, so the whole list works as it stands. After a slip, press START and choose to restart.
 - The list is a safe way through. It is not always the shortest one.
+- The picture below the list shows the same moves. Follow the pink line. A number in a yellow circle means wait there that many
+  turns. A white cross is a cracked wall that you break.
+- A long way is cut into several pictures. Each one shows the maze as it is before its first move, so you can check that you are
+  still on track.
 
 ## 2-1
 
 One chaser right behind you.
 
 The same maze as 1-1.
+
+![Puzzle 2-1 at the start](../img/2-1.png)
 
 <details>
 <summary>Nudge</summary>
@@ -42,6 +48,8 @@ Turns: 12
 down x5, right, down, right, down, right, down, right
 ```
 
+![The 12 moves of puzzle 2-1, drawn in the maze](../img/2-1-route.png)
+
 </details>
 
 ## 2-2
@@ -49,6 +57,8 @@ down x5, right, down, right, down, right, down, right
 A chaser behind you, one enemy at the bottom left, one on the right.
 
 The same maze as 1-2.
+
+![Puzzle 2-2 at the start](../img/2-2.png)
 
 <details>
 <summary>Nudge</summary>
@@ -75,11 +85,15 @@ down x5, right, down, right, down x4, wait, down x2, right x2, up, right, up, ri
 right x4, wait x3, left x3, up x3, left x4, down x5, right x2, up, right, up, right x5, up x2, right x10, down x9
 ```
 
+![The 83 moves of puzzle 2-2, drawn in the maze](../img/2-2-route.png)
+
 </details>
 
 ## 2-3
 
 One straight corridor, two warp doors, six cracked walls.
+
+![Puzzle 2-3 at the start](../img/2-3.png)
 
 <details>
 <summary>Nudge</summary>
@@ -105,11 +119,15 @@ Turns: 28
 wait x4, left, right, wait, right x21
 ```
 
+![The 28 moves of puzzle 2-3, drawn in the maze](../img/2-3-route.png)
+
 </details>
 
 ## 2-4
 
 Four patrols, no gimmicks, two loops.
+
+![Puzzle 2-4 at the start](../img/2-4.png)
 
 <details>
 <summary>Nudge</summary>
@@ -136,11 +154,15 @@ right x5, left x5, up x3, left, up x2, right, up, right x2, down, right, down x2
 up x4, left, up, left, up, down, right x2, up, wait x2, down x2, right x4, down x2, right x4
 ```
 
+![The 73 moves of puzzle 2-4, drawn in the maze](../img/2-4-route.png)
+
 </details>
 
 ## 2-5
 
 Six floors, one below the other, with an enemy on almost every one.
+
+![Puzzle 2-5 at the start](../img/2-5.png)
 
 <details>
 <summary>Nudge</summary>
@@ -166,11 +188,15 @@ Turns: 49
 right x4, down x3, right x2, wait x5, down x2, right x2, wait x8, down x2, right x2, down, wait x2, down x2, right x2, down x2, right x10
 ```
 
+![The 49 moves of puzzle 2-5, drawn in the maze](../img/2-5-route.png)
+
 </details>
 
 ## 2-6
 
 Cracked walls in red, blue and green. The red and blue twins block the same passage.
+
+![Puzzle 2-6 at the start](../img/2-6.png)
 
 <details>
 <summary>Nudge</summary>
@@ -197,11 +223,15 @@ right, down, wait x7, right, down, right x8, down x2, right, up x4, right, down 
 right, up, right, up x4, right x3, left x2, down x4, left, wait, right, up, right x7
 ```
 
+![The 76 moves of puzzle 2-6, drawn in the maze](../img/2-6-route.png)
+
 </details>
 
 ## 2-7
 
 Eight enemies stand around the exit. A red wall keeps them in.
+
+![Puzzle 2-7 at the start](../img/2-7.png)
 
 <details>
 <summary>Nudge</summary>
@@ -227,11 +257,15 @@ Turns: 35
 right x3, down x3, up x2, down x2, up, wait, up, wait x2, left x2, wait x3, right x2, down x2, up x2, down x2, up x2, right x3, down, right
 ```
 
+![The 35 moves of puzzle 2-7, drawn in the maze](../img/2-7-route.png)
+
 </details>
 
 ## 2-8
 
 A block of numbered floors, a red door, then a second room.
+
+![Puzzle 2-8 at the start](../img/2-8.png)
 
 <details>
 <summary>Nudge</summary>
@@ -257,11 +291,15 @@ Turns: 31
 right x3, up, right x2, down x2, right x2, wait x4, right, wait x2, right x2, down x2, wait x3, right x2, up x2, right x3
 ```
 
+![The 31 moves of puzzle 2-8, drawn in the maze](../img/2-8-route.png)
+
 </details>
 
 ## 2-9
 
 A chaser behind you, red and blue cracked walls, one door.
+
+![Puzzle 2-9 at the start](../img/2-9.png)
 
 <details>
 <summary>Nudge</summary>
@@ -288,11 +326,15 @@ right x7, down x3, right x2, down, right, down x2, left x3, down x3, wait x4, le
 left x2, up x3, right x2, down x4, right x2, down x3, up x2, right x4, down x2, right x2, up, right, up, wait x2, right x2, up, right, up x4
 ```
 
+![The 89 moves of puzzle 2-9, drawn in the maze](../img/2-9-route.png)
+
 </details>
 
 ## 2-10
 
 Akiguchi stands two steps away. Arrows, doors, and cracked walls in blue and green.
+
+![Puzzle 2-10 at the start](../img/2-10.png)
 
 <details>
 <summary>Nudge</summary>
@@ -318,5 +360,7 @@ Turns: 75
 wait, down, right, left, down, right x7, down x2, left x4, right x2, wait x2, up x2, left x4, wait, up, left, down, left x2, down x2,
 right x3, down x4, left, up x4, down x4, wait, left, down, left x2, wait, right, up, left x4, up, left x5, up x3, left x2
 ```
+
+![The 75 moves of puzzle 2-10, drawn in the maze](../img/2-10-route.png)
 
 </details>

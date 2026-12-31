@@ -10,6 +10,8 @@ Natsumi is Haruki's childhood friend. This route has ten episodes, ten puzzles, 
 2. Read the prologue. It has no puzzle and no choice.
 3. After school the only choice of the game appears. Pick **Just head home for today (Natsumi)**.
 
+   ![The choice, with the first line selected](../img/choice-natsumi.png)
+
 Save after school, when Tomoda is whooping in the classroom. The choice comes a few pages later. With that save you can come back for the
 other two girls without the prologue. If you forgot, [SKIP](../basics.md#reading-the-story) gets you through it in about a minute.
 

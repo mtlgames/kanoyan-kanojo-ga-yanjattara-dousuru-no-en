@@ -18,7 +18,9 @@ No story spoilers on this page, except behind the last fold.
 | 11 | **CHIWA-1** to **CHIWA-10** | Clear the same stage in Fuyuki's route |
 
 A stage that is still locked shows a padlock and question marks. The game says **The next stage is now available to play!** when a new level
-opens (from the game's files).
+opens (from the game's files). Levels that are not open yet have no page: on a new save, R goes from page 1 straight to page 9.
+
+![Page 9 on a new save. Every stage has a padlock and question marks](img/puzzle-mode.png)
 
 ## How it differs from the story
 
@@ -43,7 +45,13 @@ You need all three routes for the last stage, because their 30 stages only open 
 
 ## The last stage
 
+It is the last entry on page 8, at the bottom right:
+
+![Page 8 with LEVEL 8-10 selected and open](img/level-8.png)
+
 **LEVEL 8-10** takes 39 turns at best, and that is also the shortest way through. There is no need to wait anywhere.
+
+![LEVEL 8-10 at the start](img/8-10.png)
 
 <details>
 <summary>Nudge</summary>
@@ -68,6 +76,10 @@ Turns: 39
 ```text
 right x6, left x5, up x4, right x2, down x2, right x7, up x2, right x7, down x4
 ```
+
+Follow the pink line. A white cross is a cracked wall that you break. At a door, go on from the mark of the same color.
+
+![The 39 moves of LEVEL 8-10, drawn in the maze](img/8-10-route.png)
 
 </details>
 

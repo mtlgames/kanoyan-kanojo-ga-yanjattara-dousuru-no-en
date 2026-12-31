@@ -11,6 +11,8 @@ Chiwa Fuyuki is a younger student from the art club. The choice and the early na
 2. Read the prologue. It has no puzzle and no choice.
 3. After school the only choice of the game appears. Pick **Go return the pass I picked up (Fuyuki)**.
 
+   ![The choice, with the third line selected](../img/choice-fuyuki.png)
+
 Do you have a save from just before the choice? Load it and skip the prologue.
 
 ## At a glance

@@ -54,6 +54,17 @@ def test_links():
                 continue
             path, _, anchor = link.partition('#')
             f = (p.parent / path).resolve() if path else p
-            if not f.exists() or anchor and anchor not in {slug(h) for h in re.findall(r'^#+ (.+)$', f.read_text(encoding='utf-8'), re.M)}:
+            if not f.is_file() or anchor and anchor not in {slug(h) for h in re.findall(r'^#+ (.+)$', f.read_text(encoding='utf-8'), re.M)}:
                 bad.append(f'{p.name}: {link}')
     assert not bad, bad
+
+
+def test_pictures():
+    """Every picture link has alt text and points at a file, spelled as GitHub needs it (Windows ignores case); no file is left unused."""
+    img = ROOT / 'docs' / 'guide' / 'img'
+    used = set()
+    for p in PAGES:
+        for alt, link in re.findall(r'!\[([^\]]*)\]\(([^)]+)\)', p.read_text(encoding='utf-8')):
+            assert alt and (p.parent / link).parent.resolve() == img.resolve(), f'{p.name}: {link}'
+            used.add(link.rpartition('/')[2])  # not resolve().name, which corrects the case
+    assert used and used == {f.name for f in img.iterdir()}

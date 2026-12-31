@@ -12,10 +12,16 @@ hint, then every move.
 - A move into a warp door includes the warp. The next move starts from the mark.
 - Start from turn 0. Enemies do the same thing every time, so the whole list works as it stands. After a slip, press START and choose to restart.
 - The list is a safe way through. It is not always the shortest one.
+- The picture below the list shows the same moves. Follow the pink line. A number in a yellow circle means wait there that many
+  turns. A white cross is a cracked wall that you break.
+- A long way is cut into several pictures. Each one shows the maze as it is before its first move, so you can check that you are
+  still on track.
 
 ## 1-1
 
 One chaser right behind you.
+
+![Puzzle 1-1 at the start](../img/1-1.png)
 
 <details>
 <summary>Nudge</summary>
@@ -40,11 +46,15 @@ Turns: 12
 down x5, right, down, right, down, right, down, right
 ```
 
+![The 12 moves of puzzle 1-1, drawn in the maze](../img/1-1-route.png)
+
 </details>
 
 ## 1-2
 
 A chaser behind you, one enemy at the bottom left, one on the right.
+
+![Puzzle 1-2 at the start](../img/1-2.png)
 
 <details>
 <summary>Nudge</summary>
@@ -71,11 +81,15 @@ down x5, right, down, right, down x4, wait, down x2, right x2, up, right, up, ri
 right x4, wait x3, left x3, up x3, left x4, down x5, right x2, up, right, up, right x5, up x2, right x10, down x9
 ```
 
+![The 83 moves of puzzle 1-2, drawn in the maze](../img/1-2-route.png)
+
 </details>
 
 ## 1-3
 
 A big square with a cross inside, then a smaller loop. The numbered floors turn into walls and back.
+
+![Puzzle 1-3 at the start](../img/1-3.png)
 
 <details>
 <summary>Nudge</summary>
@@ -102,11 +116,15 @@ right x5, wait, right, down x4, right, wait x3, right x5, up x4, right x3, wait 
 right x4, up x4
 ```
 
+![The 50 moves of puzzle 1-3, drawn in the maze](../img/1-3-route.png)
+
 </details>
 
 ## 1-4
 
 Two warp doors, and two enemies between you and the exit.
+
+![Puzzle 1-4 at the start](../img/1-4.png)
 
 <details>
 <summary>Nudge</summary>
@@ -132,11 +150,15 @@ Turns: 18
 right, wait x2, down x2, wait x6, down x2, right x5
 ```
 
+![The 18 moves of puzzle 1-4, drawn in the maze](../img/1-4-route.png)
+
 </details>
 
 ## 1-5
 
 Two enemies guard the red door. Three more wait behind it.
+
+![Puzzle 1-5 at the start](../img/1-5.png)
 
 <details>
 <summary>Nudge</summary>
@@ -162,11 +184,15 @@ Turns: 60
 right x4, up x2, wait x10, down x2, right, down, up, left, up x2, right x12, up x6, wait, up x2, right x4, down x2, right x4, down x5
 ```
 
+![The 60 moves of puzzle 1-5, drawn in the maze](../img/1-5-route.png)
+
 </details>
 
 ## 1-6
 
 A grid full of patrols, no gimmicks.
+
+![Puzzle 1-6 at the start](../img/1-6.png)
 
 <details>
 <summary>Nudge</summary>
@@ -191,11 +217,15 @@ Turns: 36
 down x2, wait x2, down x2, right x2, down x2, right x3, down x4, right x4, up x5, right x4, down x6
 ```
 
+![The 36 moves of puzzle 1-6, drawn in the maze](../img/1-6-route.png)
+
 </details>
 
 ## 1-7
 
 Three cracked walls: red, blue and green. The exit is on your own row, behind the red and green twins.
+
+![Puzzle 1-7 at the start](../img/1-7.png)
 
 <details>
 <summary>Nudge</summary>
@@ -222,11 +252,15 @@ right, wait x10, right x2, down x2, wait x2, right x2, down x5, left x2, down x2
 up x2, right x2, up, left, down, right x5, left x5, up x6, right x6
 ```
 
+![The 72 moves of puzzle 1-7, drawn in the maze](../img/1-7-route.png)
+
 </details>
 
 ## 1-8
 
 A chaser behind you. The exit is in the middle, behind a blue wall.
+
+![Puzzle 1-8 at the start](../img/1-8.png)
 
 <details>
 <summary>Nudge</summary>
@@ -256,11 +290,15 @@ right, up x2, left x3, up, right, down, right, down x3, wait x2, up, right, wait
 up x2, left, wait, up x2
 ```
 
+![The 107 moves of puzzle 1-8, drawn in the maze](../img/1-8-route.png)
+
 </details>
 
 ## 1-9
 
 A zigzag with arrows on the floor and pockets on both sides.
+
+![Puzzle 1-9 at the start](../img/1-9.png)
 
 <details>
 <summary>Nudge</summary>
@@ -286,11 +324,15 @@ left, down, left, wait, right, down, right, down, right, wait x4, left, down, le
 right, down x2, wait, up, right, wait, left, down, left, down x2, wait, up, left, wait x2, right, down, right, down x2, left
 ```
 
+![The 48 moves of puzzle 1-9, drawn in the maze](../img/1-9-route.png)
+
 </details>
 
 ## 1-10
 
 Natsumi stands next to you. Doors in three colors, and cracked walls in red, blue, green and brown.
+
+![Puzzle 1-10 at the start](../img/1-10.png)
 
 <details>
 <summary>Nudge</summary>
@@ -317,5 +359,7 @@ left x4, right x4, down x2, left x4, up x2, left x4, right, down x2, left x2, do
 left x4, right, down x2, left x2, down x2, right x4, down x2, left x6, up, right, down, left x3, down x3, right, wait x2, up x2, right x4,
 up x2, left, down x2, wait, left x3, down x2, right x3, down x4
 ```
+
+![The 103 moves of puzzle 1-10, drawn in the maze](../img/1-10-route.png)
 
 </details>

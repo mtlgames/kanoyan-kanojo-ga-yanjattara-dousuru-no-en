@@ -18,6 +18,8 @@ No story spoilers on this page.
 
 ## Reading the story
 
+![A story page. The buttons are listed along the bottom edge](img/story.png)
+
 | Button | What it does |
 |---|---|
 | ○ | Next page |
@@ -30,6 +32,10 @@ No story spoilers on this page.
 
 **SKIP** is only offered on pages you have read before. To skip unread pages too, set **Message Skip** in **OPTION** from **Viewed** to
 **All**. Skipping stops by itself at the choice, and it does not skip puzzles.
+
+The menu that △ opens:
+
+![The menu, a row of five round buttons from SAVE to TITLE](img/menu.png)
 
 ## Options
 
@@ -54,9 +60,15 @@ When you leave after a change, the game asks **Settings have been changed. Apply
 - A good habit is to save at the start of each episode. Puzzles come without warning.
 - Back to the title menu means that anything unsaved is lost. That includes **GAME OVER**.
 
+**SAVE** opens a list of slots. Pick one and press ○. This one is still empty:
+
+![The list of save slots, with an empty slot selected](img/save.png)
+
 ## Puzzle rules
 
 Reach **EXIT** without being caught. Nothing moves until you do: one step of yours is one turn for everybody.
+
+![A puzzle at the start: you on the left, two dark enemies with white frames, warp doors above and below, EXIT on the right](img/1-4.png)
 
 | Button | What it does |
 |---|---|
@@ -91,6 +103,9 @@ The game calls the cracked ones "breakable walls" and the smooth ones "twin wall
 - The hint goes by turn number, not by where you stand. If you leave the route or lose a turn, it no longer fits. Restart and follow it from
   turn 0.
 - The hint is not always the shortest way. Some stages can be done in fewer turns than it takes.
+
+  ![The same puzzle while △ is held: a red frame on the tile to the right of you](img/shortest-route.png)
+
 - Enemies do the same thing on every try. What worked once works again.
 - If you and an enemy go for the same warp door at the same moment, you are safe.
 - An enemy next to you is not the end. As long as you keep moving, a chaser stays behind you.
