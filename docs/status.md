@@ -72,6 +72,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     2026-12-31: all QA tours repeated on ISO 3950c2a6. 46 of 569 sheets changed (29 for the edited lines, 17 only for the
     save date); Codex passed 45, one flag ruled ok (`recheck_4.tsv`). 5,986 of 6,024 strings shown, 38 waived.
     `release/KanoYan_EN_v1.0.zip` (patch + README, 3.1 MB) built, re-applied, compared and audited. Not published.
+  - Player's guide (`docs/guide/`, checked by `tests/test_guide.py`). The shared epilogue starts when Puzzle Mode stage 8-10 is cleared, and
+    8-10 opens once the other 109 stages are cleared (seen in play with edited records; proof in `work/playtest/guide/run1/`).
 - **Next:** the user publishes v1.0 when they want to. Any later change to code, text or pictures needs the QA tours again
   (AGENTS.md) and a new version number; sheets whose pixels did not change keep their verdict.
   The Japanese twin of `common` stops 22 lines early (the original waits there), so its last sheets have no twin.

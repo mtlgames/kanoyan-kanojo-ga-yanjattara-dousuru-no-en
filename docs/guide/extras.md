@@ -77,8 +77,8 @@ right x6, left x5, up x4, right x2, down x2, right x7, up x2, right x7, down x4
 Clearing **LEVEL 8-10** goes straight into a short extra scene with all three girls, followed by the staff roll. The game's own name for it is
 **Congrats on Clearing It!!**
 
-It starts by itself as soon as the score is saved. It is not on the **STORY MODE** menu, and finishing all three routes is not enough on its
-own. To see it again, clear **LEVEL 8-10** again (from the game's files).
+It starts by itself as soon as the score is saved. From the game's files: nothing else starts it. Finishing all three routes is not
+enough on its own, and to see the scene again you clear **LEVEL 8-10** again.
 
 How we know: with 108 stages cleared the last stage stayed locked, with 109 it opened, and clearing it started the scene. For that
 test the 109 records were filled in with a save editor. The last stage itself was played for real.

@@ -138,7 +138,7 @@ right, down x3, right x3, up, wait, up, left, wait x3, left x5, down x6, right x
 
 ## 3-5
 
-Two groups of enemies, arrows, one red cracked wall.
+Three groups of enemies, arrows, one red cracked wall.
 
 <details>
 <summary>Nudge</summary>
@@ -150,8 +150,8 @@ The red cracked wall is in the room at the top right. Do not stop before you get
 <details>
 <summary>Stronger hint</summary>
 
-After breaking it go down the right side. Step back up once and wait two turns. Then break the plain wall, wait one turn, and go down past
-the red twin.
+After breaking it go down the right side. Step back up once and wait two turns. Then break the brown cracked wall, wait one turn, and go
+down past the red twin.
 
 </details>
 
@@ -211,8 +211,9 @@ The red door puts you right on top of the red cracked wall.
 <details>
 <summary>Stronger hint</summary>
 
-Wait six turns in the long shaft before you go to the red door. Break red, run back around to your start and down the shaft. Break blue at
-the bottom left, then take the orange door. On the last corridor wait one turn after the warp, and one more after three steps.
+Step down once and wait a turn. Go down four more, wait six, then go to the red door. Break red, run back around to your start and down the
+shaft. Break blue at the bottom left, then take the orange door. On the last corridor wait one turn after the warp, and one more after three
+steps.
 
 </details>
 
@@ -242,8 +243,8 @@ The red cracked wall is behind the four enemies.
 <details>
 <summary>Stronger hint</summary>
 
-Break the three plain walls on the right first, so that your way out is ready. Then lead the four around the loop on the left, hit the red
-wall at the far left end, and run back to the right.
+Break the three brown cracked walls on the right first, so that your way out is ready. Then lead the four around the loop on the left, hit
+the red wall at the far left end, and run back to the right.
 
 </details>
 
@@ -274,7 +275,7 @@ The exit column has to be empty before you go up. Breaking a wall lets enemies o
 <summary>Stronger hint</summary>
 
 Break the wall to your right, but do not go in. Go up and break the red wall at the top left. On the way down break two more walls on the
-right side. Go around the lower right corner, wait two turns, and run up the right column.
+right side. After the last one step back up and wait two turns. Then go down into the right column and run all the way up.
 
 </details>
 

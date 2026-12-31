@@ -42,7 +42,7 @@ You do not have to match **BEST TURN**. Any clear moves the story on.
 2. He helps her carry books for the library committee and says how much he loved the novel.
 3. He finds a manuscript signed Kyoko Higuchi. It is Akiguchi's. She begs him to keep it secret.
 4. He promises, and calls himself a fan. She asks him to come and talk as author and reader.
-5. The talks after school become a habit. She gives him a rare keychain so that he can make up with his sister.
+5. The talks after school become a habit. She gives him a rabbit mascot from her own bag so that he can make up with his sister.
 
 </details>
 
@@ -53,8 +53,8 @@ You do not have to match **BEST TURN**. Any clear moves the story on.
 7. Tomoda sells Haruki a swimsuit photo of her, and it falls out in front of her. She turns out to carry a photo of him.
 8. Haruki has forgotten his book report. She reads a story aloud to him, and he remembers only her voice.
 9. His sister meets Akiguchi alone. The next day Akiguchi cannot look at him.
-10. A surprise party for the second book goes wrong: Haruki shouts her pen name in front of Natsumi. After the last puzzle she says
-    goodbye.
+10. Haruki wants to surprise her with a present for the second book, and shouts her pen name in front of Natsumi. After the last puzzle
+    she says goodbye.
 
 </details>
 

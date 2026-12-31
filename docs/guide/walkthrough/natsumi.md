@@ -53,7 +53,7 @@ You do not have to match **BEST TURN**. Any clear moves the story on.
 7. He forgets his lunch and turns down one of hers. Later he eats it: ugly, but delicious. That reminds him of something.
 8. He asks for hints. She does not want a quiz, but she gives one: three months ago.
 9. The day before the deadline. He works out the only answer that fits.
-10. On the roof he gives the right answer, and it does not make her happy. The last puzzle follows. Inside it he truly remembers.
+10. On the roof he gives the right answer, and it does not make her happy. The last puzzle follows, and after it he truly remembers.
 
 </details>
 

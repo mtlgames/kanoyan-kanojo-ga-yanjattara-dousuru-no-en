@@ -87,8 +87,8 @@ Take the lower half of the big square, not the cross in the middle.
 <details>
 <summary>Stronger hint</summary>
 
-Wait one turn before the first numbered floor, three turns at the lower left corner, two turns before the corridor on the right, and two
-more before the last numbered floor.
+Wait one turn before the first numbered floor, three turns one step past the lower left corner, two turns before the corridor on the right,
+and two more before the last numbered floor.
 
 </details>
 
@@ -149,7 +149,7 @@ You have to go through the red door. Make time for it in the side passage that l
 <summary>Stronger hint</summary>
 
 Go up into the side passage and wait ten turns. Go back down, one step into the lower room and out again, up the passage, and then straight
-to the door. On the other side wait one turn just before the corridor at the top.
+to the door. On the other side wait one turn, two steps below the corridor at the top.
 
 </details>
 
@@ -290,7 +290,7 @@ right, down x2, wait, up, right, wait, left, down, left, down x2, wait, up, left
 
 ## 1-10
 
-Natsumi stands next to you. Three doors, cracked walls in three colors, and plain ones.
+Natsumi stands next to you. Doors in three colors, and cracked walls in red, blue, green and brown.
 
 <details>
 <summary>Nudge</summary>

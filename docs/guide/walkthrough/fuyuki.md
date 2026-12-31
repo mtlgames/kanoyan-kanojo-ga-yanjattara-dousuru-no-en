@@ -54,7 +54,8 @@ Episode 8 runs straight into episode 9 with no title picture between them.
 6. She brings a boxed lunch she made herself. It tastes awful, and he calls it delicious.
 7. She keeps texting him in class. He switches his phone off.
 8. She sees Natsumi helping him with homework. On the roof she tells him she loves him. After this puzzle she does not turn back to normal.
-9. She chases him out of the Yan Zone. Yanderu explains what feeds it, and Haruki runs back to the roof.
+9. She chases him even outside the Yan Zone, and he flees from the school. Yanderu explains what feeds it, she calls him, and Haruki runs
+   back to the roof.
 10. She stands outside the fence at the edge of the roof. He promises not to let go. The last puzzle follows.
 
 </details>

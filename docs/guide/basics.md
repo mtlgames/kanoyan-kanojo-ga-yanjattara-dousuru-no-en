@@ -68,7 +68,7 @@ Reach **EXIT** without being caught. Nothing moves until you do: one step of you
 
 - The white frames show what each enemy can see. Step into one and the enemy chases you.
 - A chaser gives up when it has not seen you for two turns in a row. Zigzag corridors and small loops are good for that.
-- Walking against a plain wall costs no turn.
+- Walking against the edge of the maze costs no turn.
 - The top line shows your **TURN** and the **BEST TURN**. The best is only a target. Any clear counts.
 
 ### What you find in the mazes
@@ -77,11 +77,12 @@ Reach **EXIT** without being caught. Nothing moves until you do: one step of you
 |---|---|
 | Warp door | Puts you on the mark of the same color. One way only. Enemies do not warp |
 | Numbered floor and wall | Counts 3, 2, 1 with each turn, then floor becomes wall, or wall becomes floor. A floor does not count down while somebody stands on it |
-| Cracked wall | Walk into it to break it. That takes one turn, and stepping in takes another |
-| Plain colored wall | Closed for everybody. Break the cracked wall of the same color and all of them open |
+| Brown cracked wall | Walk into it to break it. That takes one turn, and stepping in takes another |
+| Red, blue or green cracked wall | The same, and it also opens every smooth wall of its color |
+| Smooth red, blue or green wall (twin) | Closed for everybody until you break the cracked wall of its color |
 | Red arrow | Turns enemies that step on it. An enemy that is chasing you ignores it |
 
-The game calls cracked walls "breakable walls" and the colored ones "twin walls". This guide says "cracked wall" and "twin".
+The game calls the cracked ones "breakable walls" and the smooth ones "twin walls". This guide says "cracked wall" and "twin".
 
 ## Puzzle tips
 

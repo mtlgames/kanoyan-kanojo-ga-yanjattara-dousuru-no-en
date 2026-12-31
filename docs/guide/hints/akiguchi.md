@@ -91,8 +91,8 @@ The red door is behind you, and it takes you past the first enemy.
 <details>
 <summary>Stronger hint</summary>
 
-Wait four turns first. Then take both doors one right after the other, wait one more turn, and run to the right without stopping. Every
-cracked wall takes two turns: one to break it, one to step in.
+Wait four turns first. Take the red door, go one step right and wait one turn. Then run right without stopping, through the orange door and
+on. Every cracked wall takes two turns: one to break it, one to step in.
 
 </details>
 
@@ -152,8 +152,8 @@ Go down one floor at a time, and always a little to the right.
 <details>
 <summary>Stronger hint</summary>
 
-Leave the top floor through the cracked wall. Wait five turns on the second floor, eight on the third, and two in the opening below the
-fourth. Then go down to the last floor and run right.
+Leave the top floor through the cracked wall. Wait five turns on the second floor, eight on the third. Break the cracked wall under the
+fourth floor and wait two turns before you step in. Then go down to the last floor and run right.
 
 </details>
 
@@ -304,8 +304,8 @@ You do not need the red doors. Break blue first, then green.
 <details>
 <summary>Stronger hint</summary>
 
-Shake her off in the small room, then run right through the plain cracked wall and around to the blue one. Come back the same way and go
-down through the blue twin. The green cracked wall is at the very bottom. After that leave to the left, through the two plain cracked walls.
+Shake her off in the small room, then run right through the brown cracked wall and around to the blue one. Come back the same way and go
+down through the blue twin. The green cracked wall is at the very bottom. After that leave to the left, through the two brown cracked walls.
 
 </details>
 
